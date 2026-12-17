@@ -4,14 +4,15 @@
 
 <p>
   <strong>弥央弥央亮晶晶</strong><br />
-  做一些轻量、本地优先的原生 macOS / iOS 与实用小工具<br />
-  <sub>Student developer building lightweight, local-first native macOS / iOS apps &amp; ACG utilities.</sub>
+  做一些轻量、本地优先的跨平台系统工具与原生 macOS / iOS 应用<br />
+  <sub>Student developer building lightweight, local-first tools in Swift, Go &amp; TypeScript.</sub>
 </p>
 
 <p>
   <img src="https://img.shields.io/badge/Swift-SwiftUI%20%2F%20AppKit-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
-  <img src="https://img.shields.io/badge/Platform-macOS%20%7C%20iOS-111827?style=flat-square&logo=apple&logoColor=white" alt="macOS & iOS" />
-  <img src="https://img.shields.io/badge/Apple%20Silicon-Native-0369a1?style=flat-square" alt="Apple Silicon" />
+  <img src="https://img.shields.io/badge/Go-Pure_Stdlib-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/TypeScript-Preact-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Platform-macOS%20%7C%20iOS%20%7C%20Cross--platform-111827?style=flat-square" alt="Platforms" />
   <img src="https://img.shields.io/badge/Philosophy-Local--first-0f766e?style=flat-square" alt="Local-first" />
 </p>
 
@@ -23,6 +24,23 @@
 
 <table>
   <tbody>
+    <tr>
+      <td align="center" width="76">
+        <a href="https://github.com/MiohalationM/zteplus">
+          <img src="https://raw.githubusercontent.com/MiohalationM/zteplus/main/web/src/mark.svg" width="48" height="48" alt="ZTEPlus" />
+        </a>
+      </td>
+      <td>
+        <a href="https://github.com/MiohalationM/zteplus"><strong>ZTEPlus</strong></a>
+        &nbsp;
+        <a href="https://github.com/MiohalationM/zteplus/actions/workflows/ci.yml"><img src="https://github.com/MiohalationM/zteplus/actions/workflows/ci.yml/badge.svg" alt="CI" align="absmiddle" /></a>
+        <a href="https://github.com/MiohalationM/zteplus/stargazers"><img src="https://img.shields.io/github/stars/MiohalationM/zteplus?style=flat-square&label=Stars&color=00ADD8" alt="Stars" align="absmiddle" /></a>
+        <br />
+        面向中兴原厂固件路由器（BE5100 / 4B8+）的零刷机、可逆开源增强控制台，附独立四端工具箱 <code>ZTEPlus-Tool</code>。
+        <br />
+        <sub>Go (Pure Stdlib) · TypeScript / Preact · Win / macOS / Linux / Android · Zero-flash router enhancement &amp; cross-platform toolkit</sub>
+      </td>
+    </tr>
     <tr>
       <td align="center" width="76">
         <a href="https://github.com/MiohalationM/BiliArknights-IPA-Patcher">
@@ -96,5 +114,6 @@
 
 ### 关注方向 · Focus
 
-- **Apple 原生开发**：Swift / SwiftUI / AppKit / IOKit / Metal，偏爱低占用、零依赖、本地优先的小工具
+- **跨平台系统与网络工具**：Go（纯标准库）、TypeScript / Preact、嵌入式路由零刷机增强与 DNS / 规则引擎
+- **Apple 原生开发**：Swift / SwiftUI / AppKit / IOKit，偏爱低占用、零依赖、本地优先的小工具
 - **自动化与开源社区**：图像识别、脚本自动化与二次元/游戏实用工具
