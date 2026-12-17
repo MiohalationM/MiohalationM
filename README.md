@@ -4,8 +4,8 @@
 
 <p>
   <strong>弥央弥央亮晶晶</strong><br />
-  做一些轻量、本地优先的跨平台系统工具与原生 macOS / iOS 应用<br />
-  <sub>Student developer building lightweight, local-first tools in Swift, Go &amp; TypeScript.</sub>
+  写点轻量趁手的实用小工具与 Apple 原生应用，偶尔也折腾路由网络和自动化<br />
+  <sub>Student developer building lightweight utilities, native Apple apps, and networking / automation tools.</sub>
 </p>
 
 <p>
@@ -13,7 +13,6 @@
   <img src="https://img.shields.io/badge/Go-Pure_Stdlib-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
   <img src="https://img.shields.io/badge/TypeScript-Preact-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Platform-macOS%20%7C%20iOS%20%7C%20Cross--platform-111827?style=flat-square" alt="Platforms" />
-  <img src="https://img.shields.io/badge/Philosophy-Local--first-0f766e?style=flat-square" alt="Local-first" />
 </p>
 
 </div>
@@ -115,5 +114,5 @@
 ### 关注方向 · Focus
 
 - **跨平台系统与网络工具**：Go（纯标准库）、TypeScript / Preact、嵌入式路由零刷机增强与 DNS / 规则引擎
-- **Apple 原生开发**：Swift / SwiftUI / AppKit / IOKit，偏爱低占用、零依赖、本地优先的小工具
+- **Apple 原生开发**：Swift / SwiftUI / AppKit / IOKit，偏爱轻量、低占用、开箱即用的工具软件
 - **自动化与开源社区**：图像识别、脚本自动化与二次元/游戏实用工具
