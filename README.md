@@ -41,23 +41,6 @@
     </tr>
     <tr>
       <td align="center" width="76">
-        <a href="https://github.com/MiohalationM/LiteDictate">
-          <img src="https://raw.githubusercontent.com/MiohalationM/LiteDictate/main/Resources/AppIcon.svg" width="48" height="48" alt="LiteDictate" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/MiohalationM/LiteDictate"><strong>LiteDictate · 言落</strong></a>
-        &nbsp;
-        <a href="https://github.com/MiohalationM/LiteDictate/releases/latest"><img src="https://img.shields.io/github/v/release/MiohalationM/LiteDictate?style=flat-square&label=&color=0ea5e9" alt="Release" align="absmiddle" /></a>
-        <a href="https://github.com/MiohalationM/LiteDictate/stargazers"><img src="https://img.shields.io/github/stars/MiohalationM/LiteDictate?style=flat-square&label=Stars&color=475569" alt="Stars" align="absmiddle" /></a>
-        <br />
-        纯原生、完全离线的 macOS 菜单栏语音输入工具：闲置 ~13 MB、按住右 ⌘ 说话、支持本地 GGUF 模型。
-        <br />
-        <sub>macOS 14+ (Apple Silicon) · Swift / AppKit / Metal · Local offline voice dictation</sub>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="76">
         <a href="https://github.com/MiohalationM/BiLiDropWatch">
           <img src="https://raw.githubusercontent.com/MiohalationM/BiLiDropWatch/main/Assets/BiLiDropWatchIcon.svg" width="48" height="48" alt="BiLiDropWatch" />
         </a>
