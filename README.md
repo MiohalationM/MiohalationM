@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Miohalation</h1>
+<h1>Miohalation · 弥央弥央亮晶晶</h1>
 
 <p>
   <strong>做一些轻量、本地优先的原生 macOS / iOS 与实用小工具</strong><br />
@@ -18,7 +18,7 @@
 
 ---
 
-### 原创项目 · Projects
+### 项目 · Projects
 
 <table>
   <tbody>
