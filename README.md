@@ -1,9 +1,10 @@
 <div align="center">
 
-<h1>Miohalation · 弥央弥央亮晶晶</h1>
+<h1>Miohalation</h1>
 
 <p>
-  <strong>做一些轻量、本地优先的原生 macOS / iOS 与实用小工具</strong><br />
+  <strong>弥央弥央亮晶晶</strong><br />
+  做一些轻量、本地优先的原生 macOS / iOS 与实用小工具<br />
   <sub>Student developer building lightweight, local-first native macOS / iOS apps &amp; ACG utilities.</sub>
 </p>
 
