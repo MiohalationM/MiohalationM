@@ -19,7 +19,7 @@
   <tbody>
     <tr>
       <td width="92"><strong>最近在玩</strong></td>
-      <td><code>Overwatch 2</code>（国服 · Kiriko） · <code>Blue Archive</code>（国际服） · <code>Arknights</code>（官服）</td>
+      <td><code>Overwatch 2</code>（国服） · <code>Blue Archive</code>（国际服） · <code>Arknights</code>（官服）</td>
       <td align="center" width="224" rowspan="5">
         <img src="./assets/nopon-pair.png" width="204" alt="Nopon" />
       </td>
