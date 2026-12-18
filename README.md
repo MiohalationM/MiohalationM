@@ -18,8 +18,8 @@
 <table>
   <tbody>
     <tr>
-      <td width="96"><strong>最近在玩</strong></td>
-      <td width="100%"><code>Overwatch 2</code>（国服） · <code>Blue Archive</code>（国际服） · <code>Arknights</code>（官服）</td>
+      <td width="108"><strong>最近在玩</strong></td>
+      <td width="720"><code>Overwatch 2</code>（国服） · <code>Blue Archive</code>（国际服） · <code>Arknights</code>（官服）</td>
     </tr>
     <tr>
       <td><strong>最近在看</strong></td>
@@ -50,9 +50,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/monado-divider-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/monado-divider-light.png" />
-    <img src="./assets/monado-divider-light.png" alt="Monado" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/monado-beam-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/monado-beam-light.png" />
+    <img src="./assets/monado-beam-light.png" alt="Monado" width="100%" />
   </picture>
 </div>
 
@@ -69,7 +69,7 @@
           <img src="https://raw.githubusercontent.com/MiohalationM/zteplus/main/web/src/mark.svg" width="48" height="48" alt="ZTEPlus" />
         </a>
       </td>
-      <td width="100%">
+      <td width="720">
         <a href="https://github.com/MiohalationM/zteplus"><strong>ZTEPlus</strong></a>
         &nbsp;
         <a href="https://github.com/MiohalationM/zteplus/actions/workflows/ci.yml"><img src="https://github.com/MiohalationM/zteplus/actions/workflows/ci.yml/badge.svg" alt="CI" align="absmiddle" /></a>
