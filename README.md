@@ -30,7 +30,7 @@
     </tr>
     <tr>
       <td><strong>平时在听</strong></td>
-      <td><code>异世界情绪</code> · <code>花谱</code> · <code>许嵩</code> · <code>苏打绿</code></td>
+      <td><code>异世界情绪</code> · <code>花谱</code> · <code>Roselia</code> · <code>塞壬唱片</code> · <code>许嵩</code> · <code>苏打绿</code></td>
     </tr>
     <tr>
       <td><strong>平时在写</strong></td>
