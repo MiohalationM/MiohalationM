@@ -56,7 +56,7 @@
   </picture>
 </div>
 
-<h3>
+<h3 align="right">
   <img src="./assets/nopon-tora.png" height="46" align="absmiddle" alt="Nopon" />
   &nbsp;自己写的小东西
 </h3>
