@@ -51,7 +51,9 @@
   </tbody>
 </table>
 
----
+<div align="center">
+  <img src="./assets/monado.png" width="440" alt="Monado" />
+</div>
 
 <h3>
   <img src="./assets/nopon-tora.png" height="64" align="absmiddle" alt="Nopon" />
