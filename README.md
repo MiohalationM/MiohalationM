@@ -6,7 +6,7 @@
   </picture>
 
   <p>
-    <img src="./assets/nopon-riki.png" height="84" align="absmiddle" alt="Nopon" />
+    <img src="./assets/nopon-riki.png" height="64" align="absmiddle" alt="Nopon" />
     &nbsp;&nbsp;大家都好可爱嗼，诺彭想和大家一起玩嗼。
   </p>
 </div>
@@ -18,11 +18,8 @@
 <table>
   <tbody>
     <tr>
-      <td width="92"><strong>最近在玩</strong></td>
-      <td><code>Overwatch 2</code>（国服） · <code>Blue Archive</code>（国际服） · <code>Arknights</code>（官服）</td>
-      <td align="center" width="224" rowspan="5">
-        <img src="./assets/nopon-pair.png" width="204" alt="Nopon" />
-      </td>
+      <td width="96"><strong>最近在玩</strong></td>
+      <td width="100%"><code>Overwatch 2</code>（国服） · <code>Blue Archive</code>（国际服） · <code>Arknights</code>（官服）</td>
     </tr>
     <tr>
       <td><strong>最近在看</strong></td>
@@ -52,11 +49,15 @@
 </table>
 
 <div align="center">
-  <img src="./assets/monado.png" width="440" alt="Monado" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/monado-divider-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/monado-divider-light.png" />
+    <img src="./assets/monado-divider-light.png" alt="Monado" width="100%" />
+  </picture>
 </div>
 
 <h3>
-  <img src="./assets/nopon-tora.png" height="64" align="absmiddle" alt="Nopon" />
+  <img src="./assets/nopon-tora.png" height="46" align="absmiddle" alt="Nopon" />
   &nbsp;自己写的小东西
 </h3>
 
@@ -68,7 +69,7 @@
           <img src="https://raw.githubusercontent.com/MiohalationM/zteplus/main/web/src/mark.svg" width="48" height="48" alt="ZTEPlus" />
         </a>
       </td>
-      <td>
+      <td width="100%">
         <a href="https://github.com/MiohalationM/zteplus"><strong>ZTEPlus</strong></a>
         &nbsp;
         <a href="https://github.com/MiohalationM/zteplus/actions/workflows/ci.yml"><img src="https://github.com/MiohalationM/zteplus/actions/workflows/ci.yml/badge.svg" alt="CI" align="absmiddle" /></a>
