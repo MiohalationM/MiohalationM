@@ -13,52 +13,9 @@
 
 ---
 
-### 状态栏
-
-<table>
-  <tbody>
-    <tr>
-      <td width="108"><strong>最近在玩</strong></td>
-      <td width="720"><code>Overwatch 2</code>（国服） · <code>Blue Archive</code>（国际服） · <code>Arknights</code>（官服）</td>
-    </tr>
-    <tr>
-      <td><strong>最近在看</strong></td>
-      <td><code>强风吹拂</code> · <code>FX 战士久留美</code></td>
-    </tr>
-    <tr>
-      <td><strong>平时在听</strong></td>
-      <td><code>异世界情绪</code> · <code>花谱</code> · <code>Roselia</code> · <code>塞壬唱片</code> · <code>许嵩</code> · <code>苏打绿</code></td>
-    </tr>
-    <tr>
-      <td><strong>平时在写</strong></td>
-      <td><code>Swift</code>（SwiftUI / AppKit） · <code>Go</code> · <code>TypeScript</code> · <code>Rust</code></td>
-    </tr>
-    <tr>
-      <td><strong>链接</strong></td>
-      <td>
-        <a href="https://steamcommunity.com/profiles/76561199868765307/">
-          <img src="https://img.shields.io/badge/Steam-%E5%BC%A5%E5%A4%AE%E5%BC%A5%E5%A4%AE%E4%BA%AE%E6%99%B6%E6%99%B6-1b2838?style=flat-square&logo=steam&logoColor=white" alt="Steam · 弥央弥央亮晶晶" align="absmiddle" />
-        </a>
-        &nbsp;
-        <a href="https://music.163.com/#/user/home?id=1957684834">
-          <img src="https://img.shields.io/badge/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90-%E5%BC%A5%E5%A4%AE%E5%BC%A5%E5%A4%AE%E4%BA%AE%E6%99%B6%E6%99%B6-C20C0C?style=flat-square&logo=neteasecloudmusic&logoColor=white" alt="网易云音乐 · 弥央弥央亮晶晶" align="absmiddle" />
-        </a>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/monado-beam-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/monado-beam-light.png" />
-    <img src="./assets/monado-beam-light.png" alt="Monado" width="100%" />
-  </picture>
-</div>
-
-<h3 align="right">
-  <img src="./assets/nopon-tora.png" height="46" align="absmiddle" alt="Nopon" />
-  &nbsp;自己写的小东西
+<h3>
+  <img src="./assets/nopon-tora.png" height="44" align="absmiddle" alt="Nopon" />
+  &nbsp;AI 工作流&nbsp;&nbsp;<a href="https://github.com/pingdotgg/t3code"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/ai-workflow-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/badges/ai-workflow-light.svg" /><img src="./assets/badges/ai-workflow-light.svg" alt="T3 Code: OpenCode · DeepSeek Harness · Codex · Antigravity" height="36" align="absmiddle" /></picture></a>
 </h3>
 
 <table>
@@ -164,6 +121,33 @@
         <br />
         <sub>macOS · Swift / SwiftUI</sub>
       </td>
+    </tr>
+  </tbody>
+</table>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/monado-beam-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/monado-beam-light.png" />
+    <img src="./assets/monado-beam-light.png" alt="Monado" width="100%" />
+  </picture>
+</div>
+
+### 状态栏
+
+<table>
+  <tbody>
+    <tr>
+      <td width="108"><strong>最近在玩</strong></td>
+      <td width="720"><code>Overwatch 2</code>（国服） · <code>Blue Archive</code>（国际服） · <code>Arknights</code>（官服）</td>
+    </tr>
+    <tr>
+      <td><strong>最近在看</strong></td>
+      <td><code>强风吹拂</code> · <code>FX 战士久留美</code></td>
+    </tr>
+    <tr>
+      <td><strong>平时在听</strong></td>
+      <td><code>异世界情绪</code> · <code>花谱</code> · <code>Roselia</code> · <code>塞壬唱片</code> · <code>许嵩</code> · <code>苏打绿</code></td>
     </tr>
   </tbody>
 </table>
