@@ -1,14 +1,3 @@
-<!-- GITRECEIPT:START -->
-<a href="https://github.com/MiohalationM/MiohalationM/tree/gitreceipt-data">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MiohalationM/MiohalationM/gitreceipt-data/cards/summary-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MiohalationM/MiohalationM/gitreceipt-data/cards/summary-light.svg" />
-    <img alt="GitReceipt external merged PRs summary for MiohalationM" src="https://raw.githubusercontent.com/MiohalationM/MiohalationM/gitreceipt-data/cards/summary-light.svg" />
-  </picture>
-</a>
-<p><sub><a href="https://raw.githubusercontent.com/MiohalationM/MiohalationM/gitreceipt-data/ledger/snapshot-bundle.json">Download offline snapshot</a></sub></p>
-<!-- GITRECEIPT:END -->
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png" />
