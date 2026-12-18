@@ -1,25 +1,55 @@
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png" />
+    <img src="./assets/banner-light.png" alt="Miohalation — お狐様の導きを！" width="100%" />
+  </picture>
 
-<h1>Miohalation</h1>
-
-<p>
-  <strong>弥央弥央亮晶晶</strong><br />
-  写点轻量趁手的实用小工具与 Apple 原生应用，偶尔也折腾路由网络和自动化<br />
-  <sub>Student developer building lightweight utilities, native Apple apps, and networking / automation tools.</sub>
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Swift-SwiftUI%20%2F%20AppKit-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
-  <img src="https://img.shields.io/badge/Go-Pure_Stdlib-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/TypeScript-Preact-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Platform-macOS%20%7C%20iOS%20%7C%20Cross--platform-111827?style=flat-square" alt="Platforms" />
-</p>
-
+  <p>
+    <sub>大家都好可爱嗼，诺彭想和大家一起玩嗼。</sub>
+  </p>
 </div>
 
 ---
 
-### 项目 · Projects
+### 状态栏
+
+<table>
+  <tbody>
+    <tr>
+      <td width="96"><strong>最近在玩</strong></td>
+      <td><code>Overwatch 2</code>（国服 · Kiriko） · <code>Blue Archive</code>（国际服） · <code>Arknights</code>（官服）</td>
+    </tr>
+    <tr>
+      <td><strong>最近在看</strong></td>
+      <td><code>强风吹拂</code> · <code>FX 战士久留美</code></td>
+    </tr>
+    <tr>
+      <td><strong>平时在听</strong></td>
+      <td><code>异世界情绪</code> · <code>花谱</code> · <code>许嵩</code> · <code>苏打绿</code></td>
+    </tr>
+    <tr>
+      <td><strong>平时在写</strong></td>
+      <td><code>Swift</code>（SwiftUI / AppKit） · <code>Go</code> · <code>TypeScript</code> · <code>Rust</code></td>
+    </tr>
+    <tr>
+      <td><strong>链接</strong></td>
+      <td>
+        <a href="https://steamcommunity.com/profiles/76561199868765307/">
+          <img src="https://img.shields.io/badge/Steam-%E5%BC%A5%E5%A4%AE%E5%BC%A5%E5%A4%AE%E4%BA%AE%E6%99%B6%E6%99%B6-1b2838?style=flat-square&logo=steam&logoColor=white" alt="Steam · 弥央弥央亮晶晶" align="absmiddle" />
+        </a>
+        &nbsp;
+        <a href="https://music.163.com/#/user/home?id=1957684834">
+          <img src="https://img.shields.io/badge/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90-%E5%BC%A5%E5%A4%AE%E5%BC%A5%E5%A4%AE%E4%BA%AE%E6%99%B6%E6%99%B6-C20C0C?style=flat-square&logo=neteasecloudmusic&logoColor=white" alt="网易云音乐 · 弥央弥央亮晶晶" align="absmiddle" />
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+### 自己写的小东西
 
 <table>
   <tbody>
@@ -33,11 +63,11 @@
         <a href="https://github.com/MiohalationM/zteplus"><strong>ZTEPlus</strong></a>
         &nbsp;
         <a href="https://github.com/MiohalationM/zteplus/actions/workflows/ci.yml"><img src="https://github.com/MiohalationM/zteplus/actions/workflows/ci.yml/badge.svg" alt="CI" align="absmiddle" /></a>
-        <a href="https://github.com/MiohalationM/zteplus/stargazers"><img src="https://img.shields.io/github/stars/MiohalationM/zteplus?style=flat-square&label=Stars&color=00ADD8" alt="Stars" align="absmiddle" /></a>
+        <a href="https://github.com/MiohalationM/zteplus/stargazers"><img src="https://img.shields.io/github/stars/MiohalationM/zteplus?style=flat-square&label=Stars&color=334155" alt="Stars" align="absmiddle" /></a>
         <br />
-        面向中兴原厂固件路由器（BE5100 / 4B8+）的零刷机、可逆开源增强控制台，附独立四端工具箱 <code>ZTEPlus-Tool</code>。
+        中兴原厂固件路由器（BE5100 / 4B8+）零刷机可逆增强控制台，附四端工具箱 <code>ZTEPlus-Tool</code>。
         <br />
-        <sub>Go (Pure Stdlib) · TypeScript / Preact · Win / macOS / Linux / Android · Zero-flash router enhancement &amp; cross-platform toolkit</sub>
+        <sub>Go · TypeScript / Preact · Win / macOS / Linux / Android</sub>
       </td>
     </tr>
     <tr>
@@ -49,29 +79,12 @@
       <td>
         <a href="https://github.com/MiohalationM/BiliArknights-IPA-Patcher"><strong>BiliArknights IPA Patcher</strong></a>
         &nbsp;
-        <a href="https://github.com/MiohalationM/BiliArknights-IPA-Patcher/releases/latest"><img src="https://img.shields.io/github/v/release/MiohalationM/BiliArknights-IPA-Patcher?style=flat-square&label=&color=0369a1" alt="Release" align="absmiddle" /></a>
-        <a href="https://github.com/MiohalationM/BiliArknights-IPA-Patcher/stargazers"><img src="https://img.shields.io/github/stars/MiohalationM/BiliArknights-IPA-Patcher?style=flat-square&label=Stars&color=0f766e" alt="Stars" align="absmiddle" /></a>
+        <a href="https://github.com/MiohalationM/BiliArknights-IPA-Patcher/releases/latest"><img src="https://img.shields.io/github/v/release/MiohalationM/BiliArknights-IPA-Patcher?style=flat-square&label=&color=0d9488" alt="Release" align="absmiddle" /></a>
+        <a href="https://github.com/MiohalationM/BiliArknights-IPA-Patcher/stargazers"><img src="https://img.shields.io/github/stars/MiohalationM/BiliArknights-IPA-Patcher?style=flat-square&label=Stars&color=334155" alt="Stars" align="absmiddle" /></a>
         <br />
-        明日方舟 B 服 iOS 离线补丁工具——在 iPhone / iPad 上十几秒生成待签名安装包。
+        明日方舟 B 服 iOS 离线补丁工具，在 iPhone / iPad 上十几秒就能打好待签名包。
         <br />
-        <sub>iOS / iPadOS · Swift / SwiftUI · Offline IPA patcher for Arknights Bilibili</sub>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="76">
-        <a href="https://github.com/MiohalationM/BiLiDropWatch">
-          <img src="https://raw.githubusercontent.com/MiohalationM/BiLiDropWatch/main/Assets/BiLiDropWatchIcon.svg" width="48" height="48" alt="BiLiDropWatch" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/MiohalationM/BiLiDropWatch"><strong>BiLiDropWatch</strong></a>
-        &nbsp;
-        <a href="https://github.com/MiohalationM/BiLiDropWatch/releases/latest"><img src="https://img.shields.io/github/v/release/MiohalationM/BiLiDropWatch?style=flat-square&label=&color=16a34a" alt="Release" align="absmiddle" /></a>
-        <a href="https://github.com/MiohalationM/BiLiDropWatch/stargazers"><img src="https://img.shields.io/github/stars/MiohalationM/BiLiDropWatch?style=flat-square&label=Stars&color=475569" alt="Stars" align="absmiddle" /></a>
-        <br />
-        专为 Apple Silicon Mac 打造的原生 B 站直播掉宝工具，后台挂机达标自动领奖并停止。
-        <br />
-        <sub>macOS 14+ (Apple Silicon) · Swift / SwiftUI · Native Bilibili live drops watcher</sub>
+        <sub>iOS / iPadOS · Swift / SwiftUI</sub>
       </td>
     </tr>
     <tr>
@@ -83,12 +96,12 @@
       <td>
         <a href="https://github.com/MiohalationM/BatteryArchive"><strong>BatteryArchive</strong></a>
         &nbsp;
-        <a href="https://github.com/MiohalationM/BatteryArchive/releases/latest"><img src="https://img.shields.io/github/v/release/MiohalationM/BatteryArchive?style=flat-square&label=&color=0071E3" alt="Release" align="absmiddle" /></a>
-        <a href="https://github.com/MiohalationM/BatteryArchive/stargazers"><img src="https://img.shields.io/github/stars/MiohalationM/BatteryArchive?style=flat-square&label=Stars&color=475569" alt="Stars" align="absmiddle" /></a>
+        <a href="https://github.com/MiohalationM/BatteryArchive/releases/latest"><img src="https://img.shields.io/github/v/release/MiohalationM/BatteryArchive?style=flat-square&label=&color=0d9488" alt="Release" align="absmiddle" /></a>
+        <a href="https://github.com/MiohalationM/BatteryArchive/stargazers"><img src="https://img.shields.io/github/stars/MiohalationM/BatteryArchive?style=flat-square&label=Stars&color=334155" alt="Stars" align="absmiddle" /></a>
         <br />
-        原生 macOS 菜单栏电池健康、离电使用与功耗记录工具，100% 本地零依赖。
+        原生 macOS 菜单栏电池健康、离电使用与功耗记录工具，纯本地零依赖。
         <br />
-        <sub>macOS 14+ (Apple Silicon) · Swift / IOKit · Native menu-bar battery health &amp; power monitor</sub>
+        <sub>macOS · Swift / IOKit</sub>
       </td>
     </tr>
     <tr>
@@ -100,19 +113,55 @@
       <td>
         <a href="https://github.com/MiohalationM/XHS_Downloader_iOS"><strong>XHS Downloader for iOS</strong></a>
         &nbsp;
-        <a href="https://github.com/MiohalationM/XHS_Downloader_iOS/releases/latest"><img src="https://img.shields.io/github/v/release/MiohalationM/XHS_Downloader_iOS?style=flat-square&label=&color=FF2442" alt="Release" align="absmiddle" /></a>
-        <a href="https://github.com/MiohalationM/XHS_Downloader_iOS/stargazers"><img src="https://img.shields.io/github/stars/MiohalationM/XHS_Downloader_iOS?style=flat-square&label=Stars&color=475569" alt="Stars" align="absmiddle" /></a>
+        <a href="https://github.com/MiohalationM/XHS_Downloader_iOS/releases/latest"><img src="https://img.shields.io/github/v/release/MiohalationM/XHS_Downloader_iOS?style=flat-square&label=&color=0d9488" alt="Release" align="absmiddle" /></a>
+        <a href="https://github.com/MiohalationM/XHS_Downloader_iOS/stargazers"><img src="https://img.shields.io/github/stars/MiohalationM/XHS_Downloader_iOS?style=flat-square&label=Stars&color=334155" alt="Stars" align="absmiddle" /></a>
         <br />
-        面向 iOS 17+ 的原生小红书无水印原件、HDR 原图与实况照片（Live Photo）下载器。
+        iOS 原生小红书无水印原图、HDR 原件与实况照片（Live Photo）保存工具。
         <br />
-        <sub>iOS / iPadOS · Swift / SwiftUI · Native lossless &amp; Live Photo downloader</sub>
+        <sub>iOS / iPadOS · Swift / SwiftUI</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="76">
+        <a href="https://github.com/MiohalationM/BAASCapture">
+          <img src="https://raw.githubusercontent.com/MiohalationM/BAASCapture/main/docs/screenshots/app-icon.png" width="48" height="48" alt="BAASCapture" />
+        </a>
+      </td>
+      <td>
+        <a href="https://github.com/MiohalationM/BAASCapture"><strong>BAASCapture</strong></a>
+        &nbsp;
+        <a href="https://github.com/MiohalationM/BAASCapture/releases/latest"><img src="https://img.shields.io/github/v/release/MiohalationM/BAASCapture?style=flat-square&label=&color=0d9488" alt="Release" align="absmiddle" /></a>
+        <a href="https://github.com/MiohalationM/BAASCapture/stargazers"><img src="https://img.shields.io/github/stars/MiohalationM/BAASCapture?style=flat-square&label=Stars&color=334155" alt="Stars" align="absmiddle" /></a>
+        <br />
+        给 BAAS 做的无损截图裁切工具，带 5 服缺口审计、MCP 服务和 macOS / Windows 原生悬浮窗。
+        <br />
+        <sub>SwiftUI · C# (WPF) · Python · MCP</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="76">
+        <a href="https://github.com/MiohalationM/BiLiDropWatch">
+          <img src="https://raw.githubusercontent.com/MiohalationM/BiLiDropWatch/main/Assets/BiLiDropWatchIcon.svg" width="48" height="48" alt="BiLiDropWatch" />
+        </a>
+      </td>
+      <td>
+        <a href="https://github.com/MiohalationM/BiLiDropWatch"><strong>BiLiDropWatch</strong></a>
+        &nbsp;
+        <a href="https://github.com/MiohalationM/BiLiDropWatch/releases/latest"><img src="https://img.shields.io/github/v/release/MiohalationM/BiLiDropWatch?style=flat-square&label=&color=0d9488" alt="Release" align="absmiddle" /></a>
+        <a href="https://github.com/MiohalationM/BiLiDropWatch/stargazers"><img src="https://img.shields.io/github/stars/MiohalationM/BiLiDropWatch?style=flat-square&label=Stars&color=334155" alt="Stars" align="absmiddle" /></a>
+        <br />
+        Apple Silicon 原生 B 站直播掉宝工具，放后台挂着达标自动领奖就停。
+        <br />
+        <sub>macOS · Swift / SwiftUI</sub>
       </td>
     </tr>
   </tbody>
 </table>
 
-### 关注方向 · Focus
+---
 
-- **跨平台系统与网络工具**：Go（纯标准库）、TypeScript / Preact、嵌入式路由零刷机增强与 DNS / 规则引擎
-- **Apple 原生开发**：Swift / SwiftUI / AppKit / IOKit，偏爱轻量、低占用、开箱即用的工具软件
-- **自动化与开源社区**：图像识别、脚本自动化与二次元/游戏实用工具
+<div align="center">
+  <img src="https://count.getloli.com/@MiohalationM?name=MiohalationM&theme=moebooru&padding=6&offset=0&align=top&scale=0.8&pixelated=1&darkmode=auto" alt="Visitor Counter" />
+  <br />
+  <sub>「お狐様の導きを！」 · Let the Kitsune guide you.</sub>
+</div>
