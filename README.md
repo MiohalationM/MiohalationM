@@ -6,7 +6,8 @@
   </picture>
 
   <p>
-    <sub>大家都好可爱嗼，诺彭想和大家一起玩嗼。</sub>
+    <img src="./assets/nopon-riki.png" height="56" align="absmiddle" alt="Nopon" />
+    &nbsp;&nbsp;大家都好可爱嗼，诺彭想和大家一起玩嗼。
   </p>
 </div>
 
@@ -17,8 +18,11 @@
 <table>
   <tbody>
     <tr>
-      <td width="96"><strong>最近在玩</strong></td>
+      <td width="92"><strong>最近在玩</strong></td>
       <td><code>Overwatch 2</code>（国服 · Kiriko） · <code>Blue Archive</code>（国际服） · <code>Arknights</code>（官服）</td>
+      <td align="center" width="168" rowspan="5">
+        <img src="./assets/nopon-pair.png" width="144" alt="Nopon" />
+      </td>
     </tr>
     <tr>
       <td><strong>最近在看</strong></td>
@@ -49,7 +53,10 @@
 
 ---
 
-### 自己写的小东西
+<h3>
+  <img src="./assets/nopon-tora.png" height="42" align="absmiddle" alt="Nopon" />
+  &nbsp;自己写的小东西
+</h3>
 
 <table>
   <tbody>
@@ -162,6 +169,4 @@
 
 <div align="center">
   <img src="https://count.getloli.com/@MiohalationM?name=MiohalationM&theme=moebooru&padding=6&offset=0&align=top&scale=0.8&pixelated=1&darkmode=auto" alt="Visitor Counter" />
-  <br />
-  <sub>「お狐様の導きを！」 · Let the Kitsune guide you.</sub>
 </div>
