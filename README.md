@@ -6,7 +6,7 @@
   </picture>
 
   <p>
-    <img src="./assets/nopon-riki.png" height="56" align="absmiddle" alt="Nopon" />
+    <img src="./assets/nopon-riki.png" height="84" align="absmiddle" alt="Nopon" />
     &nbsp;&nbsp;大家都好可爱嗼，诺彭想和大家一起玩嗼。
   </p>
 </div>
@@ -20,8 +20,8 @@
     <tr>
       <td width="92"><strong>最近在玩</strong></td>
       <td><code>Overwatch 2</code>（国服 · Kiriko） · <code>Blue Archive</code>（国际服） · <code>Arknights</code>（官服）</td>
-      <td align="center" width="168" rowspan="5">
-        <img src="./assets/nopon-pair.png" width="144" alt="Nopon" />
+      <td align="center" width="224" rowspan="5">
+        <img src="./assets/nopon-pair.png" width="204" alt="Nopon" />
       </td>
     </tr>
     <tr>
@@ -54,7 +54,7 @@
 ---
 
 <h3>
-  <img src="./assets/nopon-tora.png" height="42" align="absmiddle" alt="Nopon" />
+  <img src="./assets/nopon-tora.png" height="64" align="absmiddle" alt="Nopon" />
   &nbsp;自己写的小东西
 </h3>
 
