@@ -40,16 +40,16 @@
     <tr>
       <td align="center" width="76">
         <a href="https://github.com/MiohalationM/BiliArknights-IPA-Patcher">
-          <img src="https://raw.githubusercontent.com/MiohalationM/BiliArknights-IPA-Patcher/main/docs/assets/app-icon.png" width="48" height="48" alt="BiliArknights IPA Patcher" />
+          <img src="https://raw.githubusercontent.com/MiohalationM/BiliArknights-IPA-Patcher/main/docs/assets/app-icon.png" width="48" height="48" alt="Arknights+ IPA Patcher" />
         </a>
       </td>
       <td>
-        <a href="https://github.com/MiohalationM/BiliArknights-IPA-Patcher"><strong>BiliArknights IPA Patcher</strong></a>
+        <a href="https://github.com/MiohalationM/BiliArknights-IPA-Patcher"><strong>Arknights+ IPA Patcher</strong></a>
         &nbsp;
         <a href="https://github.com/MiohalationM/BiliArknights-IPA-Patcher/releases/latest"><img src="https://img.shields.io/github/v/release/MiohalationM/BiliArknights-IPA-Patcher?style=flat-square&label=&color=0d9488" alt="Release" align="absmiddle" /></a>
         <a href="https://github.com/MiohalationM/BiliArknights-IPA-Patcher/stargazers"><img src="https://img.shields.io/github/stars/MiohalationM/BiliArknights-IPA-Patcher?style=flat-square&label=Stars&color=334155" alt="Stars" align="absmiddle" /></a>
         <br />
-        明日方舟 B 服 iOS 离线补丁工具，在 iPhone / iPad 上十几秒就能打好待签名包。
+        明日方舟 iOS 离线增强工具（<code>AKPatcher</code>），添加 B 服支持，并解锁 120Hz 高刷、黑屏降帧挂机、局内悬浮控制台与图标多开。
         <br />
         <sub>iOS / iPadOS · Swift / SwiftUI</sub>
       </td>
