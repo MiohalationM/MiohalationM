@@ -39,6 +39,27 @@
     </tr>
     <tr>
       <td align="center" width="76">
+        <a href="https://github.com/gitreceipt/gitreceipt">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gitreceipt/gitreceipt/main/docs/assets/brand/avatar-dark.png" />
+            <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gitreceipt/gitreceipt/main/docs/assets/brand/avatar-light.png" />
+            <img src="https://raw.githubusercontent.com/gitreceipt/gitreceipt/main/docs/assets/brand/avatar-light.png" width="48" height="48" alt="GitReceipt" />
+          </picture>
+        </a>
+      </td>
+      <td>
+        <a href="https://github.com/gitreceipt/gitreceipt"><strong>GitReceipt</strong></a>
+        &nbsp;
+        <a href="https://github.com/gitreceipt/gitreceipt/releases/latest"><img src="https://img.shields.io/github/v/release/gitreceipt/gitreceipt?style=flat-square&label=&color=0d9488" alt="Release" align="absmiddle" /></a>
+        <a href="https://github.com/gitreceipt/gitreceipt/stargazers"><img src="https://img.shields.io/github/stars/gitreceipt/gitreceipt?style=flat-square&label=Stars&color=334155" alt="Stars" align="absmiddle" /></a>
+        <br />
+        给 GitHub 主页自动生成深浅双色外部 PR 贡献小票，零 PAT、不污染 <code>main</code> 分支，支持 Sigstore 与比特币锚定离线验真。
+        <br />
+        <sub>TypeScript · GitHub Actions · Sigstore · OpenTimestamps</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="76">
         <a href="https://github.com/MiohalationM/BiliArknights-IPA-Patcher">
           <img src="https://raw.githubusercontent.com/MiohalationM/BiliArknights-IPA-Patcher/main/docs/assets/app-icon.png" width="48" height="48" alt="Arknights+ IPA Patcher" />
         </a>
@@ -125,25 +146,6 @@
   </tbody>
 </table>
 
-### 开源贡献
-
-<div align="center">
-
-<!-- GITRECEIPT:START -->
-<a href="https://github.com/MiohalationM/MiohalationM/tree/gitreceipt-data">
-  <picture>
-    <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MiohalationM/MiohalationM/gitreceipt-data/cards/compact-dark.svg" />
-    <source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/MiohalationM/MiohalationM/gitreceipt-data/cards/compact-light.svg" />
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MiohalationM/MiohalationM/gitreceipt-data/cards/summary-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MiohalationM/MiohalationM/gitreceipt-data/cards/summary-light.svg" />
-    <img alt="MiohalationM 的 GitReceipt 外部仓库已合并 PR 汇总" src="https://raw.githubusercontent.com/MiohalationM/MiohalationM/gitreceipt-data/cards/summary-light.svg" />
-  </picture>
-</a>
-<p><sub><a href="https://gitreceipt.org/?u=MiohalationM&amp;lang=zh">验证这张凭条</a> · <a href="https://raw.githubusercontent.com/MiohalationM/MiohalationM/gitreceipt-data/ledger/snapshot-bundle.json">下载离线快照</a></sub></p>
-<!-- GITRECEIPT:END -->
-
-</div>
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/monado-beam-dark.png" />
@@ -152,27 +154,45 @@
   </picture>
 </div>
 
-### 状态栏
-
 <table>
   <tbody>
     <tr>
-      <td width="108"><strong>最近在玩</strong></td>
-      <td width="720"><code>Overwatch 2</code>（国服） · <code>Blue Archive</code>（国际服） · <code>Arknights</code>（官服）</td>
-    </tr>
-    <tr>
-      <td><strong>最近在看</strong></td>
-      <td><code>强风吹拂</code> · <code>FX 战士久留美</code></td>
-    </tr>
-    <tr>
-      <td><strong>平时在听</strong></td>
-      <td><code>异世界情绪</code> · <code>花谱</code> · <code>Roselia</code> · <code>塞壬唱片</code> · <code>许嵩</code> · <code>苏打绿</code></td>
+      <td width="440" valign="top">
+        <h3>状态栏</h3>
+        <p>
+          <strong>最近在玩</strong><br />
+          <code>Overwatch 2</code>（国服）<br />
+          <code>Blue Archive</code>（国际服）<br />
+          <code>Arknights</code>（官服）
+        </p>
+        <p>
+          <strong>最近在看</strong><br />
+          <code>强风吹拂</code> · <code>FX 战士久留美</code>
+        </p>
+        <p>
+          <strong>平时在听</strong><br />
+          <code>异世界情绪</code> · <code>花谱</code> · <code>Roselia</code><br />
+          <code>塞壬唱片</code> · <code>许嵩</code> · <code>苏打绿</code>
+        </p>
+        <br />
+        <div align="center">
+          <img src="https://count.getloli.com/@MiohalationM?name=MiohalationM&theme=moebooru&padding=6&offset=0&align=top&scale=0.8&pixelated=1&darkmode=auto" alt="Visitor Counter" />
+        </div>
+      </td>
+      <td width="356" align="center" valign="middle">
+<!-- GITRECEIPT:START -->
+        <a href="https://github.com/MiohalationM/MiohalationM/tree/gitreceipt-data">
+          <picture>
+            <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MiohalationM/MiohalationM/gitreceipt-data/cards/compact-dark.svg" />
+            <source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/MiohalationM/MiohalationM/gitreceipt-data/cards/compact-light.svg" />
+            <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MiohalationM/MiohalationM/gitreceipt-data/cards/summary-dark.svg" />
+            <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MiohalationM/MiohalationM/gitreceipt-data/cards/summary-light.svg" />
+            <img alt="MiohalationM 的 GitReceipt 外部仓库已合并 PR 汇总" src="https://raw.githubusercontent.com/MiohalationM/MiohalationM/gitreceipt-data/cards/summary-light.svg" width="316" />
+          </picture>
+        </a>
+        <p><sub><a href="https://gitreceipt.org/?u=MiohalationM&amp;lang=zh">验证这张凭条</a> · <a href="https://raw.githubusercontent.com/MiohalationM/MiohalationM/gitreceipt-data/ledger/snapshot-bundle.json">下载离线快照</a></sub></p>
+<!-- GITRECEIPT:END -->
+      </td>
     </tr>
   </tbody>
 </table>
-
----
-
-<div align="center">
-  <img src="https://count.getloli.com/@MiohalationM?name=MiohalationM&theme=moebooru&padding=6&offset=0&align=top&scale=0.8&pixelated=1&darkmode=auto" alt="Visitor Counter" />
-</div>
