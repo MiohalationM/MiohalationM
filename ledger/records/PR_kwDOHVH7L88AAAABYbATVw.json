@@ -1,0 +1,88 @@
+{
+  "schema": "https://gitreceipt.org/envelope/v0.1",
+  "recordId": "PR_kwDOHVH7L88AAAABYbATVw",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOHVH7L88AAAABYbATVw",
+        "digest": {
+          "sha256": "c389d22575d350fced2c17116114c30d132fcabcbc8604f7d37d007d7240efcf",
+          "sha384": "2e6e8fa82968082139b368100962708b0e2a314575d1bebb0d71952f46a0362ed5f7cbea7f37e230858adbd7e6fde598",
+          "sha3_256": "7e1ada75238b817f6e9b2699bbc3f8ddec0501ccec25e2552f7fd497cfbf9589"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.org/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-20T19:56:29.317Z",
+      "captureMode": "incremental",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@4bc2aa76626d759317ac8ba0db6c9a63b870791e",
+        "workflowSha": "4bc2aa76626d759317ac8ba0db6c9a63b870791e",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 74997410,
+        "loginAtCapture": "MiohalationM",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 491911983,
+        "nodeId": "R_kgDOHVH7Lw",
+        "fullNameAtCapture": "rzashakeri/beautify-github-profile",
+        "ownerId": 62311769,
+        "ownerType": "User",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2022-05-13T13:39:42Z",
+        "starsAtCapture": 12649,
+        "primaryLanguage": null,
+        "licenseSpdx": "CC0-1.0"
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOHVH7L88AAAABYbATVw",
+        "number": 151,
+        "title": "Add GitReceipt to Widgets",
+        "state": "MERGED",
+        "createdAt": "2026-12-20T08:52:43Z",
+        "mergedAt": "2026-12-20T09:21:39Z",
+        "closedAt": "2026-12-20T09:21:39Z",
+        "baseRefName": "master",
+        "headCommitSha": "bef84136ad89064c367349e17341cd2ef0c05289",
+        "mergeCommitSha": "f38db03dc3a8f993527f6b4b44374da42f4ebfd9",
+        "gitObjects": {
+          "mergeCommitTreeSha": "87e2f8295b45115808a1fa98524b9f33f45297e0",
+          "mergeCommitParentShas": [
+            "7d6217b83e47955b8f6bb5a0a458271c77a97af6",
+            "bef84136ad89064c367349e17341cd2ef0c05289"
+          ]
+        },
+        "mergedBy": {
+          "userId": 62311769,
+          "loginAtCapture": "rzashakeri"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "additions": 15,
+        "deletions": 0,
+        "changedFiles": 1,
+        "diffStatus": "hashed",
+        "diffSizeBytes": 1332
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-20T19:56:29.317Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "rzashakeri/beautify-github-profile"
+  }
+}

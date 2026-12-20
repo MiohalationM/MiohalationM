@@ -1,0 +1,7 @@
+{
+  "schema": "https://gitreceipt.org/origin-receipt/v0.2",
+  "recordId": "PR_kwDOHVH7L88AAAABYbATVw",
+  "commitSha": "f38db03dc3a8f993527f6b4b44374da42f4ebfd9",
+  "payload": "tree 87e2f8295b45115808a1fa98524b9f33f45297e0\nparent 7d6217b83e47955b8f6bb5a0a458271c77a97af6\nparent bef84136ad89064c367349e17341cd2ef0c05289\nauthor Reza Shakeri <rzashakeri@gmail.com> 1797758498 +0330\ncommitter GitHub <noreply@github.com> 1797758498 +0330\n\nMerge pull request #151 from MiohalationM/add-gitreceipt-widget",
+  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrJ54iCRC1aQ7uu5UhlAAAECEQACjCFylbpb5IIcALlg9vWvix\nhCYi72ahW2EjcLiw+5B1nOc0LZFu0uJf3pixw1+9pEWWLuh0aaMCXbuJyouVPVjC\nnG7wquSqk9GGvN4eVbltuYVHfqt+ZXeebKcLSqh7D26wOZogxF5hJxDP1695F1vI\nQMTMJxPnJExdNhBLbbwRUocTcZoIT3G78NubGlrq1GxdtGpMC3/2OgG2STtXdLOF\ncUmVxhUktcowFeCDaFGX5NLgDI4kSn1ngiPgmEQhegMhqkMvBb8ECAio4PfQ/kaT\nN9/0ww3Azs1KKB9bL8El91Ehusy8WXh9r8i/ZwkHnCqxaGf8EMSLWoFm9qg8yHqu\nZlmr4SIvckoG2nh+zyBJ7ywuIBbLgYDW1Wi0R99LCbPHFzDlE5fm6VvUnoCyYFFJ\nlUmBiFEhY38wykxXOJSKFuvBzCcszhoJBiC7phHeLqGOJ4K3trm05XGWFKV3dda5\nREWDGMQqetAqStHAEQCPPhqPMuxqZzSyMZ6SqQxIxaWcxmkje43jSJbEz2ikd26L\nDurP++SqYrJCpLl+tUscA6/oZbALxmv+i1/O+kOHjuENRlJfBMpodGUwCE0/2LGF\ncDJJq9xTrwZjpmUXIJZZh13FMNjhoU/RPGUo1uuOmE9pHM8xRaw+XdeFzk0cS7Q+\nfKRtd2NZtK7p1HNBwTVY\n=Fml5\n-----END PGP SIGNATURE-----\n"
+}

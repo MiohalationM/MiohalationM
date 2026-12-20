@@ -1,7 +1,11 @@
 {
-  "schema": "https://gitreceipt.dev/leaves/v0.1",
+  "schema": "https://gitreceipt.org/leaves/v0.1",
   "hashAlgorithm": "sha256",
   "leaves": [
+    {
+      "recordId": "PR_kwDOHVH7L88AAAABYbATVw",
+      "leafDigest": "bce5fd0c39ddbdaf454e32a40a206262c52150746de610269b3eec524dd70885"
+    },
     {
       "recordId": "PR_kwDOKMOiQ88AAAABX2a_DA",
       "leafDigest": "ae1dcfe30c26f7b426d139025d0a3f0ec6d600a3f9bccea5a883a8bc9d2459e5"
