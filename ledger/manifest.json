@@ -1,6 +1,6 @@
 {
   "schema": "https://gitreceipt.org/manifest/v0.1",
-  "generatedAt": "2026-12-20T19:56:29.317Z",
+  "generatedAt": "2026-12-20T21:43:27.858Z",
   "attestationMode": "p1-attested",
   "contributor": {
     "userId": 74997410,
@@ -10,21 +10,21 @@
     "backfillCompleted": true,
     "backfillCursorYear": null,
     "backfillProgress": {
-      "discovered": 7,
-      "processed": 7
+      "discovered": 8,
+      "processed": 8
     },
-    "lastIncrementalCursor": "2026-12-20T19:56:29.317Z",
-    "lastHeartbeatAt": "2026-12-20T19:56:29.317Z",
-    "lastProbeAt": "2026-12-20T19:56:29.317Z"
+    "lastIncrementalCursor": "2026-12-20T21:43:27.858Z",
+    "lastHeartbeatAt": "2026-12-20T21:43:27.858Z",
+    "lastProbeAt": "2026-12-20T21:43:27.858Z"
   },
   "stats": {
-    "totalExternalMergedPRs": 7,
-    "attestedMergedPRs": 7,
+    "totalExternalMergedPRs": 8,
+    "attestedMergedPRs": 8,
     "retainedUnverifiedCount": 0,
-    "uniqueExternalRepos": 4,
+    "uniqueExternalRepos": 5,
     "anchoredRecords": 0,
     "pendingAnchorRecords": 0,
-    "upstreamAliveRepos": 4,
+    "upstreamAliveRepos": 5,
     "upstreamArchivedRepos": 0,
     "upstreamGoneRepos": 0,
     "latestConfirmedBitcoinBlock": null
@@ -36,9 +36,9 @@
     "excludeSelfMerged": true,
     "blacklistedRepoIds": [],
     "showStats": false,
-    "shownCount": 7,
-    "collectedCount": 7,
-    "attestedCount": 7
+    "shownCount": 8,
+    "collectedCount": 8,
+    "attestedCount": 8
   },
   "policyVersion": "2026.12"
 }

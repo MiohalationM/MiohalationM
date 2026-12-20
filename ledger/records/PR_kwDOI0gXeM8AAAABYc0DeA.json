@@ -1,0 +1,87 @@
+{
+  "schema": "https://gitreceipt.org/envelope/v0.1",
+  "recordId": "PR_kwDOI0gXeM8AAAABYc0DeA",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOI0gXeM8AAAABYc0DeA",
+        "digest": {
+          "sha256": "8d7f76cff24f7703fac899f2ffe9aa95131dfe9804540dce1b02e50cd566fa73",
+          "sha384": "e3f622734d7142e59447dba01e306537911ae4b89d90ff9ee45bd8f0ea254a9197d9b2694c9dbc9682854d84f8b3671d",
+          "sha3_256": "267d56a34ff5e1c6cff300a5be5f81f612b605d1817f1c5374351b5970622e03"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.org/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-20T21:43:27.858Z",
+      "captureMode": "incremental",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4a629761d48caa5e9ac58db61030d57e69951f3",
+        "workflowSha": "e4a629761d48caa5e9ac58db61030d57e69951f3",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 74997410,
+        "loginAtCapture": "MiohalationM",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 591927160,
+        "nodeId": "R_kgDOI0gXeA",
+        "fullNameAtCapture": "roypriyanshu02/awesome-github-profile-readme",
+        "ownerId": 62667551,
+        "ownerType": "User",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2023-01-22T11:30:04Z",
+        "starsAtCapture": 203,
+        "primaryLanguage": "JavaScript",
+        "licenseSpdx": "NOASSERTION"
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOI0gXeM8AAAABYc0DeA",
+        "number": 158,
+        "title": "add(tools): add GitReceipt to Tools",
+        "state": "MERGED",
+        "createdAt": "2026-12-20T12:36:21Z",
+        "mergedAt": "2026-12-20T20:42:04Z",
+        "closedAt": "2026-12-20T20:42:04Z",
+        "baseRefName": "main",
+        "headCommitSha": "cb6bd6f6895b121d7a3373e4f08fba0e0ec1c3d1",
+        "mergeCommitSha": "ac705dbdd9ba9e24f481136a59a35f7afb79cacd",
+        "gitObjects": {
+          "mergeCommitTreeSha": "e7eb2d054e383c09c8fde406367911ac9e77a0fb",
+          "mergeCommitParentShas": [
+            "5575b63f161e40d2665bbbf0d9fa3c04fa1d44e0"
+          ]
+        },
+        "mergedBy": {
+          "userId": 62667551,
+          "loginAtCapture": "roypriyanshu02"
+        },
+        "authorAssociation": "NONE",
+        "additions": 1,
+        "deletions": 0,
+        "changedFiles": 1,
+        "diffStatus": "hashed",
+        "diffSizeBytes": 1521
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-20T21:43:27.858Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "roypriyanshu02/awesome-github-profile-readme"
+  }
+}

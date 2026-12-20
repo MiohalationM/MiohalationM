@@ -1,0 +1,7 @@
+{
+  "schema": "https://gitreceipt.org/origin-receipt/v0.2",
+  "recordId": "PR_kwDOI0gXeM8AAAABYc0DeA",
+  "commitSha": "ac705dbdd9ba9e24f481136a59a35f7afb79cacd",
+  "payload": "tree e7eb2d054e383c09c8fde406367911ac9e77a0fb\nparent 5575b63f161e40d2665bbbf0d9fa3c04fa1d44e0\nauthor Miohalation <74997410+MiohalationM@users.noreply.github.com> 1797799323 +0800\ncommitter GitHub <noreply@github.com> 1797799323 +0530\n\nadd(tools): add GitReceipt to Tools (#158)",
+  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrKD2bCRC1aQ7uu5UhlAAAfeoQAGFVrmWMRQTv1UTxtRwp5RF/\nYUo5PjMlp/IKJJt0IsVGIJb6jFFcaS7VaSMAJlEIqnLNpN+CCDvo8dvDZfFnrzyE\n6Sg+R5zemZuHnlgevtya+VTj9xsubKNZA7S+NAtU0a1l+OTN+IqB7n/ALShl0ySY\n72UeTjKbh7cJFcV+Gd3E/D/SOLklcKlzlPlnpEUTDrlVgEqwIrRpLrZNv38p/7Yy\noFZM84ycwMig5F9ZiYDhVSnlptSrGscqIQi/yBTGd5MwQ9mUTFroWfOtA2LRBe71\nQJNnBGQDUTb5s9GzNhDL+v/AeA/gh/2P3brgS+1r90t9hx2EY4LVxTRYg/KBeZJC\nRoXfOFLOkx5MJrZxvNHtJGlsKSiDIqpl0/GbDYwexZ6l8M2i0fV2Q8Te3ZxJmjNE\n3Cu12q5FIq6xGArbHDc3a+gfFOoCI4Wvbiwy+EP4SYcZG6EZEts7nMtpG02oB0dv\nysoKyK1Ni+w6oCTwh4RUhcKJf3/uISTwpN9ILhT2a2pYxdo+BS3Wa9vzPVhHkK/a\nQp9A/kVa62WwA0wYZZyVuC/GrDvjVfw0Epe/pRK0kgoASV6rzAJHP74HKCm+5D/O\n1iCC/848F7g5hXIXk3XiID1pH6LPkG4LcG1Cb7sNw7r/5HkyvUItyrxPQ0S2GD2R\nuf3a6jbmZ2d35/qweRuv\n=Gm3V\n-----END PGP SIGNATURE-----\n"
+}
