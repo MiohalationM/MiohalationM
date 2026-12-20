@@ -53,7 +53,7 @@
         <a href="https://github.com/gitreceipt/gitreceipt/releases/latest"><img src="https://img.shields.io/github/v/release/gitreceipt/gitreceipt?style=flat-square&label=&color=0d9488" alt="Release" align="absmiddle" /></a>
         <a href="https://github.com/gitreceipt/gitreceipt/stargazers"><img src="https://img.shields.io/github/stars/gitreceipt/gitreceipt?style=flat-square&label=Stars&color=334155" alt="Stars" align="absmiddle" /></a>
         <br />
-        给 GitHub 主页自动生成深浅双色外部 PR 贡献小票，零 PAT、不污染 <code>main</code> 分支，支持 Sigstore 与比特币锚定离线验真。
+        给 GitHub 主页自动生成深浅双色外部 PR 贡献小票，零 PAT、不污染 <code>main</code> 分支，支持浏览器与命令行离线核验。
         <br />
         <sub>TypeScript · GitHub Actions · Sigstore · OpenTimestamps</sub>
       </td>
