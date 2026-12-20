@@ -23,16 +23,15 @@
     <tr>
       <td align="center" width="76">
         <a href="https://github.com/MiohalationM/zteplus">
-          <img src="https://raw.githubusercontent.com/MiohalationM/zteplus/main/web/src/mark.svg" width="48" height="48" alt="ZTEPlus" />
+          <img src="./assets/zteplus-mark.svg" width="48" height="48" alt="ZTEPlus" />
         </a>
       </td>
       <td width="720">
         <a href="https://github.com/MiohalationM/zteplus"><strong>ZTEPlus</strong></a>
         &nbsp;
-        <a href="https://github.com/MiohalationM/zteplus/actions/workflows/ci.yml"><img src="https://github.com/MiohalationM/zteplus/actions/workflows/ci.yml/badge.svg" alt="CI" align="absmiddle" /></a>
         <a href="https://github.com/MiohalationM/zteplus/stargazers"><img src="https://img.shields.io/github/stars/MiohalationM/zteplus?style=flat-square&label=Stars&color=334155" alt="Stars" align="absmiddle" /></a>
         <br />
-        中兴原厂固件路由器（BE5100 / 4B8+）零刷机可逆增强控制台，附四端工具箱 <code>ZTEPlus-Tool</code>。
+        中兴原厂固件路由器零刷机可逆增强套件，附四端工具箱 <code>ZTEPlus-Tool</code>（架构整理中）。
         <br />
         <sub>Go · TypeScript / Preact · Win / macOS / Linux / Android</sub>
       </td>
