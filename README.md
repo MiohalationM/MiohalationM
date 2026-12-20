@@ -139,7 +139,7 @@
     <img alt="MiohalationM 的 GitReceipt 外部仓库已合并 PR 汇总" src="https://raw.githubusercontent.com/MiohalationM/MiohalationM/gitreceipt-data/cards/summary-light.svg" />
   </picture>
 </a>
-<p><sub><a href="https://gitreceipt.github.io/gitreceipt/?u=MiohalationM&amp;lang=zh">验证这张凭条</a> · <a href="https://raw.githubusercontent.com/MiohalationM/MiohalationM/gitreceipt-data/ledger/snapshot-bundle.json">下载离线快照</a></sub></p>
+<p><sub><a href="https://gitreceipt.org/?u=MiohalationM&amp;lang=zh">验证这张凭条</a> · <a href="https://raw.githubusercontent.com/MiohalationM/MiohalationM/gitreceipt-data/ledger/snapshot-bundle.json">下载离线快照</a></sub></p>
 <!-- GITRECEIPT:END -->
 
 </div>
