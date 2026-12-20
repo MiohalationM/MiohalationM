@@ -1,0 +1,7 @@
+{
+  "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+  "recordId": "PR_kwDOQF1KNc8AAAABX2UXgQ",
+  "commitSha": "44e07d14de663f6e692c6b29c0c75da3aa76972c",
+  "payload": "tree 4d57de816f0686458270e5587b66300df8d7fe23\nparent d373409495d92c38aa4cc7ff2a54e79942b306df\nauthor Miohalation <74997410+MiohalationM@users.noreply.github.com> 1797609100 +0800\ncommitter GitHub <noreply@github.com> 1797609100 +0800\n\nfix(backend): 延长冷启动等待并清理启动失败或取消后遗留的进程 (#215)\n\n统一启动和重启的就绪检查，等待最多 300 秒，在后端提前退出时立即报告错误，失败时回收进程并保护已替换的 PID 文件。\n\n慢启动提示测试通过探测次数控制就绪时机，避免调度延迟跳过提示窗口。",
+  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrJVaMCRC1aQ7uu5UhlAAAQ3wQAHCRz93FXtgTQH/GL7uOtu8p\n3d4wODnlZwevmBkN3S8sl/r1kAC2fMwveslpnHPXpsuAWjIOr4/g/jw4fbG69rmb\nh5HaC1JM6oaLV7by//EvhJNahyeAXxR6P2KEwu4lhfhY5rDVdvPNf1WEApZmYz0s\n4GPSHtnR5L96OUa11USW1b0Jhj0JIjer1kITQjaRfbKByfJ3x+7rVAfGNXtUUFnW\nqSd1nghgQZhCbxAfjT6aGs07ZjtXaiwmQsR01aevHCGfS5REeWcjB5hC0ye+ZomB\nfUUlhE6sd/7lnh77zgAYBjkFgJqt2N9UCS/eRv9oialur31GKZirayknYCJ4P0W/\nDQJf5YInrAenB/F6cSEVNuf+OvBZtKMtttGgOWiIN53wrAhGRRZOp37KjaVkSwVx\nbgVCNaiwuaEsR414lp8cWzpc1ias/o+c/FBcKC5Y7qS+G6Jzn8OXam5r4LQ2IExS\nwRvO9hWpHKJ4G5Sp+Uu3rpwbMna0xPSm/YD2RmEU0kM0435qvvBenLi6xMeb4B4W\nvHsgyxemeSnm+HGwSAoIhOxJzdPGLL9mKkYjotmEB9044TSgjiLgUKtUwJyUk2O7\nTR30hegeEe8NOwnQaacRcGbSsjxuIFVX3SvhqVTd6zbqTttMdBjf+zMNUL1cuKkF\nL3bBT4c0bNPNUbRssHX9\n=LBxq\n-----END PGP SIGNATURE-----\n"
+}

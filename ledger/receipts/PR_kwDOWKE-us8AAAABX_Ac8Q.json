@@ -1,0 +1,7 @@
+{
+  "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+  "recordId": "PR_kwDOWKE-us8AAAABX_Ac8Q",
+  "commitSha": "457826f281e965e981b9fa9128057a003228bb39",
+  "payload": "tree b9db17834f434139406733b177bec880ad97cfbb\nparent 603934d91e8c91b08226f800e41f3ae925f2aec0\nparent 60ad41e57229e5b037c47f829f826d40856b87bc\nauthor Naptila <2628891679@qq.com> 1797659691 +0800\ncommitter GitHub <noreply@github.com> 1797659691 +0800\n\nMerge pull request #3 from MiohalationM/feat/loon-support\n\nfeat: add Loon plugin and script support",
+  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrJhwrCRC1aQ7uu5UhlAAArHMQAKQzSzLlFfoWKfdUo55qX4hU\nU03in/NGc9FK3pmp95I81lV98gCKts6ZB0b5x9xgEkYsi4K/w3cWWm8Lnqj0yNTI\nlOmsZI3kNa2+twRv0BFrIglmK11QvdC9Z91m2DLsaHVUY3F9K5YxHzUSxCRTmfpm\n+K98ReUOhMX0HWFQ2xhg+PDxRIeJ+V826lGRLNQnibtD/eikwpqMxQKQTb807SQb\nNn2iJQ/UixLxC9xBCFfnlDED30BF2Yu+oL/Zojq6DqFAhTOBX6L8LBMiBgOqBORw\nY0FBtHsvAPIAykFfxzIwqCfEvGZeaCSeFaOCk0ibQaime/m3dznXdzBZK4m2T5ce\nwJgPRE+nssEVVbY2ecNQyERYTgvCPyt0ZYlilt6y7lr0sSOAao55kdVRpDhm+fhq\nqJHN9ceqDJqYHPJdv9eYISceD/ZzkzHY6/1L3Oe+zoIUVr6HeXFr4IHOGD+DY6tL\njmP1ZmBJokZieGohA/Dq1rBwYE1bZspn9RvtYse/9tCOM1r3bdYCfiVvXIvDkrs+\nHrjbZIkvJ9pbXTZ/95nUWcJlMcpf2NwY01uUTabSuiNP0mjLqdajhVPaOlEPYzja\nLnPLfqVi7YsiX6fog5LzfE7lbfMRPj9xwmeaMcxS4PU06QUvNKrrLFklnrh1a1C0\ndf+d4IsHOw6QIUXX4QGd\n=a8Uz\n-----END PGP SIGNATURE-----\n"
+}

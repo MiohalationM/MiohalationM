@@ -1,0 +1,885 @@
+{
+  "schema": "https://gitreceipt.dev/snapshot-bundle/v0.2",
+  "format": "snapshot",
+  "generatedAt": "2026-12-20T03:34:47.920Z",
+  "head": {
+    "schema": "https://gitreceipt.dev/envelope/v0.1",
+    "canonicalization": "rfc8785",
+    "bundle": {
+      "mediaType": "application/vnd.dev.sigstore.bundle.v0.3+json",
+      "verificationMaterial": {
+        "certificate": {
+          "rawBytes": "MIIHQDCCBsagAwIBAgIUPeaChnV2I2fBffzUS0TYmvqonv8wCgYIKoZIzj0EAwMwNzEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MR4wHAYDVQQDExVzaWdzdG9yZS1pbnRlcm1lZGlhdGUwHhcNMjYxMjIwMDMzNDU1WhcNMjYxMjIwMDM0NDU1WjAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAERGOJMgat/D+r8zLY3NfvvmQvDROgMPXbnMMLga6QCjPu5Ky/X2qzOvp8CCnobxfpeqxSEyWfWbQ9CEACsxaWMKOCBeUwggXhMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDAzAfBgNVHSMEGDAWgBTf0+nPViQRlvmo2OkoVaLGLhhkPzB6BgNVHREBAf8EcDBuhmxodHRwczovL2dpdGh1Yi5jb20vZ2l0cmVjZWlwdC9naXRyZWNlaXB0Ly5naXRodWIvd29ya2Zsb3dzL3N5bmMueW1sQDdmNDU2MjMyYjliYWNlNDE1ZDVlM2FiYTk0MDM2NWE5MDAxZjNkMzAwOQYKKwYBBAGDvzABAQQraHR0cHM6Ly90b2tlbi5hY3Rpb25zLmdpdGh1YnVzZXJjb250ZW50LmNvbTASBgorBgEEAYO/MAECBARwdXNoMDYGCisGAQQBg78wAQMEKGI3YmM4MzYwYmIyYjI4YmY2ZjhlY2RhZDc0NGIyMzhiNTE5NWM4YjYwHQYKKwYBBAGDvzABBAQPR2l0UmVjZWlwdCBTeW5jMCcGCisGAQQBg78wAQUEGU1pb2hhbGF0aW9uTS9NaW9oYWxhdGlvbk0wHQYKKwYBBAGDvzABBgQPcmVmcy9oZWFkcy9tYWluMDsGCisGAQQBg78wAQgELQwraHR0cHM6Ly90b2tlbi5hY3Rpb25zLmdpdGh1YnVzZXJjb250ZW50LmNvbTB8BgorBgEEAYO/MAEJBG4MbGh0dHBzOi8vZ2l0aHViLmNvbS9naXRyZWNlaXB0L2dpdHJlY2VpcHQvLmdpdGh1Yi93b3JrZmxvd3Mvc3luYy55bWxAN2Y0NTYyMzJiOWJhY2U0MTVkNWUzYWJhOTQwMzY1YTkwMDFmM2QzMDA4BgorBgEEAYO/MAEKBCoMKDdmNDU2MjMyYjliYWNlNDE1ZDVlM2FiYTk0MDM2NWE5MDAxZjNkMzAwHQYKKwYBBAGDvzABCwQPDA1naXRodWItaG9zdGVkMDwGCisGAQQBg78wAQwELgwsaHR0cHM6Ly9naXRodWIuY29tL01pb2hhbGF0aW9uTS9NaW9oYWxhdGlvbk0wOAYKKwYBBAGDvzABDQQqDChiN2JjODM2MGJiMmIyOGJmNmY4ZWNkYWQ3NDRiMjM4YjUxOTVjOGI2MB8GCisGAQQBg78wAQ4EEQwPcmVmcy9oZWFkcy9tYWluMBoGCisGAQQBg78wAQ8EDAwKMTUwMDYwNDkxNTAvBgorBgEEAYO/MAEQBCEMH2h0dHBzOi8vZ2l0aHViLmNvbS9NaW9oYWxhdGlvbk0wGAYKKwYBBAGDvzABEQQKDAg3NDk5NzQxMDBtBgorBgEEAYO/MAESBF8MXWh0dHBzOi8vZ2l0aHViLmNvbS9NaW9oYWxhdGlvbk0vTWlvaGFsYXRpb25NLy5naXRodWIvd29ya2Zsb3dzL2dpdHJlY2VpcHQueW1sQHJlZnMvaGVhZHMvbWFpbjA4BgorBgEEAYO/MAETBCoMKGI3YmM4MzYwYmIyYjI4YmY2ZjhlY2RhZDc0NGIyMzhiNTE5NWM4YjYwFAYKKwYBBAGDvzABFAQGDARwdXNoMGAGCisGAQQBg78wARUEUgxQaHR0cHM6Ly9naXRodWIuY29tL01pb2hhbGF0aW9uTS9NaW9oYWxhdGlvbk0vYWN0aW9ucy9ydW5zLzUwNTc2MzA5MTA5L2F0dGVtcHRzLzEwFgYKKwYBBAGDvzABFgQIDAZwdWJsaWMwVgYKKwYBBAGDvzABGARIDEZyZXBvOk1pb2hhbGF0aW9uTUA3NDk5NzQxMC9NaW9oYWxhdGlvbk1AMTUwMDYwNDkxNTpyZWY6cmVmcy9oZWFkcy9tYWluMIGJBgorBgEEAdZ5AgQCBHsEeQB3AHUA3T0wasbHETJjGR4cmWc3AqJKXrjePK3/h4pygC8p7o4AAAGikYRHaAAABAMARjBEAiAoswOFH2tQWTSZlz1slMf8R6UuV7xzHPvUfNHNegRkvwIgHk874kghVhnxY+Tma/NySnQe7Ra0YBG3sPahEWUdOLcwCgYIKoZIzj0EAwMDaAAwZQIxAOjHXdup+VhpG2kwWurnf271hfrqbeH847a5JaoLV/Fxcgwt5xWqEaph1O1ZWuBXWwIwdBusqDAdZFMvUZz9p20Hfl/LiSo7Ol1cam09LcPs3De1eDxWrMCDUBurd1NOlAxg"
+        },
+        "tlogEntries": [
+          {
+            "logIndex": "4502317736",
+            "logId": {
+              "keyId": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0="
+            },
+            "kindVersion": {
+              "kind": "dsse",
+              "version": "0.0.1"
+            },
+            "integratedTime": "1797737695",
+            "inclusionPromise": {
+              "signedEntryTimestamp": "MEQCIDsCe2p5lLNrlGRLKwYp629KXeA9cRLa7jpOnuwiAAHgAiADxKVMpg8x8DJBDopOtonV3OhIQMO6N9cYYmIC7m9ufw=="
+            },
+            "inclusionProof": {
+              "logIndex": "155252950",
+              "rootHash": "ZNpwFuhWtXOCXAD5hzEoNEt6ao3t02uEHcT6YYha3dA=",
+              "treeSize": "155252960",
+              "hashes": [
+                "NPZ+i/RPFIKok7a/GTTaTiR/XEmdvhsnyku9B8Ai4PA=",
+                "PoZwgi6BGGXenXGB7sdvBeJ1eTy+TK93dJm+S1IArXc=",
+                "vpuW/S4zeAxSTq+UtwxJM9K3rcniAYuwFlUTZChgiok=",
+                "KSjM9fFb2zrPVa31RbUVYbKYGmmXhyP0afYOdRBdE8k=",
+                "TpBGz6uBTRpnXUQw0LnReH1/4spSl0x5GrE8UeZYDkE=",
+                "+DtzfQe0iuvpboRI5yqkrOasZo1Sl1aXwaheCrOb/28=",
+                "UaX2CfiHb/FSVwXJBeEmqAjkWScgoLE88R5aoAZgJxI=",
+                "cYhF5JTmLYf7VXEFV9X8CWSXUiatFLDuXMs5IIyh9T4=",
+                "XCByFJIwSXmVldXOzFQS8r7wzovo/0+BzoA0/JVqLak=",
+                "bwbk67TIQthHUoGMhjoKTkdZrCA/7phNnc8nEhVFl+o=",
+                "mEYWCj0nG+6MBrYW1GKSIR4h0tuM54GDLlhnByFAWl0=",
+                "4ApwDc7PD7vZ2zPaHbtvvwa6fDw1IE6X08G6KMEpW38=",
+                "/uM8isSQaG6KBL8qvmZ1HH62mq8K+cmlWks9PXkRxZI=",
+                "+cQdw8NlCwG4q6756EM0PMGIA5BchXFdpF2ScyUf9Es=",
+                "ZKHphMcJ6pVLak63JHFdYvmO6L2P6tHVXCEq2QXIXaU="
+              ],
+              "checkpoint": {
+                "envelope": "rekor.sigstore.dev - 4550998590437189948\n155252960\nZNpwFuhWtXOCXAD5hzEoNEt6ao3t02uEHcT6YYha3dA=\n\n— rekor.sigstore.dev wNI9ajBGAiEAjlj+oqGjWkmAoUX7NTvaKUOuOZynHz34AmUSW6HQgyECIQCMw3KHqeYENGNrwmvgVPIxXcTTuvqQKy1fSO3RhGGd0g==\n"
+              }
+            },
+            "canonicalizedBody": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiZHNzZSIsInNwZWMiOnsiZW52ZWxvcGVIYXNoIjp7ImFsZ29yaXRobSI6InNoYTI1NiIsInZhbHVlIjoiOWY0ZDY3NDE2YjIwYjljY2ZiMjI2ODllMzU3NGZjMDQwNTllMjQ2NzI0MWFlNDJlNmIzYWFjYzQ3M2YzOTdkMyJ9LCJwYXlsb2FkSGFzaCI6eyJhbGdvcml0aG0iOiJzaGEyNTYiLCJ2YWx1ZSI6IjEwMmJkMjk5MTMyNTQ4NmIxMTU5MThiMzk0YjM5YzNiYzNmZWM4MDliOTEyMmU0M2MxNThkMzA3MTJhMmI2MzcifSwic2lnbmF0dXJlcyI6W3sic2lnbmF0dXJlIjoiTUVRQ0lFbDFqNW4rQ3dRdkpFS0Y1cHM2cnVVWXNLYVVoME5FOEROcUd6Z0RLZlF6QWlBMEFrV1FqZFNxZTB3bjFlNytUdk1vTVd4Lys5ekdiSERETEFSeE93d2RuQT09IiwidmVyaWZpZXIiOiJMUzB0TFMxQ1JVZEpUaUJEUlZKVVNVWkpRMEZVUlMwdExTMHRDazFKU1VoUlJFTkRRbk5oWjBGM1NVSkJaMGxWVUdWaFEyaHVWakpKTW1aQ1ptWjZWVk13VkZsdGRuRnZiblk0ZDBObldVbExiMXBKZW1vd1JVRjNUWGNLVG5wRlZrMUNUVWRCTVZWRlEyaE5UV015Ykc1ak0xSjJZMjFWZFZwSFZqSk5ValIzU0VGWlJGWlJVVVJGZUZaNllWZGtlbVJIT1hsYVV6RndZbTVTYkFwamJURnNXa2RzYUdSSFZYZElhR05PVFdwWmVFMXFTWGROUkUxNlRrUlZNVmRvWTA1TmFsbDRUV3BKZDAxRVRUQk9SRlV4VjJwQlFVMUdhM2RGZDFsSUNrdHZXa2w2YWpCRFFWRlpTVXR2V2tsNmFqQkVRVkZqUkZGblFVVlNSMDlLVFdkaGRDOUVLM0k0ZWt4Wk0wNW1kblp0VVhaRVVrOW5UVkJZWW01TlRVd0taMkUyVVVOcVVIVTFTM2t2V0RKeGVrOTJjRGhEUTI1dlluaG1jR1Z4ZUZORmVWZG1WMkpST1VORlFVTnplR0ZYVFV0UFEwSmxWWGRuWjFob1RVRTBSd3BCTVZWa1JIZEZRaTkzVVVWQmQwbElaMFJCVkVKblRsWklVMVZGUkVSQlMwSm5aM0pDWjBWR1FsRmpSRUY2UVdaQ1owNVdTRk5OUlVkRVFWZG5RbFJtQ2pBcmJsQldhVkZTYkhadGJ6SlBhMjlXWVV4SFRHaG9hMUI2UWpaQ1owNVdTRkpGUWtGbU9FVmpSRUoxYUcxNGIyUklVbmRqZW05MlRESmtjR1JIYURFS1dXazFhbUl5TUhaYU1td3dZMjFXYWxwWGJIZGtRemx1WVZoU2VWcFhUbXhoV0VJd1RIazFibUZZVW05a1YwbDJaREk1ZVdFeVduTmlNMlI2VEROT05RcGliVTExWlZjeGMxRkVaRzFPUkZVeVRXcE5lVmxxYkdsWlYwNXNUa1JGTVZwRVZteE5Na1pwV1ZSck1FMUVUVEpPVjBVMVRVUkJlRnBxVG10TmVrRjNDazlSV1V0TGQxbENRa0ZIUkhaNlFVSkJVVkZ5WVVoU01HTklUVFpNZVRrd1lqSjBiR0pwTldoWk0xSndZakkxZWt4dFpIQmtSMmd4V1c1V2VscFlTbW9LWWpJMU1GcFhOVEJNYlU1MllsUkJVMEpuYjNKQ1owVkZRVmxQTDAxQlJVTkNRVkozWkZoT2IwMUVXVWREYVhOSFFWRlJRbWMzT0hkQlVVMUZTMGRKTXdwWmJVMDBUWHBaZDFsdFNYbFpha2swV1cxWk1scHFhR3haTWxKb1drUmpNRTVIU1hsTmVtaHBUbFJGTlU1WFRUUlphbGwzU0ZGWlMwdDNXVUpDUVVkRUNuWjZRVUpDUVZGUVVqSnNNRlZ0Vm1wYVYyeDNaRU5DVkdWWE5XcE5RMk5IUTJselIwRlJVVUpuTnpoM1FWRlZSVWRWTVhCaU1taG9Za2RHTUdGWE9YVUtWRk01VG1GWE9XOVpWM2hvWkVkc2RtSnJNSGRJVVZsTFMzZFpRa0pCUjBSMmVrRkNRbWRSVUdOdFZtMWplVGx2V2xkR2EyTjVPWFJaVjJ4MVRVUnpSd3BEYVhOSFFWRlJRbWMzT0hkQlVXZEZURkYzY21GSVVqQmpTRTAyVEhrNU1HSXlkR3hpYVRWb1dUTlNjR0l5TlhwTWJXUndaRWRvTVZsdVZucGFXRXBxQ21JeU5UQmFWelV3VEcxT2RtSlVRamhDWjI5eVFtZEZSVUZaVHk5TlFVVktRa2MwVFdKSGFEQmtTRUo2VDJrNGRsb3liREJoU0ZacFRHMU9kbUpUT1c0S1lWaFNlVnBYVG14aFdFSXdUREprY0dSSVNteFpNbFp3WTBoUmRreHRaSEJrUjJneFdXazVNMkl6U25KYWJYaDJaRE5OZG1NemJIVlplVFUxWWxkNFFRcE9NbGt3VGxSWmVVMTZTbWxQVjBwb1dUSlZNRTFVVm10T1YxVjZXVmRLYUU5VVVYZE5lbGt4V1ZScmQwMUVSbTFOTWxGNlRVUkJORUpuYjNKQ1owVkZDa0ZaVHk5TlFVVkxRa052VFV0RVpHMU9SRlV5VFdwTmVWbHFiR2xaVjA1c1RrUkZNVnBFVm14Tk1rWnBXVlJyTUUxRVRUSk9WMFUxVFVSQmVGcHFUbXNLVFhwQmQwaFJXVXRMZDFsQ1FrRkhSSFo2UVVKRGQxRlFSRUV4Ym1GWVVtOWtWMGwwWVVjNWVtUkhWbXROUkhkSFEybHpSMEZSVVVKbk56aDNRVkYzUlFwTVozZHpZVWhTTUdOSVRUWk1lVGx1WVZoU2IyUlhTWFZaTWpsMFREQXhjR0l5YUdoaVIwWXdZVmM1ZFZSVE9VNWhWemx2V1ZkNGFHUkhiSFppYXpCM0NrOUJXVXRMZDFsQ1FrRkhSSFo2UVVKRVVWRnhSRU5vYVU0eVNtcFBSRTB5VFVkS2FVMXRTWGxQUjBwdFRtMVpORnBYVG10WlYxRXpUa1JTYVUxcVRUUUtXV3BWZUU5VVZtcFBSMGt5VFVJNFIwTnBjMGRCVVZGQ1p6YzRkMEZSTkVWRlVYZFFZMjFXYldONU9XOWFWMFpyWTNrNWRGbFhiSFZOUW05SFEybHpSd3BCVVZGQ1p6YzRkMEZST0VWRVFYZExUVlJWZDAxRVdYZE9SR3Q0VGxSQmRrSm5iM0pDWjBWRlFWbFBMMDFCUlZGQ1EwVk5TREpvTUdSSVFucFBhVGgyQ2xveWJEQmhTRlpwVEcxT2RtSlRPVTVoVnpsdldWZDRhR1JIYkhaaWF6QjNSMEZaUzB0M1dVSkNRVWRFZG5wQlFrVlJVVXRFUVdjelRrUnJOVTU2VVhnS1RVUkNkRUpuYjNKQ1owVkZRVmxQTDAxQlJWTkNSamhOV0Zkb01HUklRbnBQYVRoMldqSnNNR0ZJVm1sTWJVNTJZbE01VG1GWE9XOVpWM2hvWkVkc2RncGlhekIyVkZkc2RtRkhSbk5aV0ZKd1lqSTFUa3g1Tlc1aFdGSnZaRmRKZG1ReU9YbGhNbHB6WWpOa2Vrd3laSEJrU0Vwc1dUSldjR05JVVhWbFZ6RnpDbEZJU214YWJrMTJZVWRXYUZwSVRYWmlWMFp3WW1wQk5FSm5iM0pDWjBWRlFWbFBMMDFCUlZSQ1EyOU5TMGRKTTFsdFRUUk5lbGwzV1cxSmVWbHFTVFFLV1cxWk1scHFhR3haTWxKb1drUmpNRTVIU1hsTmVtaHBUbFJGTlU1WFRUUlphbGwzUmtGWlMwdDNXVUpDUVVkRWRucEJRa1pCVVVkRVFWSjNaRmhPYndwTlIwRkhRMmx6UjBGUlVVSm5OemgzUVZKVlJWVm5lRkZoU0ZJd1kwaE5Oa3g1T1c1aFdGSnZaRmRKZFZreU9YUk1NREZ3WWpKb2FHSkhSakJoVnpsMUNsUlRPVTVoVnpsdldWZDRhR1JIYkhaaWF6QjJXVmRPTUdGWE9YVmplVGw1WkZjMWVreDZWWGRPVkdNeVRYcEJOVTFVUVRWTU1rWXdaRWRXZEdOSVVub0tUSHBGZDBabldVdExkMWxDUWtGSFJIWjZRVUpHWjFGSlJFRmFkMlJYU25OaFYwMTNWbWRaUzB0M1dVSkNRVWRFZG5wQlFrZEJVa2xFUlZwNVdsaENkZ3BQYXpGd1lqSm9hR0pIUmpCaFZ6bDFWRlZCTTA1RWF6Vk9lbEY0VFVNNVRtRlhPVzlaVjNob1pFZHNkbUpyTVVGTlZGVjNUVVJaZDA1RWEzaE9WSEI1Q2xwWFdUWmpiVlp0WTNrNWIxcFhSbXRqZVRsMFdWZHNkVTFKUjBwQ1oyOXlRbWRGUlVGa1dqVkJaMUZEUWtoelJXVlJRak5CU0ZWQk0xUXdkMkZ6WWtnS1JWUktha2RTTkdOdFYyTXpRWEZLUzFoeWFtVlFTek12YURSd2VXZERPSEEzYnpSQlFVRkhhV3RaVWtoaFFVRkJRa0ZOUVZKcVFrVkJhVUZ2YzNkUFJncElNblJSVjFSVFdteDZNWE5zVFdZNFVqWlZkVlkzZUhwSVVIWlZaazVJVG1WblVtdDJkMGxuU0dzNE56UnJaMmhXYUc1NFdTdFViV0V2VG5sVGJsRmxDamRTWVRCWlFrY3pjMUJoYUVWWFZXUlBUR04zUTJkWlNVdHZXa2w2YWpCRlFYZE5SR0ZCUVhkYVVVbDRRVTlxU0Zoa2RYQXJWbWh3UnpKcmQxZDFjbTRLWmpJM01XaG1jbkZpWlVnNE5EZGhOVXBoYjB4V0wwWjRZMmQzZERWNFYzRkZZWEJvTVU4eFdsZDFRbGhYZDBsM1pFSjFjM0ZFUVdSYVJrMTJWVnA2T1Fwd01qQklabXd2VEdsVGJ6ZFBiREZqWVcwd09VeGpVSE16UkdVeFpVUjRWM0pOUTBSVlFuVnlaREZPVDJ4QmVHY0tMUzB0TFMxRlRrUWdRMFZTVkVsR1NVTkJWRVV0TFMwdExRbz0ifV19fQ=="
+          }
+        ],
+        "timestampVerificationData": {
+          "rfc3161Timestamps": [
+            {
+              "signedTimestamp": "MIICyTADAgEAMIICwAYJKoZIhvcNAQcCoIICsTCCAq0CAQMxDTALBglghkgBZQMEAgEwgbcGCyqGSIb3DQEJEAEEoIGnBIGkMIGhAgEBBgkrBgEEAYO/MAIwMTANBglghkgBZQMEAgEFAAQgDWLtGbgjmPGUL4hQWRFSwhxeO0RmXy1V3ghGjb6/m+8CFCD9ZM5ZfNzRn4nAZhwJor8czpbsGA8yMDI2MTIyMDAzMzQ1NVowAwIBAaAypDAwLjEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MRUwEwYDVQQDEwxzaWdzdG9yZS10c2GgADGCAdswggHXAgEBMFEwOTEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MSAwHgYDVQQDExdzaWdzdG9yZS10c2Etc2VsZnNpZ25lZAIUOhNULwyQYe68wUMvy4qOiyojiwwwCwYJYIZIAWUDBAIBoIH8MBoGCSqGSIb3DQEJAzENBgsqhkiG9w0BCRABBDAcBgkqhkiG9w0BCQUxDxcNMjYxMjIwMDMzNDU1WjAvBgkqhkiG9w0BCQQxIgQggCD5a3Yocqx+Ix8srGH1a6uBX0nkh+K+UoYUZxpFmTwwgY4GCyqGSIb3DQEJEAIvMX8wfTB7MHkEIIX5J7wHq2LKw7RDVsEO/IGyxog/2nq55thw2dE6zQW3MFUwPaQ7MDkxFTATBgNVBAoTDHNpZ3N0b3JlLmRldjEgMB4GA1UEAxMXc2lnc3RvcmUtdHNhLXNlbGZzaWduZWQCFDoTVC8MkGHuvMFDL8uKjosqI4sMMAoGCCqGSM49BAMCBGcwZQIwVq3MLKUszgyhjSJlVsBLoZcKRwa+MSAeMutLf0Bk5gafNrYJpQv8Ps885odxjC8mAjEAldLNIOtCJZ0hscyhbTrRAuK1d8dq6p3PlaJNVJwpQipxWzJJU3tD2f5IvdV3xvSM"
+            }
+          ]
+        }
+      },
+      "dsseEnvelope": {
+        "payload": "eyJfdHlwZSI6Imh0dHBzOi8vaW4tdG90by5pby9TdGF0ZW1lbnQvdjEiLCJwcmVkaWNhdGUiOnsiY29udHJpYnV0b3JVc2VySWQiOjc0OTk3NDEwLCJnZW5lcmF0ZWRBdCI6IjIwMjYtMTItMjBUMDM6MzQ6NDcuOTIwWiIsImhlYWRTZXEiOjEsImluZGV4U2hhMjU2IjoiNGM5ZTBmZmM1Yzc4YjdkNmNmYmE1OTM3NjdjMWE4YjE2OGYzMzM3NTNlNWNmMTkwNjMzM2ViMjMzZDBiYjRmMyIsIm1hbmlmZXN0U2hhMjU2IjoiMzg3ZjU1MWU5YWQyNjUzZTRlNWU4NzQ0M2NiYWZlYzUzMTM3ZWMxMDAzMjg5YzdhZDE5MjZlYTgwMTRiYWY1ZiIsInByZXZIZWFkRGlnZXN0IjpudWxsLCJyZWNvcmRDb3VudCI6NiwicmVjb3Jkc01lcmtsZVJvb3QiOiI2NTUxNTczM2I1OTRiMzZjOTc5N2QzMTNhMzg5ZTliOWUwNDAwMTQ2MDI4N2JiOGUzZTZhN2U4ZjIyZTBkM2QzIiwidG9tYnN0b25lc1NoYTI1NiI6IjRmNTNjZGExOGMyYmFhMGMwMzU0YmI1ZjlhM2VjYmU1ZWQxMmFiNGQ4ZTExYmE4NzNjMmYxMTE2MTIwMmI5NDUifSwicHJlZGljYXRlVHlwZSI6Imh0dHBzOi8vZ2l0cmVjZWlwdC5kZXYvc2NoZW1hcy9sZWRnZXItaGVhZC92MC4xIiwic3ViamVjdCI6W3siZGlnZXN0Ijp7InNoYTI1NiI6IjY1NTE1NzMzYjU5NGIzNmM5Nzk3ZDMxM2EzODllOWI5ZTA0MDAxNDYwMjg3YmI4ZTNlNmE3ZThmMjJlMGQzZDMifSwibmFtZSI6ImdpdHJlY2VpcHQ6bGVkZ2VyOjc0OTk3NDEwIn1dfQ==",
+        "payloadType": "application/vnd.in-toto+json",
+        "signatures": [
+          {
+            "sig": "MEQCIEl1j5n+CwQvJEKF5ps6ruUYsKaUh0NE8DNqGzgDKfQzAiA0AkWQjdSqe0wn1e7+TvMoMWx/+9zGbHDDLARxOwwdnA=="
+          }
+        ]
+      }
+    },
+    "extraSignatures": [],
+    "temporalAnchors": []
+  },
+  "manifest": {
+    "schema": "https://gitreceipt.dev/manifest/v0.1",
+    "generatedAt": "2026-12-20T03:34:47.920Z",
+    "attestationMode": "p1-attested",
+    "contributor": {
+      "userId": 74997410,
+      "login": "MiohalationM"
+    },
+    "syncState": {
+      "backfillCompleted": true,
+      "backfillCursorYear": null,
+      "backfillProgress": {
+        "discovered": 6,
+        "processed": 6
+      },
+      "lastIncrementalCursor": "2026-12-20T03:34:47.920Z",
+      "lastHeartbeatAt": "2026-12-20T03:34:47.920Z",
+      "lastProbeAt": null
+    },
+    "stats": {
+      "totalExternalMergedPRs": 6,
+      "attestedMergedPRs": 6,
+      "retainedUnverifiedCount": 0,
+      "uniqueExternalRepos": 3,
+      "anchoredRecords": 0,
+      "pendingAnchorRecords": 0,
+      "upstreamAliveRepos": 3,
+      "upstreamArchivedRepos": 0,
+      "upstreamGoneRepos": 0,
+      "latestConfirmedBitcoinBlock": null
+    },
+    "displayFilters": {
+      "theme": "receipt",
+      "minStars": 0,
+      "topRepos": 5,
+      "excludeSelfMerged": true,
+      "blacklistedRepoIds": [],
+      "showStats": false,
+      "shownCount": 6,
+      "collectedCount": 6,
+      "attestedCount": 6
+    },
+    "policyVersion": "2026.12"
+  },
+  "index": [
+    {
+      "recordId": "PR_kwDOKMOiQ88AAAABX2a_DA",
+      "repoFullName": "pur1fying/blue_archive_auto_script",
+      "repoId": 683909699,
+      "repoCreatedAt": "2023-08-28T03:31:34Z",
+      "isFork": false,
+      "starsAtCapture": 1562,
+      "primaryLanguage": "Python",
+      "prNumber": 667,
+      "title": "fix(service): 延迟导入 AndroidLocal 的 U2Client 以避免服务启动期提前加载 cv2/numpy 等重依赖",
+      "state": "MERGED",
+      "createdAt": "2026-12-17T21:07:13Z",
+      "mergedAt": "2026-12-18T04:10:43Z",
+      "additions": 61,
+      "deletions": 5,
+      "authorAssociation": "CONTRIBUTOR",
+      "selfMerged": false,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOKMOiQ88AAAABX2a_DA.json"
+    },
+    {
+      "recordId": "PR_kwDOKMOiQ88AAAABX8KnIg",
+      "repoFullName": "pur1fying/blue_archive_auto_script",
+      "repoId": 683909699,
+      "repoCreatedAt": "2023-08-28T03:31:34Z",
+      "isFork": false,
+      "starsAtCapture": 1562,
+      "primaryLanguage": "Python",
+      "prNumber": 671,
+      "title": "fix(service): CORS 默认放行打包版 Tauri 的 tauri://localhost 来源",
+      "state": "MERGED",
+      "createdAt": "2026-12-18T05:46:56Z",
+      "mergedAt": "2026-12-18T06:08:09Z",
+      "additions": 148,
+      "deletions": 1,
+      "authorAssociation": "CONTRIBUTOR",
+      "selfMerged": false,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOKMOiQ88AAAABX8KnIg.json"
+    },
+    {
+      "recordId": "PR_kwDOQF1KNc8AAAABX2UXgQ",
+      "repoFullName": "Kiramei/baas-tauri",
+      "repoId": 1079855669,
+      "repoCreatedAt": "2025-10-20T13:45:03Z",
+      "isFork": false,
+      "starsAtCapture": 16,
+      "primaryLanguage": "TypeScript",
+      "prNumber": 215,
+      "title": "fix(backend): 延长冷启动就绪超时并修复后端启动失败/取消遗留孤儿进程",
+      "state": "MERGED",
+      "createdAt": "2026-12-17T21:00:14Z",
+      "mergedAt": "2026-12-18T15:51:41Z",
+      "additions": 774,
+      "deletions": 129,
+      "authorAssociation": "CONTRIBUTOR",
+      "selfMerged": false,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOQF1KNc8AAAABX2UXgQ.json"
+    },
+    {
+      "recordId": "PR_kwDOQF1KNc8AAAABX9HIgg",
+      "repoFullName": "Kiramei/baas-tauri",
+      "repoId": 1079855669,
+      "repoCreatedAt": "2025-10-20T13:45:03Z",
+      "isFork": false,
+      "starsAtCapture": 16,
+      "primaryLanguage": "TypeScript",
+      "prNumber": 220,
+      "title": "fix(macos): 补齐桌面端通知 ACL 权限并在 macOS 偏好页隐藏命名管道选项",
+      "state": "MERGED",
+      "createdAt": "2026-12-18T07:11:32Z",
+      "mergedAt": "2026-12-18T14:54:06Z",
+      "additions": 64,
+      "deletions": 2,
+      "authorAssociation": "CONTRIBUTOR",
+      "selfMerged": false,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOQF1KNc8AAAABX9HIgg.json"
+    },
+    {
+      "recordId": "PR_kwDOQF1KNc8AAAABX9ZAEw",
+      "repoFullName": "Kiramei/baas-tauri",
+      "repoId": 1079855669,
+      "repoCreatedAt": "2025-10-20T13:45:03Z",
+      "isFork": false,
+      "starsAtCapture": 16,
+      "primaryLanguage": "TypeScript",
+      "prNumber": 221,
+      "title": "fix(macos): 原生编辑菜单的剪贴板与全选改用 AppKit 预定义项以修复 Cmd+V 弹窗与失败",
+      "state": "MERGED",
+      "createdAt": "2026-12-18T07:35:22Z",
+      "mergedAt": "2026-12-18T15:00:50Z",
+      "additions": 109,
+      "deletions": 5,
+      "authorAssociation": "CONTRIBUTOR",
+      "selfMerged": false,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOQF1KNc8AAAABX9ZAEw.json"
+    },
+    {
+      "recordId": "PR_kwDOWKE-us8AAAABX_Ac8Q",
+      "repoFullName": "Naptila/netease-android",
+      "repoId": 1486962362,
+      "repoCreatedAt": "2026-12-07T11:40:42Z",
+      "isFork": false,
+      "starsAtCapture": 4,
+      "primaryLanguage": "JavaScript",
+      "prNumber": 3,
+      "title": "feat: add Loon plugin and script support",
+      "state": "MERGED",
+      "createdAt": "2026-12-18T09:38:18Z",
+      "mergedAt": "2026-12-19T05:54:51Z",
+      "additions": 5983,
+      "deletions": 2,
+      "authorAssociation": "CONTRIBUTOR",
+      "selfMerged": false,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOWKE-us8AAAABX_Ac8Q.json"
+    }
+  ],
+  "leaves": {
+    "schema": "https://gitreceipt.dev/leaves/v0.1",
+    "hashAlgorithm": "sha256",
+    "leaves": [
+      {
+        "recordId": "PR_kwDOKMOiQ88AAAABX2a_DA",
+        "leafDigest": "ae1dcfe30c26f7b426d139025d0a3f0ec6d600a3f9bccea5a883a8bc9d2459e5"
+      },
+      {
+        "recordId": "PR_kwDOKMOiQ88AAAABX8KnIg",
+        "leafDigest": "2dd9df1ed0886f3a802120de3cc1315626b87a3e5a09c68253116d10d9d0a447"
+      },
+      {
+        "recordId": "PR_kwDOQF1KNc8AAAABX2UXgQ",
+        "leafDigest": "1d27bc0fcb6ea8ddd40ad6e434348f988727221052d5cc0916f5638745bedd50"
+      },
+      {
+        "recordId": "PR_kwDOQF1KNc8AAAABX9HIgg",
+        "leafDigest": "128a6e842e1dd005306d5e1734e0f698b48b10803b105a8efc44eaa0ad966f94"
+      },
+      {
+        "recordId": "PR_kwDOQF1KNc8AAAABX9ZAEw",
+        "leafDigest": "6fb91c06f56554e82d12c1c158ffc7ed18bea0712eaf199153a81dc818e53eeb"
+      },
+      {
+        "recordId": "PR_kwDOWKE-us8AAAABX_Ac8Q",
+        "leafDigest": "038eb66af781a0c094e458065b4139a47e5d3df0a62ff90b7cd77c6f0d353aeb"
+      }
+    ]
+  },
+  "tombstones": [],
+  "records": [
+    {
+      "schema": "https://gitreceipt.dev/envelope/v0.1",
+      "recordId": "PR_kwDOKMOiQ88AAAABX2a_DA",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOKMOiQ88AAAABX2a_DA",
+            "digest": {
+              "sha256": "e1932b84ec6d2f7b5cba19127b0106899376604f0fb9093f657f44f0c6a1afe9",
+              "sha384": "172bcc95c2eac31265b03d3c2d3689a5ed9edc6f113fc7d9e9c1ee1d616a5bc523eeb9fab9f87d459a0eac333054e196",
+              "sha3_256": "9e1b1d186752e714bb7940638c8d4ef59d72992b4ebd5ff40f753d8e462ac155"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-20T03:34:47.920Z",
+          "captureMode": "backfill",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@7f456232b9bace415d5e3aba940365a9001f3d30",
+            "workflowSha": "7f456232b9bace415d5e3aba940365a9001f3d30",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 74997410,
+            "loginAtCapture": "MiohalationM",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 683909699,
+            "nodeId": "R_kgDOKMOiQw",
+            "fullNameAtCapture": "pur1fying/blue_archive_auto_script",
+            "ownerId": 139786997,
+            "ownerType": "User",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2023-08-28T03:31:34Z",
+            "starsAtCapture": 1562,
+            "primaryLanguage": "Python",
+            "licenseSpdx": "GPL-3.0"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOKMOiQ88AAAABX2a_DA",
+            "number": 667,
+            "title": "fix(service): 延迟导入 AndroidLocal 的 U2Client 以避免服务启动期提前加载 cv2/numpy 等重依赖",
+            "state": "MERGED",
+            "createdAt": "2026-12-17T21:07:13Z",
+            "mergedAt": "2026-12-18T04:10:43Z",
+            "closedAt": "2026-12-18T04:10:43Z",
+            "baseRefName": "master",
+            "headCommitSha": "20ced009e21d9ff2d11edf0e0b9ec7d9e793c69e",
+            "mergeCommitSha": "75a774170f9ae820b469431ef447bab389e613c6",
+            "gitObjects": {
+              "mergeCommitTreeSha": "907b9da7a109b2a7f35af6e68c700a4e847d9e77",
+              "mergeCommitParentShas": [
+                "a1ad115e9c2aa79d77da5f4f062a30478a7d561a"
+              ]
+            },
+            "mergedBy": {
+              "userId": 54705837,
+              "loginAtCapture": "Kiramei"
+            },
+            "authorAssociation": "CONTRIBUTOR",
+            "additions": 61,
+            "deletions": 5,
+            "changedFiles": 2,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 4377
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-20T03:34:47.920Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "pur1fying/blue_archive_auto_script"
+      }
+    },
+    {
+      "schema": "https://gitreceipt.dev/envelope/v0.1",
+      "recordId": "PR_kwDOKMOiQ88AAAABX8KnIg",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOKMOiQ88AAAABX8KnIg",
+            "digest": {
+              "sha256": "d43ffbce40c043c411b17baad07fe6bbcdcc769821d7784873d642108ac9c18b",
+              "sha384": "bb20a49d3b23e160028fe58f974d06a26f100b8030c4e470f789b9db9aaa95e69e9393d1d68bcd6830226dc00f109903",
+              "sha3_256": "0514de5c50f9fa482226ead2f963e16ac09a16c727aa0d42db041f3c3ed6667b"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-20T03:34:47.920Z",
+          "captureMode": "backfill",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@7f456232b9bace415d5e3aba940365a9001f3d30",
+            "workflowSha": "7f456232b9bace415d5e3aba940365a9001f3d30",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 74997410,
+            "loginAtCapture": "MiohalationM",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 683909699,
+            "nodeId": "R_kgDOKMOiQw",
+            "fullNameAtCapture": "pur1fying/blue_archive_auto_script",
+            "ownerId": 139786997,
+            "ownerType": "User",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2023-08-28T03:31:34Z",
+            "starsAtCapture": 1562,
+            "primaryLanguage": "Python",
+            "licenseSpdx": "GPL-3.0"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOKMOiQ88AAAABX8KnIg",
+            "number": 671,
+            "title": "fix(service): CORS 默认放行打包版 Tauri 的 tauri://localhost 来源",
+            "state": "MERGED",
+            "createdAt": "2026-12-18T05:46:56Z",
+            "mergedAt": "2026-12-18T06:08:09Z",
+            "closedAt": "2026-12-18T06:08:09Z",
+            "baseRefName": "master",
+            "headCommitSha": "c6b4a8ac6f18fc44b45de5fbf3491bf719eff1ee",
+            "mergeCommitSha": "53b98b7546013c86fdc7ee5550f6430f44e1b33f",
+            "gitObjects": {
+              "mergeCommitTreeSha": "b924969c2fc6f7216b46b4b65b3f96cb39484fa1",
+              "mergeCommitParentShas": [
+                "ed9a7ffb2909cf46cf1b721a6ae087f08a43ffd2"
+              ]
+            },
+            "mergedBy": {
+              "userId": 54705837,
+              "loginAtCapture": "Kiramei"
+            },
+            "authorAssociation": "CONTRIBUTOR",
+            "additions": 148,
+            "deletions": 1,
+            "changedFiles": 2,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 6384
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-20T03:34:47.920Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "pur1fying/blue_archive_auto_script"
+      }
+    },
+    {
+      "schema": "https://gitreceipt.dev/envelope/v0.1",
+      "recordId": "PR_kwDOQF1KNc8AAAABX2UXgQ",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOQF1KNc8AAAABX2UXgQ",
+            "digest": {
+              "sha256": "b6a34917a7fb32a29107fe3857c1001ee49b6851ce48c459f37c5d4be9854dc7",
+              "sha384": "fac7f38b6ee184b811d96033782c0aaf0473f3816b229e81cbbfa45614986a60e5d4268f52de6aa73d5ebccccae55dbd",
+              "sha3_256": "76a10c50fd8ff9f1f6103f76ca2333253adbfb74943aab2522157602062bcb4f"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-20T03:34:47.920Z",
+          "captureMode": "backfill",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@7f456232b9bace415d5e3aba940365a9001f3d30",
+            "workflowSha": "7f456232b9bace415d5e3aba940365a9001f3d30",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 74997410,
+            "loginAtCapture": "MiohalationM",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 1079855669,
+            "nodeId": "R_kgDOQF1KNQ",
+            "fullNameAtCapture": "Kiramei/baas-tauri",
+            "ownerId": 54705837,
+            "ownerType": "User",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2025-10-20T13:45:03Z",
+            "starsAtCapture": 16,
+            "primaryLanguage": "TypeScript",
+            "licenseSpdx": "GPL-3.0"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOQF1KNc8AAAABX2UXgQ",
+            "number": 215,
+            "title": "fix(backend): 延长冷启动就绪超时并修复后端启动失败/取消遗留孤儿进程",
+            "state": "MERGED",
+            "createdAt": "2026-12-17T21:00:14Z",
+            "mergedAt": "2026-12-18T15:51:41Z",
+            "closedAt": "2026-12-18T15:51:41Z",
+            "baseRefName": "dev",
+            "headCommitSha": "beb7c0c7bb50c18f8cc1b3512d800a6ff3fd39d5",
+            "mergeCommitSha": "44e07d14de663f6e692c6b29c0c75da3aa76972c",
+            "gitObjects": {
+              "mergeCommitTreeSha": "4d57de816f0686458270e5587b66300df8d7fe23",
+              "mergeCommitParentShas": [
+                "d373409495d92c38aa4cc7ff2a54e79942b306df"
+              ]
+            },
+            "mergedBy": {
+              "userId": 54705837,
+              "loginAtCapture": "Kiramei"
+            },
+            "authorAssociation": "CONTRIBUTOR",
+            "additions": 774,
+            "deletions": 129,
+            "changedFiles": 2,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 37974
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-20T03:34:47.920Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "Kiramei/baas-tauri"
+      }
+    },
+    {
+      "schema": "https://gitreceipt.dev/envelope/v0.1",
+      "recordId": "PR_kwDOQF1KNc8AAAABX9HIgg",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOQF1KNc8AAAABX9HIgg",
+            "digest": {
+              "sha256": "933b04e56b6716f291981e1e117debf020ecab4849ea84774699d4c7422c303b",
+              "sha384": "415276ae6540f471e79c5c66b1621198ed6df53d8703339c8c2a0a98fb7166b49497e7ce7c4faf13e7e9f8870240ebda",
+              "sha3_256": "f0f657256c79e104c3d1c510a4d8ab3862568b07ff5da05d3cd2d15ef9eb8478"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-20T03:34:47.920Z",
+          "captureMode": "backfill",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@7f456232b9bace415d5e3aba940365a9001f3d30",
+            "workflowSha": "7f456232b9bace415d5e3aba940365a9001f3d30",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 74997410,
+            "loginAtCapture": "MiohalationM",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 1079855669,
+            "nodeId": "R_kgDOQF1KNQ",
+            "fullNameAtCapture": "Kiramei/baas-tauri",
+            "ownerId": 54705837,
+            "ownerType": "User",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2025-10-20T13:45:03Z",
+            "starsAtCapture": 16,
+            "primaryLanguage": "TypeScript",
+            "licenseSpdx": "GPL-3.0"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOQF1KNc8AAAABX9HIgg",
+            "number": 220,
+            "title": "fix(macos): 补齐桌面端通知 ACL 权限并在 macOS 偏好页隐藏命名管道选项",
+            "state": "MERGED",
+            "createdAt": "2026-12-18T07:11:32Z",
+            "mergedAt": "2026-12-18T14:54:06Z",
+            "closedAt": "2026-12-18T14:54:06Z",
+            "baseRefName": "dev",
+            "headCommitSha": "df37d850631e04be8e146b7df535c3f721c273f7",
+            "mergeCommitSha": "663dfb4afed75277d12b00bae4964d4ac2e9e8fd",
+            "gitObjects": {
+              "mergeCommitTreeSha": "62c136a777a2a2c69fec1d9c333c19bde869af55",
+              "mergeCommitParentShas": [
+                "2905722f46de80cb1707f7518fdc323cec72f290"
+              ]
+            },
+            "mergedBy": {
+              "userId": 54705837,
+              "loginAtCapture": "Kiramei"
+            },
+            "authorAssociation": "CONTRIBUTOR",
+            "additions": 64,
+            "deletions": 2,
+            "changedFiles": 4,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 5115
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-20T03:34:47.920Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "Kiramei/baas-tauri"
+      }
+    },
+    {
+      "schema": "https://gitreceipt.dev/envelope/v0.1",
+      "recordId": "PR_kwDOQF1KNc8AAAABX9ZAEw",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOQF1KNc8AAAABX9ZAEw",
+            "digest": {
+              "sha256": "96d39c42d20d85e6717442689216b5824a5a28b0c6e1c23807628eb48be5fc2b",
+              "sha384": "804185f1e2d996e79c00935c44bc29598a1481490440d5479df5535e9e284b6d280e0ccb5a4d7c3e4f0cbf9ff81739b9",
+              "sha3_256": "76380ea916137221f7258c300c541bb181b71e0f83c371b728a299aefa780e54"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-20T03:34:47.920Z",
+          "captureMode": "backfill",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@7f456232b9bace415d5e3aba940365a9001f3d30",
+            "workflowSha": "7f456232b9bace415d5e3aba940365a9001f3d30",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 74997410,
+            "loginAtCapture": "MiohalationM",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 1079855669,
+            "nodeId": "R_kgDOQF1KNQ",
+            "fullNameAtCapture": "Kiramei/baas-tauri",
+            "ownerId": 54705837,
+            "ownerType": "User",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2025-10-20T13:45:03Z",
+            "starsAtCapture": 16,
+            "primaryLanguage": "TypeScript",
+            "licenseSpdx": "GPL-3.0"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOQF1KNc8AAAABX9ZAEw",
+            "number": 221,
+            "title": "fix(macos): 原生编辑菜单的剪贴板与全选改用 AppKit 预定义项以修复 Cmd+V 弹窗与失败",
+            "state": "MERGED",
+            "createdAt": "2026-12-18T07:35:22Z",
+            "mergedAt": "2026-12-18T15:00:50Z",
+            "closedAt": "2026-12-18T15:00:50Z",
+            "baseRefName": "dev",
+            "headCommitSha": "ca233cddbf3e9fe90e144948f4ff94b025824256",
+            "mergeCommitSha": "e5778835b15439a4ddb468a2be4ea8c401be32f1",
+            "gitObjects": {
+              "mergeCommitTreeSha": "216b1c4c4fc703fc7fef3991aa7d0bd1eb0e474a",
+              "mergeCommitParentShas": [
+                "663dfb4afed75277d12b00bae4964d4ac2e9e8fd"
+              ]
+            },
+            "mergedBy": {
+              "userId": 54705837,
+              "loginAtCapture": "Kiramei"
+            },
+            "authorAssociation": "CONTRIBUTOR",
+            "additions": 109,
+            "deletions": 5,
+            "changedFiles": 2,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 7246
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-20T03:34:47.920Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "Kiramei/baas-tauri"
+      }
+    },
+    {
+      "schema": "https://gitreceipt.dev/envelope/v0.1",
+      "recordId": "PR_kwDOWKE-us8AAAABX_Ac8Q",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOWKE-us8AAAABX_Ac8Q",
+            "digest": {
+              "sha256": "b7669215e6fe8dad94de013c08969e88163c0192d222a223a9631c61e0edb710",
+              "sha384": "c610d2be4d86f03d2faf53bd8b4dfa9f02eea456338fa530246013b814d74392abe98f80a30058ef24be41fd40fb9f23",
+              "sha3_256": "b4b2a2420dc21b0ed6d505a249b50811d1db143717f3a8303b2937bb1451b3b7"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-20T03:34:47.920Z",
+          "captureMode": "backfill",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@7f456232b9bace415d5e3aba940365a9001f3d30",
+            "workflowSha": "7f456232b9bace415d5e3aba940365a9001f3d30",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 74997410,
+            "loginAtCapture": "MiohalationM",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 1486962362,
+            "nodeId": "R_kgDOWKE-ug",
+            "fullNameAtCapture": "Naptila/netease-android",
+            "ownerId": 172479778,
+            "ownerType": "User",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2026-12-07T11:40:42Z",
+            "starsAtCapture": 4,
+            "primaryLanguage": "JavaScript",
+            "licenseSpdx": "GPL-3.0"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOWKE-us8AAAABX_Ac8Q",
+            "number": 3,
+            "title": "feat: add Loon plugin and script support",
+            "state": "MERGED",
+            "createdAt": "2026-12-18T09:38:18Z",
+            "mergedAt": "2026-12-19T05:54:51Z",
+            "closedAt": "2026-12-19T05:54:51Z",
+            "baseRefName": "main",
+            "headCommitSha": "60ad41e57229e5b037c47f829f826d40856b87bc",
+            "mergeCommitSha": "457826f281e965e981b9fa9128057a003228bb39",
+            "gitObjects": {
+              "mergeCommitTreeSha": "b9db17834f434139406733b177bec880ad97cfbb",
+              "mergeCommitParentShas": [
+                "603934d91e8c91b08226f800e41f3ae925f2aec0",
+                "60ad41e57229e5b037c47f829f826d40856b87bc"
+              ]
+            },
+            "mergedBy": {
+              "userId": 172479778,
+              "loginAtCapture": "Naptila"
+            },
+            "authorAssociation": "CONTRIBUTOR",
+            "additions": 5983,
+            "deletions": 2,
+            "changedFiles": 3,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 291861
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-20T03:34:47.920Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "Naptila/netease-android"
+      }
+    }
+  ],
+  "proofs": {
+    "heads": [
+      {
+        "headSeq": 1,
+        "headDigest": "1010351c15761c527083c0a59077c4f044509e97010931f07898200fb73bb5ee",
+        "otsBase64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIEBA1HBV2HFJwg8ClkHfE8ERQnpcBCTHweJggD7c7te7/8AhMm5zgCihqMwjwEJRDx97Pz/PWoPsGrLMW7BMI8SAKL9klp50EvannAd0FexCY/L045L5+EDtTXwBER7oBKwjxID5zjkwGr6Ng4TRXBbR2Sa6Utp7C293c+4uUvWdk3DphCPAgS+JdWDTtkfQ6lJjV6hdqf2Ahc0SBkZmnZT26BJziNxMI8QRrJ0zg8Ah7pel/+90yxwCD3+MNLvkMjiwraHR0cHM6Ly9ib2IuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZ//wEHy4JM6yVc+1gSOaK89TJtQI8SBjGfRzFlcDy70uK5QAZtzgXbc+J1FwDB9trn27FyjxTgjxINDK8zqGyKkrpJp8JqiajvcAOAlhVJZelpxpVZrynuvsCPEEaydM4PAIdh7l/RS4oGQAg9/jDS75DI4pKGh0dHBzOi8vZmlubmV5LmNhbGVuZGFyLmV0ZXJuaXR5d2FsbC5jb23/8BCqU/veTt/pUhtb2ICSaXOlCPEgOVNHO+dlMBusaR6jwnh98Au/Hpv8VgaRbHU3M7/z+18I8CAu1yAque7UXTy7gKWelT/0JEXyAlIsK8YH3JJ5RgA/9AjwIBKYMs0hUtRivWZgI1nJjW6jxu5ZZQtqDoZ+kg30ahanCPEEaydM4PAIhDtV15iu/YMAg9/jDS75DI4jImh0dHBzOi8vYnRjLmNhbGVuZGFyLmNhdGFsbGF4eS5jb23wCOzS0DUyrCbrCPAQUupYGrjhP+0Aa00JEAgODAjxIDemfWqX1+km0GSZBTe2l14gi38RhrIwMwgzpvVbaJxrCPAg3oLC8wMdE+8jAiHKFe8asr/30Codr/CeGkwWfXaiN3oI8SCGu3zZZbKQGP+SeIT6NbvagDwa/tmX3q7vwpv7SAb1sgjxBGsnTODwCP2+Fdd234tCAIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmc=",
+        "status": "pending",
+        "bitcoinBlockHeight": null
+      }
+    ],
+    "headers": []
+  },
+  "receipts": [
+    {
+      "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+      "recordId": "PR_kwDOKMOiQ88AAAABX2a_DA",
+      "commitSha": "75a774170f9ae820b469431ef447bab389e613c6",
+      "payload": "tree 907b9da7a109b2a7f35af6e68c700a4e847d9e77\nparent a1ad115e9c2aa79d77da5f4f062a30478a7d561a\nauthor Miohalation <74997410+MiohalationM@users.noreply.github.com> 1797567043 +0800\ncommitter GitHub <noreply@github.com> 1797567043 +0800\n\nfix(service): 延迟导入 AndroidLocal 的 U2Client 以避免服务启动期提前加载重依赖 (#667)",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrJLJDCRC1aQ7uu5UhlAAAa/8QABxrrouB6wr+4IDvElQEcEtO\nc4OBhGk2/pe7BUtnQ8DbwgV0a6zU2XgaY0awS1JWFP0smWe65DxgMQ2IInhPZvc9\niYQ4eM6pJPqtVvrGf4jedzqlX8Sw1wijAIsdBdIZHHwiI7UFt3se20ZfrS1vYoaD\nfxlKjurRfuer2u4A3Ta0qazFj3fGX5UuCZHblJAo33B7HAJcOkGD3QANQRPRYwTt\naE7dUvV7ZGckjiE9eIk8KpfQSsrhHLISpKi8Co/XT76EM2Q5fdGDJvO+TJSk0+36\np1bdVm7MsiKKsKTBHZNS6f8U0xJGfNszytEZovAARe1ncH8SXX/uBpD/0NdnAA0f\n5+jcUKuzGCa/pW3wPNcRRyxFIZZ8RniTxgAc9Fqf28lOzSFSulQSc+almT/5Nhjk\nRvU/i/uZ23KU2ZSVVE5CnXzEH9phMfzxnFWXcDzm4q7FoFPltAq2vt4a1faI+dzv\npwOXuKCi2CS13nnQSjJUrHVObgR6ERQqQhiEG6ZmrfHvBZGu4eiHHxv6X5Qt7vzJ\nUoyIBGoWh3sOZV1LDgCQJeJ2wLLi8f8zQdXtiIxS0x3o4MSuSUk+dGtQTiIo7fV6\nh2AfK61rMYI2BcxvJ8a4ENDOtUOd969PHO3cMrKQL32oHFCeTRmu/XlUXyMHFCwa\n5T63x+siPd+VpiwAayKP\n=gBO5\n-----END PGP SIGNATURE-----\n"
+    },
+    {
+      "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+      "recordId": "PR_kwDOKMOiQ88AAAABX8KnIg",
+      "commitSha": "53b98b7546013c86fdc7ee5550f6430f44e1b33f",
+      "payload": "tree b924969c2fc6f7216b46b4b65b3f96cb39484fa1\nparent ed9a7ffb2909cf46cf1b721a6ae087f08a43ffd2\nauthor Miohalation <74997410+MiohalationM@users.noreply.github.com> 1797574089 +0800\ncommitter GitHub <noreply@github.com> 1797574089 +0800\n\nfix(service): CORS 默认放行打包版 Tauri 的 tauri://localhost 来源 (#671)",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrJM3JCRC1aQ7uu5UhlAAA8fAQAJhwmQzRcyFokq42/a00YYHG\njigA05y7TxxjDJgkPH+itZp87qBCJv6lBxhgSMBXrNKPOo+RCUhAeasAqg8AxBoj\nG0tifGo8ohf8HSkVIYTc2BAh0EfbY7P6IX4peTVICLxo8uBn1MdJX6sH/s0MTgY4\nehRplR9dn/mp6Oxzu9jKwYHF2gqwpSdI8p033qoBgNSeD9YtWqlIYKNftHWOcnk6\nqTMlWMzVP+TLRJUSfJWKEWsjIbkySvkpT5sMr+O1Glwada9msLS2apET3T71EEcS\ndV35AdWWjkVqRrlkg54SZLMKwuWNGPMUXLC3aihIL1pK9AdZpp2UWhMi3tyBJ0na\n5nMTaG9KVwj3pKv05O6BwWAKE1iysimT2pfbyucBQqhJCneUfVH9G1nFkj3KH88C\nFsf1b3O6RT4zfN1ZruHKCH3uFOGALYg36Gc3rw5ckUSo6nw+CXwOtxl5b8rE+1cO\nbh9x+oisH/Bmw+PqZR+oa20R1i8vnq2e6mhV5l11y0uEKyAOTF6mnirjgNc1lMZO\nTv6xDA0jFSgnPmXXE8Pd4taeLgQOksT8eaeo0C/UnQ1va+Qs5qotUS3O0gkuUcyE\ntTQuYLr0XeaBqX+Pgt9cS4FZMsyOEbO1bIEbvxbpxIE/ukuX+jY6uYJHTDm24UNa\nolr+wOJ/IsS24l2hIEEE\n=orBe\n-----END PGP SIGNATURE-----\n"
+    },
+    {
+      "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+      "recordId": "PR_kwDOQF1KNc8AAAABX2UXgQ",
+      "commitSha": "44e07d14de663f6e692c6b29c0c75da3aa76972c",
+      "payload": "tree 4d57de816f0686458270e5587b66300df8d7fe23\nparent d373409495d92c38aa4cc7ff2a54e79942b306df\nauthor Miohalation <74997410+MiohalationM@users.noreply.github.com> 1797609100 +0800\ncommitter GitHub <noreply@github.com> 1797609100 +0800\n\nfix(backend): 延长冷启动等待并清理启动失败或取消后遗留的进程 (#215)\n\n统一启动和重启的就绪检查，等待最多 300 秒，在后端提前退出时立即报告错误，失败时回收进程并保护已替换的 PID 文件。\n\n慢启动提示测试通过探测次数控制就绪时机，避免调度延迟跳过提示窗口。",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrJVaMCRC1aQ7uu5UhlAAAQ3wQAHCRz93FXtgTQH/GL7uOtu8p\n3d4wODnlZwevmBkN3S8sl/r1kAC2fMwveslpnHPXpsuAWjIOr4/g/jw4fbG69rmb\nh5HaC1JM6oaLV7by//EvhJNahyeAXxR6P2KEwu4lhfhY5rDVdvPNf1WEApZmYz0s\n4GPSHtnR5L96OUa11USW1b0Jhj0JIjer1kITQjaRfbKByfJ3x+7rVAfGNXtUUFnW\nqSd1nghgQZhCbxAfjT6aGs07ZjtXaiwmQsR01aevHCGfS5REeWcjB5hC0ye+ZomB\nfUUlhE6sd/7lnh77zgAYBjkFgJqt2N9UCS/eRv9oialur31GKZirayknYCJ4P0W/\nDQJf5YInrAenB/F6cSEVNuf+OvBZtKMtttGgOWiIN53wrAhGRRZOp37KjaVkSwVx\nbgVCNaiwuaEsR414lp8cWzpc1ias/o+c/FBcKC5Y7qS+G6Jzn8OXam5r4LQ2IExS\nwRvO9hWpHKJ4G5Sp+Uu3rpwbMna0xPSm/YD2RmEU0kM0435qvvBenLi6xMeb4B4W\nvHsgyxemeSnm+HGwSAoIhOxJzdPGLL9mKkYjotmEB9044TSgjiLgUKtUwJyUk2O7\nTR30hegeEe8NOwnQaacRcGbSsjxuIFVX3SvhqVTd6zbqTttMdBjf+zMNUL1cuKkF\nL3bBT4c0bNPNUbRssHX9\n=LBxq\n-----END PGP SIGNATURE-----\n"
+    },
+    {
+      "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+      "recordId": "PR_kwDOQF1KNc8AAAABX9HIgg",
+      "commitSha": "663dfb4afed75277d12b00bae4964d4ac2e9e8fd",
+      "payload": "tree 62c136a777a2a2c69fec1d9c333c19bde869af55\nparent 2905722f46de80cb1707f7518fdc323cec72f290\nauthor Miohalation <74997410+MiohalationM@users.noreply.github.com> 1797605645 +0800\ncommitter GitHub <noreply@github.com> 1797605645 +0800\n\nfix(macos): 补齐桌面端通知 ACL 权限并在 macOS 偏好页隐藏命名管道选项 (#220)",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrJUkNCRC1aQ7uu5UhlAAAJaQQAIeZONkyH30N+Pvi6gF2lSPP\nXB8Q6MI3J6XwAwghIqfZDCG6idIsSlhlMtj8UqkeI++wCJYkOFyHSSpwDwT8kT2g\n+xHfLbCspHIIRbPm5MBooyl5jI7Im8f0YhMGUp7K832OjcxJe9J6dEG2nP5CZl7x\nptQocyfde7Z2JHTa1OyOSDdFQczv7lhtXzATGUQ3x9gNryDTaj8ghy3ETeqtW39L\nK6bsCZH9FXAL5UDp8s7xepx8KgzgrWnb22TJMoj67W22OHQ7p54qZJ30+muM6fD/\nXesoI99lKAk6KwYgovz8gL8+nUPP7d9lt+7Le02uD9QZPgzr8JvKFWc/4b0EbxQw\n0t1ONOZtPGbKc+uNhr3TwYSa+iixL72Y88E+MBHamFnNC5JW7FIilKxEB0e+U2Ol\nmWB/JvobcwqzcT47wxeVGE1gLbQY4NQp+oHJ2AUwJraIAq5pWYhrMdCXnDWRHN3F\ntiopYVM63DSGape4YrX2znEdGOShkEkzWMYvLAz3waM/r+SibMaoidfx3DH1uzD4\naUQk9K+GSWmfHU5ZReqHDXYI1Lepvn6SQMhLLfLUCKXKKcuFJyka+AezH+31fQEO\nU5iCI/4fWNMmLLG4scuUDIxtbDWVPfuvYWwMQgcs5AuUXcd+0ClZ9cSpxPvyMiKA\n5TIPDFH++bbukX93Sw5M\n=PpTE\n-----END PGP SIGNATURE-----\n"
+    },
+    {
+      "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+      "recordId": "PR_kwDOQF1KNc8AAAABX9ZAEw",
+      "commitSha": "e5778835b15439a4ddb468a2be4ea8c401be32f1",
+      "payload": "tree 216b1c4c4fc703fc7fef3991aa7d0bd1eb0e474a\nparent 663dfb4afed75277d12b00bae4964d4ac2e9e8fd\nauthor Miohalation <74997410+MiohalationM@users.noreply.github.com> 1797606049 +0800\ncommitter GitHub <noreply@github.com> 1797606049 +0800\n\nfix(macos): 原生编辑菜单的剪贴板与全选改用 AppKit 预定义项以修复 Cmd+V 弹窗与失败 (#221)\n\nCo-authored-by: キラメイ <1710623513@qq.com>",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrJUqhCRC1aQ7uu5UhlAAA+wEQAAxoeDdbFPShMPEQ0XmKeTbd\nbr21Kzpn5H2mXb8WdgBSyM6K9jhUApJa3cBydYDBYzVzD9HfwQTlsX9ou1Kpky2z\ngq2flQgx7daRuL24VlNyT2DIhpCbGG60Izn7AukB1/eZuvQxEkTgX0AslAf3H+uO\noUXmRYR8TiDCBBwtVmjV2WZjGM4qhh9fM5dIgk/8F0lJTKaXBiPqiphw+c7DWn+e\nIyaq9U8lXQGkKvxtYOACKEOf2++UjBvxV4uv8yLqZaLGt/JtpNx0lY0uHK+OIOdU\npnQIwSgpytyJQxxFqdfas8MMUkZtA9zA2dL3XzerVdBOX0cbR2tTL1vp288dH0OS\n4Ez44Pj3/BlGbNtEs2uiuaYxvNuNDNwqz/zY3OG+nUWwevOUdUd8RolFraTvvBnp\nv/MuOZSPs9OFxg/ZTw7so8cVYw0r87xuBA32/Pdx57tdBUHKbEN0zKZChQdUjSRv\nRoZKNJUzLJ2smi9e59AQBLjMq6V5ljip1gg9puaycyA2NFDj0lKG7BrJrSQdVWBR\nm9qGAd2u55p7cCfCsbPbWNeqYe5BWy4zkhKpLkAseYUWW8YKCm/hqKHW9WkaT0Iq\nWtAEf2TuyNBgZr+gMjP+TZVukIFhgYFytrdGfbx1phNJ2LCDYOuZeSrtE6oAkX47\np3Fb4YUqfuCBAt/FUiBQ\n=dy95\n-----END PGP SIGNATURE-----\n"
+    },
+    {
+      "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+      "recordId": "PR_kwDOWKE-us8AAAABX_Ac8Q",
+      "commitSha": "457826f281e965e981b9fa9128057a003228bb39",
+      "payload": "tree b9db17834f434139406733b177bec880ad97cfbb\nparent 603934d91e8c91b08226f800e41f3ae925f2aec0\nparent 60ad41e57229e5b037c47f829f826d40856b87bc\nauthor Naptila <2628891679@qq.com> 1797659691 +0800\ncommitter GitHub <noreply@github.com> 1797659691 +0800\n\nMerge pull request #3 from MiohalationM/feat/loon-support\n\nfeat: add Loon plugin and script support",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrJhwrCRC1aQ7uu5UhlAAArHMQAKQzSzLlFfoWKfdUo55qX4hU\nU03in/NGc9FK3pmp95I81lV98gCKts6ZB0b5x9xgEkYsi4K/w3cWWm8Lnqj0yNTI\nlOmsZI3kNa2+twRv0BFrIglmK11QvdC9Z91m2DLsaHVUY3F9K5YxHzUSxCRTmfpm\n+K98ReUOhMX0HWFQ2xhg+PDxRIeJ+V826lGRLNQnibtD/eikwpqMxQKQTb807SQb\nNn2iJQ/UixLxC9xBCFfnlDED30BF2Yu+oL/Zojq6DqFAhTOBX6L8LBMiBgOqBORw\nY0FBtHsvAPIAykFfxzIwqCfEvGZeaCSeFaOCk0ibQaime/m3dznXdzBZK4m2T5ce\nwJgPRE+nssEVVbY2ecNQyERYTgvCPyt0ZYlilt6y7lr0sSOAao55kdVRpDhm+fhq\nqJHN9ceqDJqYHPJdv9eYISceD/ZzkzHY6/1L3Oe+zoIUVr6HeXFr4IHOGD+DY6tL\njmP1ZmBJokZieGohA/Dq1rBwYE1bZspn9RvtYse/9tCOM1r3bdYCfiVvXIvDkrs+\nHrjbZIkvJ9pbXTZ/95nUWcJlMcpf2NwY01uUTabSuiNP0mjLqdajhVPaOlEPYzja\nLnPLfqVi7YsiX6fog5LzfE7lbfMRPj9xwmeaMcxS4PU06QUvNKrrLFklnrh1a1C0\ndf+d4IsHOw6QIUXX4QGd\n=a8Uz\n-----END PGP SIGNATURE-----\n"
+    }
+  ]
+}

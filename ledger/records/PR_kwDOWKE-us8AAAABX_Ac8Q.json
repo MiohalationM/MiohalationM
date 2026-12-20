@@ -1,0 +1,88 @@
+{
+  "schema": "https://gitreceipt.dev/envelope/v0.1",
+  "recordId": "PR_kwDOWKE-us8AAAABX_Ac8Q",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOWKE-us8AAAABX_Ac8Q",
+        "digest": {
+          "sha256": "b7669215e6fe8dad94de013c08969e88163c0192d222a223a9631c61e0edb710",
+          "sha384": "c610d2be4d86f03d2faf53bd8b4dfa9f02eea456338fa530246013b814d74392abe98f80a30058ef24be41fd40fb9f23",
+          "sha3_256": "b4b2a2420dc21b0ed6d505a249b50811d1db143717f3a8303b2937bb1451b3b7"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-20T03:34:47.920Z",
+      "captureMode": "backfill",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@7f456232b9bace415d5e3aba940365a9001f3d30",
+        "workflowSha": "7f456232b9bace415d5e3aba940365a9001f3d30",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 74997410,
+        "loginAtCapture": "MiohalationM",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 1486962362,
+        "nodeId": "R_kgDOWKE-ug",
+        "fullNameAtCapture": "Naptila/netease-android",
+        "ownerId": 172479778,
+        "ownerType": "User",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2026-12-07T11:40:42Z",
+        "starsAtCapture": 4,
+        "primaryLanguage": "JavaScript",
+        "licenseSpdx": "GPL-3.0"
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOWKE-us8AAAABX_Ac8Q",
+        "number": 3,
+        "title": "feat: add Loon plugin and script support",
+        "state": "MERGED",
+        "createdAt": "2026-12-18T09:38:18Z",
+        "mergedAt": "2026-12-19T05:54:51Z",
+        "closedAt": "2026-12-19T05:54:51Z",
+        "baseRefName": "main",
+        "headCommitSha": "60ad41e57229e5b037c47f829f826d40856b87bc",
+        "mergeCommitSha": "457826f281e965e981b9fa9128057a003228bb39",
+        "gitObjects": {
+          "mergeCommitTreeSha": "b9db17834f434139406733b177bec880ad97cfbb",
+          "mergeCommitParentShas": [
+            "603934d91e8c91b08226f800e41f3ae925f2aec0",
+            "60ad41e57229e5b037c47f829f826d40856b87bc"
+          ]
+        },
+        "mergedBy": {
+          "userId": 172479778,
+          "loginAtCapture": "Naptila"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "additions": 5983,
+        "deletions": 2,
+        "changedFiles": 3,
+        "diffStatus": "hashed",
+        "diffSizeBytes": 291861
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-20T03:34:47.920Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "Naptila/netease-android"
+  }
+}
