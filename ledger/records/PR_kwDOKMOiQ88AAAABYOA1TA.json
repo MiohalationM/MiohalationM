@@ -1,0 +1,88 @@
+{
+  "schema": "https://gitreceipt.org/envelope/v0.1",
+  "recordId": "PR_kwDOKMOiQ88AAAABYOA1TA",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOKMOiQ88AAAABYOA1TA",
+        "digest": {
+          "sha256": "a420c5571c6448a59d11c4e9cc4a47afc6fbba17da5ab950c725d746f87db7c4",
+          "sha384": "679b916cd3e1b07a239fd4e55d7852007c98b3c01a2fc1a33aae938951889a489c8242caeee489a3343bf077058a40c2",
+          "sha3_256": "425cf2611c82794da22bb790928005215db6a93fd33330c0eec600db66f9a8f3"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.org/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-23T08:47:59.944Z",
+      "captureMode": "incremental",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@c53161c604126e43cbc8395f754b33b3962fe95f",
+        "workflowSha": "c53161c604126e43cbc8395f754b33b3962fe95f",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 74997410,
+        "loginAtCapture": "MiohalationM",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 683909699,
+        "nodeId": "R_kgDOKMOiQw",
+        "fullNameAtCapture": "pur1fying/blue_archive_auto_script",
+        "ownerId": 139786997,
+        "ownerType": "User",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2023-08-28T03:31:34Z",
+        "starsAtCapture": 1563,
+        "primaryLanguage": "Python",
+        "licenseSpdx": "GPL-3.0"
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOKMOiQ88AAAABYOA1TA",
+        "number": 675,
+        "title": "fix(macos): 补齐 Finder 启动 adb 路径探测、OCR 可执行权限及 31 字节 SHM 名称兼容",
+        "state": "MERGED",
+        "createdAt": "2026-12-19T06:26:58Z",
+        "mergedAt": "2026-12-22T16:19:58Z",
+        "closedAt": "2026-12-22T16:19:58Z",
+        "baseRefName": "master",
+        "headCommitSha": "23c2f7cf8dc9719ff5d462040f8a0633bc3fbf3e",
+        "mergeCommitSha": "1594f41d38d5da21099117f93501cb5b7b355de7",
+        "gitObjects": {
+          "mergeCommitTreeSha": "b9c1f4277a5e57079504a073fc82d2283ad4dcb4",
+          "mergeCommitParentShas": [
+            "21ba93cb849c87e1d5b7022aaee7f576423d7b33",
+            "23c2f7cf8dc9719ff5d462040f8a0633bc3fbf3e"
+          ]
+        },
+        "mergedBy": {
+          "userId": 139786997,
+          "loginAtCapture": "pur1fying"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "additions": 633,
+        "deletions": 5,
+        "changedFiles": 8,
+        "diffStatus": "hashed",
+        "diffSizeBytes": 33110
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-23T08:47:59.944Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "pur1fying/blue_archive_auto_script"
+  }
+}

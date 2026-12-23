@@ -1,0 +1,87 @@
+{
+  "schema": "https://gitreceipt.org/envelope/v0.1",
+  "recordId": "PR_kwDOQF1KNc8AAAABYOA6_Q",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOQF1KNc8AAAABYOA6_Q",
+        "digest": {
+          "sha256": "3cc1ee7c7402249a45744c997c0dcf0b9f888cb2573d3b6bde1c2813f0b3e30e",
+          "sha384": "89fc4b8f8a37ce8603207e8ad61fc5b1fbec1a33a12cb8827c7eda136db25d92043bda747db9481303f69221a0b278e2",
+          "sha3_256": "dfa21e210abc93dfd735edfaf0a2add886126ea08673415b0e5b63723e3aa3dc"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.org/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-23T08:47:59.944Z",
+      "captureMode": "incremental",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@c53161c604126e43cbc8395f754b33b3962fe95f",
+        "workflowSha": "c53161c604126e43cbc8395f754b33b3962fe95f",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 74997410,
+        "loginAtCapture": "MiohalationM",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 1079855669,
+        "nodeId": "R_kgDOQF1KNQ",
+        "fullNameAtCapture": "Kiramei/baas-tauri",
+        "ownerId": 54705837,
+        "ownerType": "User",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2025-10-20T13:45:03Z",
+        "starsAtCapture": 16,
+        "primaryLanguage": "TypeScript",
+        "licenseSpdx": "GPL-3.0"
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOQF1KNc8AAAABYOA6_Q",
+        "number": 232,
+        "title": "fix(macos): 补齐脱离终端启动时的 git/adb 路径探测并静默规避 Xcode CLT 弹窗",
+        "state": "MERGED",
+        "createdAt": "2026-12-19T06:27:10Z",
+        "mergedAt": "2026-12-23T02:08:01Z",
+        "closedAt": "2026-12-23T02:08:01Z",
+        "baseRefName": "dev",
+        "headCommitSha": "497a96d09843b3e42730453fa996504d962a8b70",
+        "mergeCommitSha": "1b292e1c23e90459878902f6071485eba9a48e7f",
+        "gitObjects": {
+          "mergeCommitTreeSha": "6099a0ea0830416fe55d1b4908885ba8991900aa",
+          "mergeCommitParentShas": [
+            "ed2b009c517ef383e04d564ce3fd3206931cfd9e"
+          ]
+        },
+        "mergedBy": {
+          "userId": 54705837,
+          "loginAtCapture": "Kiramei"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "additions": 609,
+        "deletions": 25,
+        "changedFiles": 3,
+        "diffStatus": "hashed",
+        "diffSizeBytes": 27234
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-23T08:47:59.944Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "Kiramei/baas-tauri"
+  }
+}

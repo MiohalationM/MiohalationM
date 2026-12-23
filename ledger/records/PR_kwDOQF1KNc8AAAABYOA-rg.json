@@ -1,0 +1,87 @@
+{
+  "schema": "https://gitreceipt.org/envelope/v0.1",
+  "recordId": "PR_kwDOQF1KNc8AAAABYOA-rg",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOQF1KNc8AAAABYOA-rg",
+        "digest": {
+          "sha256": "3a61023b32cea0e36f0768684fbeab10ecca76bd98276bb8b0197e49e57ba17c",
+          "sha384": "42eb67fbe2d4b578a21d40b0b05d52606f999f35d0abdd9d43618bf77d4c83cd26f13e1ab7442595c5e259a27fcc8143",
+          "sha3_256": "372cba4703e62969ad497bf46a425c8314521fd89ce3fd101723694a2c8c79a1"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.org/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-23T08:47:59.944Z",
+      "captureMode": "incremental",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@c53161c604126e43cbc8395f754b33b3962fe95f",
+        "workflowSha": "c53161c604126e43cbc8395f754b33b3962fe95f",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 74997410,
+        "loginAtCapture": "MiohalationM",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 1079855669,
+        "nodeId": "R_kgDOQF1KNQ",
+        "fullNameAtCapture": "Kiramei/baas-tauri",
+        "ownerId": 54705837,
+        "ownerType": "User",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2025-10-20T13:45:03Z",
+        "starsAtCapture": 16,
+        "primaryLanguage": "TypeScript",
+        "licenseSpdx": "GPL-3.0"
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOQF1KNc8AAAABYOA-rg",
+        "number": 234,
+        "title": "fix(macos): 适配 tray_smoke 在 macOS 最小化至 Dock 后的窗口可见性断言",
+        "state": "MERGED",
+        "createdAt": "2026-12-19T06:27:18Z",
+        "mergedAt": "2026-12-23T01:47:27Z",
+        "closedAt": "2026-12-23T01:47:27Z",
+        "baseRefName": "dev",
+        "headCommitSha": "c2115f42d9ce28491f4a837be020aae55a212acc",
+        "mergeCommitSha": "d2c71a14f5cd0a624b6e167bdf1bb4973d40bcd0",
+        "gitObjects": {
+          "mergeCommitTreeSha": "68d4103dd2905c2e0819e05b015ccc62ffb7cd5d",
+          "mergeCommitParentShas": [
+            "f095fa8c888e12a278ecf9e2feaaeffc2afd762a"
+          ]
+        },
+        "mergedBy": {
+          "userId": 54705837,
+          "loginAtCapture": "Kiramei"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "additions": 37,
+        "deletions": 2,
+        "changedFiles": 1,
+        "diffStatus": "hashed",
+        "diffSizeBytes": 2645
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-23T08:47:59.944Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "Kiramei/baas-tauri"
+  }
+}

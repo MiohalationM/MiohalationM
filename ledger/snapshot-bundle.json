@@ -1,7 +1,7 @@
 {
   "schema": "https://gitreceipt.org/snapshot-bundle/v0.2",
   "format": "snapshot",
-  "generatedAt": "2026-12-21T05:36:55.675Z",
+  "generatedAt": "2026-12-23T08:47:59.944Z",
   "head": {
     "schema": "https://gitreceipt.org/envelope/v0.1",
     "canonicalization": "rfc8785",
@@ -9,11 +9,11 @@
       "mediaType": "application/vnd.dev.sigstore.bundle.v0.3+json",
       "verificationMaterial": {
         "certificate": {
-          "rawBytes": "MIIHPzCCBsagAwIBAgIUPjcLKGtASCZGnMlgj/UwQMPCuqwwCgYIKoZIzj0EAwMwNzEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MR4wHAYDVQQDExVzaWdzdG9yZS1pbnRlcm1lZGlhdGUwHhcNMjYxMjIwMjE0MzM1WhcNMjYxMjIwMjE1MzM1WjAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEEP1D+GVDtMw7ilkixJiM0/QyZ9IDQSl5pYW/ppYoKSqgRMA0Qk/GYnlSgsthIcltorSGrWrHdqy5uDr0MlLL4aOCBeUwggXhMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDAzAfBgNVHSMEGDAWgBTf0+nPViQRlvmo2OkoVaLGLhhkPzB6BgNVHREBAf8EcDBuhmxodHRwczovL2dpdGh1Yi5jb20vZ2l0cmVjZWlwdC9naXRyZWNlaXB0Ly5naXRodWIvd29ya2Zsb3dzL3N5bmMueW1sQGU0YTYyOTc2MWQ0OGNhYTVlOWFjNThkYjYxMDMwZDU3ZTY5OTUxZjMwOQYKKwYBBAGDvzABAQQraHR0cHM6Ly90b2tlbi5hY3Rpb25zLmdpdGh1YnVzZXJjb250ZW50LmNvbTASBgorBgEEAYO/MAECBARwdXNoMDYGCisGAQQBg78wAQMEKDU2NGU5N2M0YWFiM2NlZDYwOThiN2U5NDA1NzM3YjJmNjY2ODQ5MzgwHQYKKwYBBAGDvzABBAQPR2l0UmVjZWlwdCBTeW5jMCcGCisGAQQBg78wAQUEGU1pb2hhbGF0aW9uTS9NaW9oYWxhdGlvbk0wHQYKKwYBBAGDvzABBgQPcmVmcy9oZWFkcy9tYWluMDsGCisGAQQBg78wAQgELQwraHR0cHM6Ly90b2tlbi5hY3Rpb25zLmdpdGh1YnVzZXJjb250ZW50LmNvbTB8BgorBgEEAYO/MAEJBG4MbGh0dHBzOi8vZ2l0aHViLmNvbS9naXRyZWNlaXB0L2dpdHJlY2VpcHQvLmdpdGh1Yi93b3JrZmxvd3Mvc3luYy55bWxAZTRhNjI5NzYxZDQ4Y2FhNWU5YWM1OGRiNjEwMzBkNTdlNjk5NTFmMzA4BgorBgEEAYO/MAEKBCoMKGU0YTYyOTc2MWQ0OGNhYTVlOWFjNThkYjYxMDMwZDU3ZTY5OTUxZjMwHQYKKwYBBAGDvzABCwQPDA1naXRodWItaG9zdGVkMDwGCisGAQQBg78wAQwELgwsaHR0cHM6Ly9naXRodWIuY29tL01pb2hhbGF0aW9uTS9NaW9oYWxhdGlvbk0wOAYKKwYBBAGDvzABDQQqDCg1NjRlOTdjNGFhYjNjZWQ2MDk4YjdlOTQwNTczN2IyZjY2Njg0OTM4MB8GCisGAQQBg78wAQ4EEQwPcmVmcy9oZWFkcy9tYWluMBoGCisGAQQBg78wAQ8EDAwKMTUwMDYwNDkxNTAvBgorBgEEAYO/MAEQBCEMH2h0dHBzOi8vZ2l0aHViLmNvbS9NaW9oYWxhdGlvbk0wGAYKKwYBBAGDvzABEQQKDAg3NDk5NzQxMDBtBgorBgEEAYO/MAESBF8MXWh0dHBzOi8vZ2l0aHViLmNvbS9NaW9oYWxhdGlvbk0vTWlvaGFsYXRpb25NLy5naXRodWIvd29ya2Zsb3dzL2dpdHJlY2VpcHQueW1sQHJlZnMvaGVhZHMvbWFpbjA4BgorBgEEAYO/MAETBCoMKDU2NGU5N2M0YWFiM2NlZDYwOThiN2U5NDA1NzM3YjJmNjY2ODQ5MzgwFAYKKwYBBAGDvzABFAQGDARwdXNoMGAGCisGAQQBg78wARUEUgxQaHR0cHM6Ly9naXRodWIuY29tL01pb2hhbGF0aW9uTS9NaW9oYWxhdGlvbk0vYWN0aW9ucy9ydW5zLzUwNjgzODc2MjI2L2F0dGVtcHRzLzEwFgYKKwYBBAGDvzABFgQIDAZwdWJsaWMwVgYKKwYBBAGDvzABGARIDEZyZXBvOk1pb2hhbGF0aW9uTUA3NDk5NzQxMC9NaW9oYWxhdGlvbk1AMTUwMDYwNDkxNTpyZWY6cmVmcy9oZWFkcy9tYWluMIGJBgorBgEEAdZ5AgQCBHsEeQB3AHUA3T0wasbHETJjGR4cmWc3AqJKXrjePK3/h4pygC8p7o4AAAGilWj7fgAABAMARjBEAiA0k+EnC08aYoB9KsOsL4wpZvSu+xyl9GXQuG1eW+HKTQIgdDEtZE+j4rd0aFxTAAlDzB2NrIB4vhWSNM4mXnk3M/0wCgYIKoZIzj0EAwMDZwAwZAIwQ/r1ErVve3m5CsgOQ67x05eVFUCcNK83uXa6izEcqjrBHlx1lx5SmEiZHMf8npQOAjBHAXY8j/oQD3/uv43w1pKmj4IjAyXJB90Jes/xIGHvlrPqmU6kdFAw3ya6pLCfqR8="
+          "rawBytes": "MIIHSjCCBtCgAwIBAgIUFn3q0tnGAwJKuWarDyHrCHbQ88kwCgYIKoZIzj0EAwMwNzEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MR4wHAYDVQQDExVzaWdzdG9yZS1pbnRlcm1lZGlhdGUwHhcNMjYxMjIzMDg0ODA3WhcNMjYxMjIzMDg1ODA3WjAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEnGGiPzxluu8pmVVYx2qBRYkx84V41zqWEWezBX8T4D5NlLlHubL5C0UlDHw+nMifC31QUc2UEtTlC6kndc3Lg6OCBe8wggXrMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDAzAfBgNVHSMEGDAWgBTf0+nPViQRlvmo2OkoVaLGLhhkPzB6BgNVHREBAf8EcDBuhmxodHRwczovL2dpdGh1Yi5jb20vZ2l0cmVjZWlwdC9naXRyZWNlaXB0Ly5naXRodWIvd29ya2Zsb3dzL3N5bmMueW1sQGM1MzE2MWM2MDQxMjZlNDNjYmM4Mzk1Zjc1NGIzM2IzOTYyZmU5NWYwOQYKKwYBBAGDvzABAQQraHR0cHM6Ly90b2tlbi5hY3Rpb25zLmdpdGh1YnVzZXJjb250ZW50LmNvbTAWBgorBgEEAYO/MAECBAhzY2hlZHVsZTA2BgorBgEEAYO/MAEDBCg0YWM5Y2YwNTkxZWNkMTc2NjY3YzM0MWVjMTBlODJiMGI2YmZjYjJkMB0GCisGAQQBg78wAQQED0dpdFJlY2VpcHQgU3luYzAnBgorBgEEAYO/MAEFBBlNaW9oYWxhdGlvbk0vTWlvaGFsYXRpb25NMB0GCisGAQQBg78wAQYED3JlZnMvaGVhZHMvbWFpbjA7BgorBgEEAYO/MAEIBC0MK2h0dHBzOi8vdG9rZW4uYWN0aW9ucy5naXRodWJ1c2VyY29udGVudC5jb20wfAYKKwYBBAGDvzABCQRuDGxodHRwczovL2dpdGh1Yi5jb20vZ2l0cmVjZWlwdC9naXRyZWNlaXB0Ly5naXRodWIvd29ya2Zsb3dzL3N5bmMueW1sQGM1MzE2MWM2MDQxMjZlNDNjYmM4Mzk1Zjc1NGIzM2IzOTYyZmU5NWYwOAYKKwYBBAGDvzABCgQqDChjNTMxNjFjNjA0MTI2ZTQzY2JjODM5NWY3NTRiMzNiMzk2MmZlOTVmMB0GCisGAQQBg78wAQsEDwwNZ2l0aHViLWhvc3RlZDA8BgorBgEEAYO/MAEMBC4MLGh0dHBzOi8vZ2l0aHViLmNvbS9NaW9oYWxhdGlvbk0vTWlvaGFsYXRpb25NMDgGCisGAQQBg78wAQ0EKgwoNGFjOWNmMDU5MWVjZDE3NjY2N2MzNDFlYzEwZTgyYjBiNmJmY2IyZDAfBgorBgEEAYO/MAEOBBEMD3JlZnMvaGVhZHMvbWFpbjAaBgorBgEEAYO/MAEPBAwMCjE1MDA2MDQ5MTUwLwYKKwYBBAGDvzABEAQhDB9odHRwczovL2dpdGh1Yi5jb20vTWlvaGFsYXRpb25NMBgGCisGAQQBg78wAREECgwINzQ5OTc0MTAwbQYKKwYBBAGDvzABEgRfDF1odHRwczovL2dpdGh1Yi5jb20vTWlvaGFsYXRpb25NL01pb2hhbGF0aW9uTS8uZ2l0aHViL3dvcmtmbG93cy9naXRyZWNlaXB0LnltbEByZWZzL2hlYWRzL21haW4wOAYKKwYBBAGDvzABEwQqDCg0YWM5Y2YwNTkxZWNkMTc2NjY3YzM0MWVjMTBlODJiMGI2YmZjYjJkMBgGCisGAQQBg78wARQECgwIc2NoZWR1bGUwYAYKKwYBBAGDvzABFQRSDFBodHRwczovL2dpdGh1Yi5jb20vTWlvaGFsYXRpb25NL01pb2hhbGF0aW9uTS9hY3Rpb25zL3J1bnMvNTEyOTAzNTEzNzMvYXR0ZW1wdHMvMTAWBgorBgEEAYO/MAEWBAgMBnB1YmxpYzBWBgorBgEEAYO/MAEYBEgMRnJlcG86TWlvaGFsYXRpb25NQDc0OTk3NDEwL01pb2hhbGF0aW9uTUAxNTAwNjA0OTE1OnJlZjpyZWZzL2hlYWRzL21haW4wgYsGCisGAQQB1nkCBAIEfQR7AHkAdwDdPTBqxscRMmMZHhyZZzcCokpeuN48rf+HinKALynujgAAAaKiFhwQAAAEAwBIMEYCIQDza3irwVINrSOGH0f6JTbutJWHM7gVVwqOQlBmpDQ2ZQIhAOAZxxufFW6cNZ4BXbUJV8hKGgpILXY7aDfqC5SzMD07MAoGCCqGSM49BAMDA2gAMGUCMCXnJdo2HKy0QfYpzeOUtA3q7uppqO3MyyNttTXfIC8o/ndDV65+uxqEXnIz3KwZiAIxALOrnKqvkKPFieCrY/Rg8iN3lUKq7vhY4Cr7exFa6qUHwJ8rUwumYftYaes0062bJA=="
         },
         "tlogEntries": [
           {
-            "logIndex": "4517607335",
+            "logIndex": "4562437686",
             "logId": {
               "keyId": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0="
             },
@@ -21,50 +21,56 @@
               "kind": "dsse",
               "version": "0.0.1"
             },
-            "integratedTime": "1797803015",
+            "integratedTime": "1798015687",
             "inclusionPromise": {
-              "signedEntryTimestamp": "MEUCIH/vFpXDVq1YwLdaSExbn5tytLyf4DXJDp1w6oDODomIAiEA2E3cSfo6Q5DbQQ+/r05y1h5ycKO3+KeX6MYmQhS+FHk="
+              "signedEntryTimestamp": "MEUCIQC81LFVpyTRQvBxA+al6BAqQur71pMsojdtCZF4PZc6aAIgFJulMIEbuw0SHZeitjYaEy46e0NYMVwTnlG4aLqDuPE="
             },
             "inclusionProof": {
-              "logIndex": "170542549",
-              "rootHash": "eoHjwZZJ5GO5c73qS2gaJ+NYPugZR1+a2ScPrhbFV04=",
-              "treeSize": "170542550",
+              "logIndex": "215372900",
+              "rootHash": "5rdbtEm7PkoSJbsEUr5UCdjKsS+0J/6hMOtkpQI4qrY=",
+              "treeSize": "215373065",
               "hashes": [
-                "qnPTF7D183thXizNSiriFIOtyz3Vd/VZjkR9dPHf/qo=",
-                "E9/Otcn+TrSzzaWbAQMS/67O0Zbmiu78pQ9EiZ3bP+Q=",
-                "ARMhg/qB+j3Pp1WVsizeOzu/OpMVdjC34gnDRRO4oAU=",
-                "8HchY3yDUFRV6vrzFZdTSMC/V1kAP2TbAMOrbYsaq00=",
-                "1EEz1gQ01X8oPpOQTuXuc4o2Ej32gfvhPgeqcenf8Cc=",
-                "AhUi6HuCQsozDZl1//dhc2tIL2DeIrs4Qv84FR1rEFA=",
-                "qkuPJOspxKOQnIXHsViLx0xN9CaD7Y6dOj+A4NHAsBM=",
-                "Ie4hw0s/d5I/67yuyuvfAVLc8pknbqgIN4sQYHmi6Rc=",
-                "/Jmu4WqqmJSNhrc+J4FeXVXITIH2zitRE8kejNyF0lw=",
-                "TiGPhkhE2/I5Z0O/iQOl4eOx0o6TRuxf/oarjCGLn8I=",
-                "SLepWelELHoQjW3DNBnrT4ghxKvv704+XyK5TVMLgTs=",
-                "2wRiXc0MAtDhxap9IJ102BTjNv9KQ8QC0haueELsvpo=",
+                "JvJvwqoanY6uNMoAIbtvICOytHQXLAwq0mscSVX/gBY=",
+                "iLZa8U3sJkaozsDqJsorazpGYYt84q30Tt4CK3GiWwM=",
+                "qgCcbQqSh4z1rIJUQ/DSLhcTYo1WAQSbrC7PtmSbR2s=",
+                "IOZSBINANiqTDC5BQU59xFW3GX2NIjWzUAoHvM49ejw=",
+                "V27sIFQXIFVK8zxiAJlyJXQnL7rJQarAXTIBZGSJH+Y=",
+                "B/zIg7S5zu7DMrIqx4Vr+TK5uXB3p+c3oQIfxaTgngo=",
+                "wsM+/2I4wHXMAg1RuCfeP+QJk4iVfroeXgXKt9K7kbc=",
+                "ARrSgDPeFYV9XfPsMevg3OwX+Wui8Hs3E6xpgqrjPsA=",
+                "19ju7Ayo40RTmpakYQ5E7H8/npn5SkoZK7OTf32kzx0=",
+                "W6uq58z4EYEag8QCnlhDPD67w2pldtmYCBp9O9l/+EU=",
+                "yZzqkTg11RlmvhT/WgFXlDSV6rTR4z9aOgFxJzXRY9Q=",
+                "wSxa8QbE+1mA6vRX3Y9EiACceI1HWdLJ3JM0NNUWeNw=",
+                "cVjtkoCSOhfRluNF7vOsk2nByhZRlBiV8WZDjMZjc3o=",
+                "E5P3JB+Y0tfoZmkocBi+MrYIT7oQL021W+vGTot3ios=",
+                "fSg9nbuFyQ+xEIVedtfXfmpeteq6PoK1BqzEBG2/Mi8=",
+                "WtORi531TlVRxipWTmgqpd/0vu1J+D6cyXKBJqqPOIE=",
+                "enpZloaBlYrFASdRKAZhIZaHs/FmcH+pl1sxks6eigw=",
+                "RvotKjF0rkKBW5hGrexeBSmXebuBgZcefR/nGtebKSo=",
                 "ZKHphMcJ6pVLak63JHFdYvmO6L2P6tHVXCEq2QXIXaU="
               ],
               "checkpoint": {
-                "envelope": "rekor.sigstore.dev - 4550998590437189948\n170542550\neoHjwZZJ5GO5c73qS2gaJ+NYPugZR1+a2ScPrhbFV04=\n\n— rekor.sigstore.dev wNI9ajBFAiAzDAVM6X22IPfPgHipTb2s/pQwHCKs5gMfDLaOVQ2WbwIhAKyIY/mArJ2b71qJYxt+e28jMQOVsTIlkam1USu24wWj\n"
+                "envelope": "rekor.sigstore.dev - 4550998590437189948\n215373065\n5rdbtEm7PkoSJbsEUr5UCdjKsS+0J/6hMOtkpQI4qrY=\n\n— rekor.sigstore.dev wNI9ajBEAiAbPHmFZlQVSpe0xpf+HmdRayHdI5CrDn6uGyKkwDXUDwIgS7ACtgo9/vVc4p4D/bovtiTiiiD2XWxuqCclK6ET3kw=\n"
               }
             },
-            "canonicalizedBody": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiZHNzZSIsInNwZWMiOnsiZW52ZWxvcGVIYXNoIjp7ImFsZ29yaXRobSI6InNoYTI1NiIsInZhbHVlIjoiYzFiMzg4Y2FiZTgxM2IyNTRhZTIwNmQ1MTNjMDg3MzY3MWE2ZDRmZjg0ODUwY2FhZWU4NjVmZTQ1ZTk2ZmM0NiJ9LCJwYXlsb2FkSGFzaCI6eyJhbGdvcml0aG0iOiJzaGEyNTYiLCJ2YWx1ZSI6ImM2ZWJhNTE5OWNlNTU1NTIzMTk5NDUxMGRlNDg1ZDk3NGZkYzM1Y2IxYmVlNGYyNGNhNjMzYjMzYTk1OWIxMmYifSwic2lnbmF0dXJlcyI6W3sic2lnbmF0dXJlIjoiTUVVQ0lRQ0tFWFNpa3JBMlliR3ppZDJzWnFxaHlMNE44SjlMalRxc0FFWGlTaW1acGdJZ1EwTVExcW90NTBVZGtzSFp0MjBMbFpDYmlwVjczMnR1dW1IU21ycllQTU09IiwidmVyaWZpZXIiOiJMUzB0TFMxQ1JVZEpUaUJEUlZKVVNVWkpRMEZVUlMwdExTMHRDazFKU1VoUWVrTkRRbk5oWjBGM1NVSkJaMGxWVUdwalRFdEhkRUZUUTFwSGJrMXNaMm92VlhkUlRWQkRkWEYzZDBObldVbExiMXBKZW1vd1JVRjNUWGNLVG5wRlZrMUNUVWRCTVZWRlEyaE5UV015Ykc1ak0xSjJZMjFWZFZwSFZqSk5ValIzU0VGWlJGWlJVVVJGZUZaNllWZGtlbVJIT1hsYVV6RndZbTVTYkFwamJURnNXa2RzYUdSSFZYZElhR05PVFdwWmVFMXFTWGROYWtVd1RYcE5NVmRvWTA1TmFsbDRUV3BKZDAxcVJURk5lazB4VjJwQlFVMUdhM2RGZDFsSUNrdHZXa2w2YWpCRFFWRlpTVXR2V2tsNmFqQkVRVkZqUkZGblFVVkZVREZFSzBkV1JIUk5kemRwYkd0cGVFcHBUVEF2VVhsYU9VbEVVVk5zTlhCWlZ5OEtjSEJaYjB0VGNXZFNUVUV3VVdzdlIxbHViRk5uYzNSb1NXTnNkRzl5VTBkeVYzSklaSEY1TlhWRWNqQk5iRXhNTkdGUFEwSmxWWGRuWjFob1RVRTBSd3BCTVZWa1JIZEZRaTkzVVVWQmQwbElaMFJCVkVKblRsWklVMVZGUkVSQlMwSm5aM0pDWjBWR1FsRmpSRUY2UVdaQ1owNVdTRk5OUlVkRVFWZG5RbFJtQ2pBcmJsQldhVkZTYkhadGJ6SlBhMjlXWVV4SFRHaG9hMUI2UWpaQ1owNVdTRkpGUWtGbU9FVmpSRUoxYUcxNGIyUklVbmRqZW05MlRESmtjR1JIYURFS1dXazFhbUl5TUhaYU1td3dZMjFXYWxwWGJIZGtRemx1WVZoU2VWcFhUbXhoV0VJd1RIazFibUZZVW05a1YwbDJaREk1ZVdFeVduTmlNMlI2VEROT05RcGliVTExWlZjeGMxRkhWVEJaVkZsNVQxUmpNazFYVVRCUFIwNW9XVlJXYkU5WFJtcE9WR2hyV1dwWmVFMUVUWGRhUkZVeldsUlpOVTlVVlhoYWFrMTNDazlSV1V0TGQxbENRa0ZIUkhaNlFVSkJVVkZ5WVVoU01HTklUVFpNZVRrd1lqSjBiR0pwTldoWk0xSndZakkxZWt4dFpIQmtSMmd4V1c1V2VscFlTbW9LWWpJMU1GcFhOVEJNYlU1MllsUkJVMEpuYjNKQ1owVkZRVmxQTDAxQlJVTkNRVkozWkZoT2IwMUVXVWREYVhOSFFWRlJRbWMzT0hkQlVVMUZTMFJWTWdwT1IxVTFUakpOTUZsWFJtbE5NazVzV2tSWmQwOVVhR2xPTWxVMVRrUkJNVTU2VFROWmFrcHRUbXBaTWs5RVVUVk5lbWQzU0ZGWlMwdDNXVUpDUVVkRUNuWjZRVUpDUVZGUVVqSnNNRlZ0Vm1wYVYyeDNaRU5DVkdWWE5XcE5RMk5IUTJselIwRlJVVUpuTnpoM1FWRlZSVWRWTVhCaU1taG9Za2RHTUdGWE9YVUtWRk01VG1GWE9XOVpWM2hvWkVkc2RtSnJNSGRJVVZsTFMzZFpRa0pCUjBSMmVrRkNRbWRSVUdOdFZtMWplVGx2V2xkR2EyTjVPWFJaVjJ4MVRVUnpSd3BEYVhOSFFWRlJRbWMzT0hkQlVXZEZURkYzY21GSVVqQmpTRTAyVEhrNU1HSXlkR3hpYVRWb1dUTlNjR0l5TlhwTWJXUndaRWRvTVZsdVZucGFXRXBxQ21JeU5UQmFWelV3VEcxT2RtSlVRamhDWjI5eVFtZEZSVUZaVHk5TlFVVktRa2MwVFdKSGFEQmtTRUo2VDJrNGRsb3liREJoU0ZacFRHMU9kbUpUT1c0S1lWaFNlVnBYVG14aFdFSXdUREprY0dSSVNteFpNbFp3WTBoUmRreHRaSEJrUjJneFdXazVNMkl6U25KYWJYaDJaRE5OZG1NemJIVlplVFUxWWxkNFFRcGFWRkpvVG1wSk5VNTZXWGhhUkZFMFdUSkdhRTVYVlRWWlYwMHhUMGRTYVU1cVJYZE5la0pyVGxSa2JFNXFhelZPVkVadFRYcEJORUpuYjNKQ1owVkZDa0ZaVHk5TlFVVkxRa052VFV0SFZUQlpWRmw1VDFSak1rMVhVVEJQUjA1b1dWUldiRTlYUm1wT1ZHaHJXV3BaZUUxRVRYZGFSRlV6V2xSWk5VOVVWWGdLV21wTmQwaFJXVXRMZDFsQ1FrRkhSSFo2UVVKRGQxRlFSRUV4Ym1GWVVtOWtWMGwwWVVjNWVtUkhWbXROUkhkSFEybHpSMEZSVVVKbk56aDNRVkYzUlFwTVozZHpZVWhTTUdOSVRUWk1lVGx1WVZoU2IyUlhTWFZaTWpsMFREQXhjR0l5YUdoaVIwWXdZVmM1ZFZSVE9VNWhWemx2V1ZkNGFHUkhiSFppYXpCM0NrOUJXVXRMZDFsQ1FrRkhSSFo2UVVKRVVWRnhSRU5uTVU1cVVteFBWR1JxVGtkR2FGbHFUbXBhVjFFeVRVUnJORmxxWkd4UFZGRjNUbFJqZWs0eVNYa0tXbXBaTWs1cVp6QlBWRTAwVFVJNFIwTnBjMGRCVVZGQ1p6YzRkMEZSTkVWRlVYZFFZMjFXYldONU9XOWFWMFpyWTNrNWRGbFhiSFZOUW05SFEybHpSd3BCVVZGQ1p6YzRkMEZST0VWRVFYZExUVlJWZDAxRVdYZE9SR3Q0VGxSQmRrSm5iM0pDWjBWRlFWbFBMMDFCUlZGQ1EwVk5TREpvTUdSSVFucFBhVGgyQ2xveWJEQmhTRlpwVEcxT2RtSlRPVTVoVnpsdldWZDRhR1JIYkhaaWF6QjNSMEZaUzB0M1dVSkNRVWRFZG5wQlFrVlJVVXRFUVdjelRrUnJOVTU2VVhnS1RVUkNkRUpuYjNKQ1owVkZRVmxQTDAxQlJWTkNSamhOV0Zkb01HUklRbnBQYVRoMldqSnNNR0ZJVm1sTWJVNTJZbE01VG1GWE9XOVpWM2hvWkVkc2RncGlhekIyVkZkc2RtRkhSbk5aV0ZKd1lqSTFUa3g1Tlc1aFdGSnZaRmRKZG1ReU9YbGhNbHB6WWpOa2Vrd3laSEJrU0Vwc1dUSldjR05JVVhWbFZ6RnpDbEZJU214YWJrMTJZVWRXYUZwSVRYWmlWMFp3WW1wQk5FSm5iM0pDWjBWRlFWbFBMMDFCUlZSQ1EyOU5TMFJWTWs1SFZUVk9NazB3V1ZkR2FVMHlUbXdLV2tSWmQwOVVhR2xPTWxVMVRrUkJNVTU2VFROWmFrcHRUbXBaTWs5RVVUVk5lbWQzUmtGWlMwdDNXVUpDUVVkRWRucEJRa1pCVVVkRVFWSjNaRmhPYndwTlIwRkhRMmx6UjBGUlVVSm5OemgzUVZKVlJWVm5lRkZoU0ZJd1kwaE5Oa3g1T1c1aFdGSnZaRmRKZFZreU9YUk1NREZ3WWpKb2FHSkhSakJoVnpsMUNsUlRPVTVoVnpsdldWZDRhR1JIYkhaaWF6QjJXVmRPTUdGWE9YVmplVGw1WkZjMWVreDZWWGRPYW1kNlQwUmpNazFxU1RKTU1rWXdaRWRXZEdOSVVub0tUSHBGZDBabldVdExkMWxDUWtGSFJIWjZRVUpHWjFGSlJFRmFkMlJYU25OaFYwMTNWbWRaUzB0M1dVSkNRVWRFZG5wQlFrZEJVa2xFUlZwNVdsaENkZ3BQYXpGd1lqSm9hR0pIUmpCaFZ6bDFWRlZCTTA1RWF6Vk9lbEY0VFVNNVRtRlhPVzlaVjNob1pFZHNkbUpyTVVGTlZGVjNUVVJaZDA1RWEzaE9WSEI1Q2xwWFdUWmpiVlp0WTNrNWIxcFhSbXRqZVRsMFdWZHNkVTFKUjBwQ1oyOXlRbWRGUlVGa1dqVkJaMUZEUWtoelJXVlJRak5CU0ZWQk0xUXdkMkZ6WWtnS1JWUktha2RTTkdOdFYyTXpRWEZLUzFoeWFtVlFTek12YURSd2VXZERPSEEzYnpSQlFVRkhhV3hYYWpkbVowRkJRa0ZOUVZKcVFrVkJhVUV3YXl0RmJncERNRGhoV1c5Q09VdHpUM05NTkhkd1duWlRkU3Q0ZVd3NVIxaFJkVWN4WlZjclNFdFVVVWxuWkVSRmRGcEZLMm8wY21Rd1lVWjRWRUZCYkVSNlFqSk9DbkpKUWpSMmFGZFRUazAwYlZodWF6Tk5MekIzUTJkWlNVdHZXa2w2YWpCRlFYZE5SRnAzUVhkYVFVbDNVUzl5TVVWeVZuWmxNMjAxUTNOblQxRTJOM2dLTURWbFZrWlZRMk5PU3pnemRWaGhObWw2UldOeGFuSkNTR3g0TVd4NE5WTnRSV2xhU0UxbU9HNXdVVTlCYWtKSVFWaFpPR292YjFGRU15OTFkalF6ZHdveGNFdHRhalJKYWtGNVdFcENPVEJLWlhNdmVFbEhTSFpzY2xCeGJWVTJhMlJHUVhjemVXRTJjRXhEWm5GU09EMEtMUzB0TFMxRlRrUWdRMFZTVkVsR1NVTkJWRVV0TFMwdExRbz0ifV19fQ=="
+            "canonicalizedBody": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiZHNzZSIsInNwZWMiOnsiZW52ZWxvcGVIYXNoIjp7ImFsZ29yaXRobSI6InNoYTI1NiIsInZhbHVlIjoiYzdkMDQ0NjEwMjVmMGNmODZhZGU2ODZjMmEyOGI3ZTNmZDU2NjM1YWZkOGRlMDY3YzY1ZWI4ODkzMjQzMDJkZSJ9LCJwYXlsb2FkSGFzaCI6eyJhbGdvcml0aG0iOiJzaGEyNTYiLCJ2YWx1ZSI6IjgyMTI2ZjA1YTMwMDE5MDk4NGIxYzZjMzc2OTMxYjdiYzY0MmNmOGIxMTI5YjZkYmZhMjI0ODllNmRhYjFiMDgifSwic2lnbmF0dXJlcyI6W3sic2lnbmF0dXJlIjoiTUVVQ0lRQ3dyVWlkczhIWFRicUlkd2ZYV0R6dlQ2dWtZeEp2OHVIOTNpQ2lEVWg4QkFJZ1phVWw0eVk4eC9FMGRwZEF6VlVNZ1hnLytoWXRVSXozY3dqSzJ3ZzU5YU09IiwidmVyaWZpZXIiOiJMUzB0TFMxQ1JVZEpUaUJEUlZKVVNVWkpRMEZVUlMwdExTMHRDazFKU1VoVGFrTkRRblJEWjBGM1NVSkJaMGxWUm00emNUQjBia2RCZDBwTGRWZGhja1I1U0hKRFNHSlJPRGhyZDBObldVbExiMXBKZW1vd1JVRjNUWGNLVG5wRlZrMUNUVWRCTVZWRlEyaE5UV015Ykc1ak0xSjJZMjFWZFZwSFZqSk5ValIzU0VGWlJGWlJVVVJGZUZaNllWZGtlbVJIT1hsYVV6RndZbTVTYkFwamJURnNXa2RzYUdSSFZYZElhR05PVFdwWmVFMXFTWHBOUkdjd1QwUkJNMWRvWTA1TmFsbDRUV3BKZWsxRVp6RlBSRUV6VjJwQlFVMUdhM2RGZDFsSUNrdHZXa2w2YWpCRFFWRlpTVXR2V2tsNmFqQkVRVkZqUkZGblFVVnVSMGRwVUhwNGJIVjFPSEJ0VmxaWmVESnhRbEpaYTNnNE5GWTBNWHB4VjBWWFpYb0tRbGc0VkRSRU5VNXNUR3hJZFdKTU5VTXdWV3hFU0hjcmJrMXBaa016TVZGVll6SlZSWFJVYkVNMmEyNWtZek5NWnpaUFEwSmxPSGRuWjFoeVRVRTBSd3BCTVZWa1JIZEZRaTkzVVVWQmQwbElaMFJCVkVKblRsWklVMVZGUkVSQlMwSm5aM0pDWjBWR1FsRmpSRUY2UVdaQ1owNVdTRk5OUlVkRVFWZG5RbFJtQ2pBcmJsQldhVkZTYkhadGJ6SlBhMjlXWVV4SFRHaG9hMUI2UWpaQ1owNVdTRkpGUWtGbU9FVmpSRUoxYUcxNGIyUklVbmRqZW05MlRESmtjR1JIYURFS1dXazFhbUl5TUhaYU1td3dZMjFXYWxwWGJIZGtRemx1WVZoU2VWcFhUbXhoV0VJd1RIazFibUZZVW05a1YwbDJaREk1ZVdFeVduTmlNMlI2VEROT05RcGliVTExWlZjeGMxRkhUVEZOZWtVeVRWZE5NazFFVVhoTmFscHNUa1JPYWxsdFRUUk5lbXN4V21wak1VNUhTWHBOTWtsNlQxUlplVnB0VlRWT1YxbDNDazlSV1V0TGQxbENRa0ZIUkhaNlFVSkJVVkZ5WVVoU01HTklUVFpNZVRrd1lqSjBiR0pwTldoWk0xSndZakkxZWt4dFpIQmtSMmd4V1c1V2VscFlTbW9LWWpJMU1GcFhOVEJNYlU1MllsUkJWMEpuYjNKQ1owVkZRVmxQTDAxQlJVTkNRV2g2V1RKb2JGcElWbk5hVkVFeVFtZHZja0puUlVWQldVOHZUVUZGUkFwQ1EyY3dXVmROTlZreVdYZE9WR3Q0V2xkT2EwMVVZekpPYWxreldYcE5NRTFYVm1wTlZFSnNUMFJLYVUxSFNUSlpiVnBxV1dwS2EwMUNNRWREYVhOSENrRlJVVUpuTnpoM1FWRlJSVVF3WkhCa1JrcHNXVEpXY0dOSVVXZFZNMngxV1hwQmJrSm5iM0pDWjBWRlFWbFBMMDFCUlVaQ1FteE9ZVmM1YjFsWGVHZ0taRWRzZG1Kck1IWlVWMngyWVVkR2MxbFlVbkJpTWpWT1RVSXdSME5wYzBkQlVWRkNaemM0ZDBGUldVVkVNMHBzV201TmRtRkhWbWhhU0UxMllsZEdjQXBpYWtFM1FtZHZja0puUlVWQldVOHZUVUZGU1VKRE1FMUxNbWd3WkVoQ2VrOXBPSFprUnpseVdsYzBkVmxYVGpCaFZ6bDFZM2sxYm1GWVVtOWtWMG94Q21NeVZubFpNamwxWkVkV2RXUkROV3BpTWpCM1prRlpTMHQzV1VKQ1FVZEVkbnBCUWtOUlVuVkVSM2h2WkVoU2QyTjZiM1pNTW1Sd1pFZG9NVmxwTldvS1lqSXdkbG95YkRCamJWWnFXbGRzZDJSRE9XNWhXRko1V2xkT2JHRllRakJNZVRWdVlWaFNiMlJYU1haa01qbDVZVEphYzJJelpIcE1NMDQxWW0xTmRRcGxWekZ6VVVkTk1VMTZSVEpOVjAweVRVUlJlRTFxV214T1JFNXFXVzFOTkUxNmF6RmFhbU14VGtkSmVrMHlTWHBQVkZsNVdtMVZOVTVYV1hkUFFWbExDa3QzV1VKQ1FVZEVkbnBCUWtOblVYRkVRMmhxVGxSTmVFNXFSbXBPYWtFd1RWUkpNbHBVVVhwWk1rcHFUMFJOTlU1WFdUTk9WRkpwVFhwT2FVMTZheklLVFcxYWJFOVVWbTFOUWpCSFEybHpSMEZSVVVKbk56aDNRVkZ6UlVSM2QwNWFNbXd3WVVoV2FVeFhhSFpqTTFKc1drUkJPRUpuYjNKQ1owVkZRVmxQTHdwTlFVVk5Ra00wVFV4SGFEQmtTRUo2VDJrNGRsb3liREJoU0ZacFRHMU9kbUpUT1U1aFZ6bHZXVmQ0YUdSSGJIWmlhekIyVkZkc2RtRkhSbk5aV0ZKd0NtSXlOVTVOUkdkSFEybHpSMEZSVVVKbk56aDNRVkV3UlV0bmQyOU9SMFpxVDFkT2JVMUVWVFZOVjFacVdrUkZNMDVxV1RKT01rMTZUa1JHYkZsNlJYY0tXbFJuZVZscVFtbE9iVXB0V1RKSmVWcEVRV1pDWjI5eVFtZEZSVUZaVHk5TlFVVlBRa0pGVFVRelNteGFiazEyWVVkV2FGcElUWFppVjBad1ltcEJZUXBDWjI5eVFtZEZSVUZaVHk5TlFVVlFRa0YzVFVOcVJURk5SRUV5VFVSUk5VMVVWWGRNZDFsTFMzZFpRa0pCUjBSMmVrRkNSVUZSYUVSQ09XOWtTRkozQ21ONmIzWk1NbVJ3WkVkb01WbHBOV3BpTWpCMlZGZHNkbUZIUm5OWldGSndZakkxVGsxQ1owZERhWE5IUVZGUlFtYzNPSGRCVWtWRlEyZDNTVTU2VVRVS1QxUmpNRTFVUVhkaVVWbExTM2RaUWtKQlIwUjJla0ZDUldkU1prUkdNVzlrU0ZKM1kzcHZka3d5WkhCa1IyZ3hXV2sxYW1JeU1IWlVWMngyWVVkR2N3cFpXRkp3WWpJMVRrd3dNWEJpTW1ob1lrZEdNR0ZYT1hWVVV6aDFXakpzTUdGSVZtbE1NMlIyWTIxMGJXSkhPVE5qZVRsdVlWaFNlVnBYVG14aFdFSXdDa3h1YkhSaVJVSjVXbGRhZWt3eWFHeFpWMUo2VERJeGFHRlhOSGRQUVZsTFMzZFpRa0pCUjBSMmVrRkNSWGRSY1VSRFp6QlpWMDAxV1RKWmQwNVVhM2dLV2xkT2EwMVVZekpPYWxreldYcE5NRTFYVm1wTlZFSnNUMFJLYVUxSFNUSlpiVnBxV1dwS2EwMUNaMGREYVhOSFFWRlJRbWMzT0hkQlVsRkZRMmQzU1Fwak1rNXZXbGRTTVdKSFZYZFpRVmxMUzNkWlFrSkJSMFIyZWtGQ1JsRlNVMFJHUW05a1NGSjNZM3B2ZGt3eVpIQmtSMmd4V1drMWFtSXlNSFpVVjJ4MkNtRkhSbk5aV0ZKd1lqSTFUa3d3TVhCaU1taG9Za2RHTUdGWE9YVlVVemxvV1ROU2NHSXlOWHBNTTBveFltNU5kazVVUlhsUFZFRjZUbFJGZWs1NlRYWUtXVmhTTUZwWE1YZGtTRTEyVFZSQlYwSm5iM0pDWjBWRlFWbFBMMDFCUlZkQ1FXZE5RbTVDTVZsdGVIQlpla0pYUW1kdmNrSm5SVVZCV1U4dlRVRkZXUXBDUldkTlVtNUtiR05IT0RaVVYyeDJZVWRHYzFsWVVuQmlNalZPVVVSak1FOVVhek5PUkVWM1REQXhjR0l5YUdoaVIwWXdZVmM1ZFZSVlFYaE9WRUYzQ2s1cVFUQlBWRVV4VDI1S2JGcHFjSGxhVjFwNlRESm9iRmxYVW5wTU1qRm9ZVmMwZDJkWmMwZERhWE5IUVZGUlFqRnVhME5DUVVsRlpsRlNOMEZJYTBFS1pIZEVaRkJVUW5GNGMyTlNUVzFOV2tob2VWcGFlbU5EYjJ0d1pYVk9ORGh5Wml0SWFXNUxRVXg1Ym5WcVowRkJRV0ZMYVVab2QxRkJRVUZGUVhkQ1NRcE5SVmxEU1ZGRWVtRXphWEozVmtsT2NsTlBSMGd3WmpaS1ZHSjFkRXBYU0UwM1oxWldkM0ZQVVd4Q2JYQkVVVEphVVVsb1FVOUJXbmg0ZFdaR1Z6WmpDazVhTkVKWVlsVktWamhvUzBkbmNFbE1XRmszWVVSbWNVTTFVM3BOUkRBM1RVRnZSME5EY1VkVFRUUTVRa0ZOUkVFeVowRk5SMVZEVFVOWWJrcGtieklLU0V0NU1GRm1XWEI2WlU5VmRFRXpjVGQxY0hCeFR6Tk5lWGxPZEhSVVdHWkpRemh2TDI1a1JGWTJOU3QxZUhGRldHNUplak5MZDFwcFFVbDRRVXhQY2dwdVMzRjJhMHRRUm1sbFEzSlpMMUpuT0dsT00yeFZTM0UzZG1oWk5FTnlOMlY0Um1FMmNWVklkMG80Y2xWM2RXMVpablJaWVdWek1EQTJNbUpLUVQwOUNpMHRMUzB0UlU1RUlFTkZVbFJKUmtsRFFWUkZMUzB0TFMwSyJ9XX19"
           }
         ],
         "timestampVerificationData": {
           "rfc3161Timestamps": [
             {
-              "signedTimestamp": "MIICyjADAgEAMIICwQYJKoZIhvcNAQcCoIICsjCCAq4CAQMxDTALBglghkgBZQMEAgEwgbgGCyqGSIb3DQEJEAEEoIGoBIGlMIGiAgEBBgkrBgEEAYO/MAIwMTANBglghkgBZQMEAgEFAAQgO08uJEDGTftPOT472RGvahwoyNnGsHbP6zVpjkbi880CFQDAAu1VCTalOUINwyljr8WYRpD5QhgPMjAyNjEyMjAyMTQzMzVaMAMCAQGgMqQwMC4xFTATBgNVBAoTDHNpZ3N0b3JlLmRldjEVMBMGA1UEAxMMc2lnc3RvcmUtdHNhoAAxggHbMIIB1wIBATBRMDkxFTATBgNVBAoTDHNpZ3N0b3JlLmRldjEgMB4GA1UEAxMXc2lnc3RvcmUtdHNhLXNlbGZzaWduZWQCFDoTVC8MkGHuvMFDL8uKjosqI4sMMAsGCWCGSAFlAwQCAaCB/DAaBgkqhkiG9w0BCQMxDQYLKoZIhvcNAQkQAQQwHAYJKoZIhvcNAQkFMQ8XDTI2MTIyMDIxNDMzNVowLwYJKoZIhvcNAQkEMSIEIEmiZ2j3qEhqBg/QHDoiz0FXGvfmiMsw4AmephSFrgBVMIGOBgsqhkiG9w0BCRACLzF/MH0wezB5BCCF+Se8B6tiysO0Q1bBDvyBssaIP9p6uebYcNnROs0FtzBVMD2kOzA5MRUwEwYDVQQKEwxzaWdzdG9yZS5kZXYxIDAeBgNVBAMTF3NpZ3N0b3JlLXRzYS1zZWxmc2lnbmVkAhQ6E1QvDJBh7rzBQy/Lio6LKiOLDDAKBggqhkjOPQQDAgRnMGUCMQDJPFn+pHZWbl/In+g/WZ0gzAPtl+uKt3YjyXmTxvyw9S+LZsDIAdV6YTEFj2FSOl0CMEcrQRvdG1apLBqKZniAKDPnzNpayh7Nwl3WEmtK09em7BfQtAFqg+eBBs4hYUEGVw=="
+              "signedTimestamp": "MIICyTADAgEAMIICwAYJKoZIhvcNAQcCoIICsTCCAq0CAQMxDTALBglghkgBZQMEAgEwgbcGCyqGSIb3DQEJEAEEoIGnBIGkMIGhAgEBBgkrBgEEAYO/MAIwMTANBglghkgBZQMEAgEFAAQgPpJYUAKLf/FPe4+o9bYq3Y+tgYWl6QOcWy7AiaN8GPgCFBJLtLLWlH3ESzpyvGuTLDecapkKGA8yMDI2MTIyMzA4NDgwN1owAwIBAaAypDAwLjEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MRUwEwYDVQQDEwxzaWdzdG9yZS10c2GgADGCAdswggHXAgEBMFEwOTEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MSAwHgYDVQQDExdzaWdzdG9yZS10c2Etc2VsZnNpZ25lZAIUOhNULwyQYe68wUMvy4qOiyojiwwwCwYJYIZIAWUDBAIBoIH8MBoGCSqGSIb3DQEJAzENBgsqhkiG9w0BCRABBDAcBgkqhkiG9w0BCQUxDxcNMjYxMjIzMDg0ODA3WjAvBgkqhkiG9w0BCQQxIgQgAZX7nQcwxquQsP0W8Hc5qCAiFZBd7DYuXq2zwPe9AOcwgY4GCyqGSIb3DQEJEAIvMX8wfTB7MHkEIIX5J7wHq2LKw7RDVsEO/IGyxog/2nq55thw2dE6zQW3MFUwPaQ7MDkxFTATBgNVBAoTDHNpZ3N0b3JlLmRldjEgMB4GA1UEAxMXc2lnc3RvcmUtdHNhLXNlbGZzaWduZWQCFDoTVC8MkGHuvMFDL8uKjosqI4sMMAoGCCqGSM49BAMCBGcwZQIxAOuDkJTTzEyuKiY0TOaBXk3BYTs/lYjc7WRwkzOSzWZyh5JNJWIUcvXbP4kl2RCdtAIwEjKdzUpPySzhMht+qVCGSKIcmdXkFqS+xrOFQsZcglZX1ok/KR1IwTnduUlvuH5R"
             }
           ]
         }
       },
       "dsseEnvelope": {
-        "payload": "eyJfdHlwZSI6Imh0dHBzOi8vaW4tdG90by5pby9TdGF0ZW1lbnQvdjEiLCJwcmVkaWNhdGUiOnsiY29udHJpYnV0b3JVc2VySWQiOjc0OTk3NDEwLCJnZW5lcmF0ZWRBdCI6IjIwMjYtMTItMjBUMjE6NDM6MjcuODU4WiIsImhlYWRTZXEiOjMsImluZGV4U2hhMjU2IjoiNzgxYTNhNTgwMjU4NGE4NDRlMjEwNTZiZTk4NDk3ZWY0NTMwMDMxMjA2ZTdkZmU5YzllNDBhNTQ0YjEzMWYzYSIsIm1hbmlmZXN0U2hhMjU2IjoiZDc3Zjc4ODViMjNmOWEyODRkNWI0OTYxYzczODE5MTU1NmE3NzJmNzc5M2ZlOWM4ZjBlZTM1OTk1MmRiYTU1MSIsInByZXZIZWFkRGlnZXN0IjoiM2VkZGJiODk4NmUxYTAyYjMwYzYxMWJhYjBjM2U3YmQ2MTk5OTU2ZTQ4YmM5Mzc2OTI0ZTRlODIxYjc5ODdiMiIsInJlY29yZENvdW50Ijo4LCJyZWNvcmRzTWVya2xlUm9vdCI6IjY5MmQzMWJmOTkwZTk2NGZmZTYzZTgxNTRjOTMxMTlhNGUzM2NlZmJkMTcyOTViOGQ2YzkxYTE2YTIxOWM1MzciLCJ0b21ic3RvbmVzU2hhMjU2IjoiNGY1M2NkYTE4YzJiYWEwYzAzNTRiYjVmOWEzZWNiZTVlZDEyYWI0ZDhlMTFiYTg3M2MyZjExMTYxMjAyYjk0NSJ9LCJwcmVkaWNhdGVUeXBlIjoiaHR0cHM6Ly9naXRyZWNlaXB0Lm9yZy9zY2hlbWFzL2xlZGdlci1oZWFkL3YwLjEiLCJzdWJqZWN0IjpbeyJkaWdlc3QiOnsic2hhMjU2IjoiNjkyZDMxYmY5OTBlOTY0ZmZlNjNlODE1NGM5MzExOWE0ZTMzY2VmYmQxNzI5NWI4ZDZjOTFhMTZhMjE5YzUzNyJ9LCJuYW1lIjoiZ2l0cmVjZWlwdDpsZWRnZXI6NzQ5OTc0MTAifV19",
+        "payload": "eyJfdHlwZSI6Imh0dHBzOi8vaW4tdG90by5pby9TdGF0ZW1lbnQvdjEiLCJwcmVkaWNhdGUiOnsiY29udHJpYnV0b3JVc2VySWQiOjc0OTk3NDEwLCJnZW5lcmF0ZWRBdCI6IjIwMjYtMTItMjNUMDg6NDc6NTkuOTQ0WiIsImhlYWRTZXEiOjQsImluZGV4U2hhMjU2IjoiM2Q2NjYzNWNhMDk0MmUwM2M3M2E2NjBjYWE4OTBkMWVmMjQ2NjcwMzFmYjA0MjI2NmYwMGNmYzBjY2MzOGIxNCIsIm1hbmlmZXN0U2hhMjU2IjoiODZkOTQ1OGZkZGQ0NDRjY2EwM2ZlZTgzOWU2NGU3N2I3Yjk5ZmVmNGQwMWNmYTEwZWY0YTEzOWRkNWU0NTY2YSIsInByZXZIZWFkRGlnZXN0IjoiNzVjYjY1NDE4MWJmZjJhODI0OWQ4MzFlM2Q0NmZiM2M5NWUyMDA4NzAzMWE2MTBlMGFjYzEyMTNlMjFkZTgxOSIsInJlY29yZENvdW50IjoxNCwicmVjb3Jkc01lcmtsZVJvb3QiOiJiNzE3YjNmMTQ4MzFlMDBjNzNmZjdlYmJmNWU5MmM4MDg4MjVlN2IzZWVmN2ZkYjFhNjAzYjA4OTZhZjI1MDdkIiwidG9tYnN0b25lc1NoYTI1NiI6IjRmNTNjZGExOGMyYmFhMGMwMzU0YmI1ZjlhM2VjYmU1ZWQxMmFiNGQ4ZTExYmE4NzNjMmYxMTE2MTIwMmI5NDUifSwicHJlZGljYXRlVHlwZSI6Imh0dHBzOi8vZ2l0cmVjZWlwdC5vcmcvc2NoZW1hcy9sZWRnZXItaGVhZC92MC4xIiwic3ViamVjdCI6W3siZGlnZXN0Ijp7InNoYTI1NiI6ImI3MTdiM2YxNDgzMWUwMGM3M2ZmN2ViYmY1ZTkyYzgwODgyNWU3YjNlZWY3ZmRiMWE2MDNiMDg5NmFmMjUwN2QifSwibmFtZSI6ImdpdHJlY2VpcHQ6bGVkZ2VyOjc0OTk3NDEwIn1dfQ==",
         "payloadType": "application/vnd.in-toto+json",
         "signatures": [
           {
-            "sig": "MEUCIQCKEXSikrA2YbGzid2sZqqhyL4N8J9LjTqsAEXiSimZpgIgQ0MQ1qot50UdksHZt20LlZCbipV732tuumHSmrrYPMM="
+            "sig": "MEUCIQCwrUids8HXTbqIdwfXWDzvT6ukYxJv8uH93iCiDUh8BAIgZaUl4yY8x/E0dpdAzVUMgXg/+hYtUIz3cwjK2wg59aM="
           }
         ]
       }
@@ -74,7 +80,7 @@
   },
   "manifest": {
     "schema": "https://gitreceipt.org/manifest/v0.1",
-    "generatedAt": "2026-12-20T21:43:27.858Z",
+    "generatedAt": "2026-12-23T08:47:59.944Z",
     "attestationMode": "p1-attested",
     "contributor": {
       "userId": 74997410,
@@ -84,16 +90,16 @@
       "backfillCompleted": true,
       "backfillCursorYear": null,
       "backfillProgress": {
-        "discovered": 8,
-        "processed": 8
+        "discovered": 14,
+        "processed": 14
       },
-      "lastIncrementalCursor": "2026-12-20T21:43:27.858Z",
-      "lastHeartbeatAt": "2026-12-20T21:43:27.858Z",
-      "lastProbeAt": "2026-12-20T21:43:27.858Z"
+      "lastIncrementalCursor": "2026-12-23T08:47:59.944Z",
+      "lastHeartbeatAt": "2026-12-23T08:47:59.944Z",
+      "lastProbeAt": "2026-12-23T08:47:59.944Z"
     },
     "stats": {
-      "totalExternalMergedPRs": 8,
-      "attestedMergedPRs": 8,
+      "totalExternalMergedPRs": 14,
+      "attestedMergedPRs": 14,
       "retainedUnverifiedCount": 0,
       "uniqueExternalRepos": 5,
       "anchoredRecords": 0,
@@ -110,9 +116,9 @@
       "excludeSelfMerged": true,
       "blacklistedRepoIds": [],
       "showStats": false,
-      "shownCount": 8,
-      "collectedCount": 8,
-      "attestedCount": 8
+      "shownCount": 14,
+      "collectedCount": 14,
+      "attestedCount": 14
     },
     "policyVersion": "2026.12"
   },
@@ -218,6 +224,31 @@
       "recordPath": "ledger/records/PR_kwDOKMOiQ88AAAABX8KnIg.json"
     },
     {
+      "recordId": "PR_kwDOKMOiQ88AAAABYOA1TA",
+      "repoFullName": "pur1fying/blue_archive_auto_script",
+      "repoId": 683909699,
+      "repoCreatedAt": "2023-08-28T03:31:34Z",
+      "isFork": false,
+      "starsAtCapture": 1563,
+      "primaryLanguage": "Python",
+      "prNumber": 675,
+      "title": "fix(macos): 补齐 Finder 启动 adb 路径探测、OCR 可执行权限及 31 字节 SHM 名称兼容",
+      "state": "MERGED",
+      "createdAt": "2026-12-19T06:26:58Z",
+      "mergedAt": "2026-12-22T16:19:58Z",
+      "additions": 633,
+      "deletions": 5,
+      "authorAssociation": "CONTRIBUTOR",
+      "selfMerged": false,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOKMOiQ88AAAABYOA1TA.json"
+    },
+    {
       "recordId": "PR_kwDOQF1KNc8AAAABX2UXgQ",
       "repoFullName": "Kiramei/baas-tauri",
       "repoId": 1079855669,
@@ -293,6 +324,131 @@
       "recordPath": "ledger/records/PR_kwDOQF1KNc8AAAABX9ZAEw.json"
     },
     {
+      "recordId": "PR_kwDOQF1KNc8AAAABYNyAWQ",
+      "repoFullName": "Kiramei/baas-tauri",
+      "repoId": 1079855669,
+      "repoCreatedAt": "2025-10-20T13:45:03Z",
+      "isFork": false,
+      "starsAtCapture": 16,
+      "primaryLanguage": "TypeScript",
+      "prNumber": 230,
+      "title": "fix(settings): 细分偏好搜索高亮卡片粒度并修复 macOS WKWebView 高亮不可见",
+      "state": "MERGED",
+      "createdAt": "2026-12-19T05:57:47Z",
+      "mergedAt": "2026-12-23T02:15:14Z",
+      "additions": 417,
+      "deletions": 192,
+      "authorAssociation": "CONTRIBUTOR",
+      "selfMerged": false,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOQF1KNc8AAAABYNyAWQ.json"
+    },
+    {
+      "recordId": "PR_kwDOQF1KNc8AAAABYNyCcw",
+      "repoFullName": "Kiramei/baas-tauri",
+      "repoId": 1079855669,
+      "repoCreatedAt": "2025-10-20T13:45:03Z",
+      "isFork": false,
+      "starsAtCapture": 16,
+      "primaryLanguage": "TypeScript",
+      "prNumber": 231,
+      "title": "fix(macos): 桌面端右键菜单让渡原生 WKWebView 并在非 Windows 桌面隐藏 Windows 专属截图方式",
+      "state": "MERGED",
+      "createdAt": "2026-12-19T05:57:51Z",
+      "mergedAt": "2026-12-23T02:11:30Z",
+      "additions": 85,
+      "deletions": 12,
+      "authorAssociation": "CONTRIBUTOR",
+      "selfMerged": false,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOQF1KNc8AAAABYNyCcw.json"
+    },
+    {
+      "recordId": "PR_kwDOQF1KNc8AAAABYOA-rg",
+      "repoFullName": "Kiramei/baas-tauri",
+      "repoId": 1079855669,
+      "repoCreatedAt": "2025-10-20T13:45:03Z",
+      "isFork": false,
+      "starsAtCapture": 16,
+      "primaryLanguage": "TypeScript",
+      "prNumber": 234,
+      "title": "fix(macos): 适配 tray_smoke 在 macOS 最小化至 Dock 后的窗口可见性断言",
+      "state": "MERGED",
+      "createdAt": "2026-12-19T06:27:18Z",
+      "mergedAt": "2026-12-23T01:47:27Z",
+      "additions": 37,
+      "deletions": 2,
+      "authorAssociation": "CONTRIBUTOR",
+      "selfMerged": false,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOQF1KNc8AAAABYOA-rg.json"
+    },
+    {
+      "recordId": "PR_kwDOQF1KNc8AAAABYOA6_Q",
+      "repoFullName": "Kiramei/baas-tauri",
+      "repoId": 1079855669,
+      "repoCreatedAt": "2025-10-20T13:45:03Z",
+      "isFork": false,
+      "starsAtCapture": 16,
+      "primaryLanguage": "TypeScript",
+      "prNumber": 232,
+      "title": "fix(macos): 补齐脱离终端启动时的 git/adb 路径探测并静默规避 Xcode CLT 弹窗",
+      "state": "MERGED",
+      "createdAt": "2026-12-19T06:27:10Z",
+      "mergedAt": "2026-12-23T02:08:01Z",
+      "additions": 609,
+      "deletions": 25,
+      "authorAssociation": "CONTRIBUTOR",
+      "selfMerged": false,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOQF1KNc8AAAABYOA6_Q.json"
+    },
+    {
+      "recordId": "PR_kwDOQF1KNc8AAAABYOA88A",
+      "repoFullName": "Kiramei/baas-tauri",
+      "repoId": 1079855669,
+      "repoCreatedAt": "2025-10-20T13:45:03Z",
+      "isFork": false,
+      "starsAtCapture": 16,
+      "primaryLanguage": "TypeScript",
+      "prNumber": 233,
+      "title": "fix(unix): 后端进程独立进程组并在停止/取消时回收子进程树",
+      "state": "MERGED",
+      "createdAt": "2026-12-19T06:27:14Z",
+      "mergedAt": "2026-12-23T01:57:29Z",
+      "additions": 320,
+      "deletions": 21,
+      "authorAssociation": "CONTRIBUTOR",
+      "selfMerged": false,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOQF1KNc8AAAABYOA88A.json"
+    },
+    {
       "recordId": "PR_kwDOWKE-us8AAAABX_Ac8Q",
       "repoFullName": "Naptila/netease-android",
       "repoId": 1486962362,
@@ -339,6 +495,10 @@
         "leafDigest": "2dd9df1ed0886f3a802120de3cc1315626b87a3e5a09c68253116d10d9d0a447"
       },
       {
+        "recordId": "PR_kwDOKMOiQ88AAAABYOA1TA",
+        "leafDigest": "db7368edc9a7caa143357d4c64a639880d07e755decf09a5b94dd762c66b0cca"
+      },
+      {
         "recordId": "PR_kwDOQF1KNc8AAAABX2UXgQ",
         "leafDigest": "1d27bc0fcb6ea8ddd40ad6e434348f988727221052d5cc0916f5638745bedd50"
       },
@@ -349,6 +509,26 @@
       {
         "recordId": "PR_kwDOQF1KNc8AAAABX9ZAEw",
         "leafDigest": "6fb91c06f56554e82d12c1c158ffc7ed18bea0712eaf199153a81dc818e53eeb"
+      },
+      {
+        "recordId": "PR_kwDOQF1KNc8AAAABYNyAWQ",
+        "leafDigest": "cb33c8248ed9defeca2dec99bd400904e1437ee2d8297ac65da1ba9c6d766109"
+      },
+      {
+        "recordId": "PR_kwDOQF1KNc8AAAABYNyCcw",
+        "leafDigest": "24966759ae887126493acbaf24bf5b4cc18321b722aeefb09f7bf3ec9c583be4"
+      },
+      {
+        "recordId": "PR_kwDOQF1KNc8AAAABYOA-rg",
+        "leafDigest": "9a87c1a651394ec38c310cc8f8e323132de50aadb9af3814a04f840efc404464"
+      },
+      {
+        "recordId": "PR_kwDOQF1KNc8AAAABYOA6_Q",
+        "leafDigest": "fdebfb1f9c162840011274928c459ee15901b9e62d61ccf2ce727e06880a32bc"
+      },
+      {
+        "recordId": "PR_kwDOQF1KNc8AAAABYOA88A",
+        "leafDigest": "dccb9ee751593a3cb7759eae3fdf50c9b8a9c87e798bea4e1ec3200f0e7f2876"
       },
       {
         "recordId": "PR_kwDOWKE-us8AAAABX_Ac8Q",
@@ -708,6 +888,94 @@
       }
     },
     {
+      "schema": "https://gitreceipt.org/envelope/v0.1",
+      "recordId": "PR_kwDOKMOiQ88AAAABYOA1TA",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOKMOiQ88AAAABYOA1TA",
+            "digest": {
+              "sha256": "a420c5571c6448a59d11c4e9cc4a47afc6fbba17da5ab950c725d746f87db7c4",
+              "sha384": "679b916cd3e1b07a239fd4e55d7852007c98b3c01a2fc1a33aae938951889a489c8242caeee489a3343bf077058a40c2",
+              "sha3_256": "425cf2611c82794da22bb790928005215db6a93fd33330c0eec600db66f9a8f3"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.org/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-23T08:47:59.944Z",
+          "captureMode": "incremental",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@c53161c604126e43cbc8395f754b33b3962fe95f",
+            "workflowSha": "c53161c604126e43cbc8395f754b33b3962fe95f",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 74997410,
+            "loginAtCapture": "MiohalationM",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 683909699,
+            "nodeId": "R_kgDOKMOiQw",
+            "fullNameAtCapture": "pur1fying/blue_archive_auto_script",
+            "ownerId": 139786997,
+            "ownerType": "User",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2023-08-28T03:31:34Z",
+            "starsAtCapture": 1563,
+            "primaryLanguage": "Python",
+            "licenseSpdx": "GPL-3.0"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOKMOiQ88AAAABYOA1TA",
+            "number": 675,
+            "title": "fix(macos): 补齐 Finder 启动 adb 路径探测、OCR 可执行权限及 31 字节 SHM 名称兼容",
+            "state": "MERGED",
+            "createdAt": "2026-12-19T06:26:58Z",
+            "mergedAt": "2026-12-22T16:19:58Z",
+            "closedAt": "2026-12-22T16:19:58Z",
+            "baseRefName": "master",
+            "headCommitSha": "23c2f7cf8dc9719ff5d462040f8a0633bc3fbf3e",
+            "mergeCommitSha": "1594f41d38d5da21099117f93501cb5b7b355de7",
+            "gitObjects": {
+              "mergeCommitTreeSha": "b9c1f4277a5e57079504a073fc82d2283ad4dcb4",
+              "mergeCommitParentShas": [
+                "21ba93cb849c87e1d5b7022aaee7f576423d7b33",
+                "23c2f7cf8dc9719ff5d462040f8a0633bc3fbf3e"
+              ]
+            },
+            "mergedBy": {
+              "userId": 139786997,
+              "loginAtCapture": "pur1fying"
+            },
+            "authorAssociation": "CONTRIBUTOR",
+            "additions": 633,
+            "deletions": 5,
+            "changedFiles": 8,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 33110
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-23T08:47:59.944Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "pur1fying/blue_archive_auto_script"
+      }
+    },
+    {
       "schema": "https://gitreceipt.dev/envelope/v0.1",
       "recordId": "PR_kwDOQF1KNc8AAAABX2UXgQ",
       "revision": 1,
@@ -969,6 +1237,441 @@
       }
     },
     {
+      "schema": "https://gitreceipt.org/envelope/v0.1",
+      "recordId": "PR_kwDOQF1KNc8AAAABYNyAWQ",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOQF1KNc8AAAABYNyAWQ",
+            "digest": {
+              "sha256": "2da5085a57d20d4673145d610aa3d46fca46fb17706317397d299fcd5ff31c19",
+              "sha384": "380edff3cd8bea7ee89aafcd5a92a5f0e10e641c6a974745bf1b051f9292ed38293407a07a110a6bb38cfd33642dc4ce",
+              "sha3_256": "0b9cfd2b28268ef69a8bd1efbe8843cd018872cd857b13ecae9d26d69dfc23b0"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.org/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-23T08:47:59.944Z",
+          "captureMode": "incremental",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@c53161c604126e43cbc8395f754b33b3962fe95f",
+            "workflowSha": "c53161c604126e43cbc8395f754b33b3962fe95f",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 74997410,
+            "loginAtCapture": "MiohalationM",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 1079855669,
+            "nodeId": "R_kgDOQF1KNQ",
+            "fullNameAtCapture": "Kiramei/baas-tauri",
+            "ownerId": 54705837,
+            "ownerType": "User",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2025-10-20T13:45:03Z",
+            "starsAtCapture": 16,
+            "primaryLanguage": "TypeScript",
+            "licenseSpdx": "GPL-3.0"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOQF1KNc8AAAABYNyAWQ",
+            "number": 230,
+            "title": "fix(settings): 细分偏好搜索高亮卡片粒度并修复 macOS WKWebView 高亮不可见",
+            "state": "MERGED",
+            "createdAt": "2026-12-19T05:57:47Z",
+            "mergedAt": "2026-12-23T02:15:14Z",
+            "closedAt": "2026-12-23T02:15:14Z",
+            "baseRefName": "dev",
+            "headCommitSha": "7a19ab350cd8227c3df8f9e64753bcfe6c28c481",
+            "mergeCommitSha": "4fa339e6fe453fdf79c32131244f43ee8024c555",
+            "gitObjects": {
+              "mergeCommitTreeSha": "11dc8ef1a5f5d6f05d6369611ae4694713db5169",
+              "mergeCommitParentShas": [
+                "501df7cbeb4d8d4b57946db06074de583bc0a590"
+              ]
+            },
+            "mergedBy": {
+              "userId": 54705837,
+              "loginAtCapture": "Kiramei"
+            },
+            "authorAssociation": "CONTRIBUTOR",
+            "additions": 417,
+            "deletions": 192,
+            "changedFiles": 11,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 43428
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-23T08:47:59.944Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "Kiramei/baas-tauri"
+      }
+    },
+    {
+      "schema": "https://gitreceipt.org/envelope/v0.1",
+      "recordId": "PR_kwDOQF1KNc8AAAABYNyCcw",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOQF1KNc8AAAABYNyCcw",
+            "digest": {
+              "sha256": "5ca065137caa41c4ba470fa47624a7ec787606fa2f42af9668d0f3def4f38a89",
+              "sha384": "ffa17b533fa30e49da6b7c8f2d06bba03b3287f428c36a4680a85ee0b2a5b9bd6578be2a8082c12de47101b3e81a5e40",
+              "sha3_256": "11f2670d8d8506c4bc417dfdf14e336df8f24bd9fda4fc2ef6c0e3b70b131428"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.org/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-23T08:47:59.944Z",
+          "captureMode": "incremental",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@c53161c604126e43cbc8395f754b33b3962fe95f",
+            "workflowSha": "c53161c604126e43cbc8395f754b33b3962fe95f",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 74997410,
+            "loginAtCapture": "MiohalationM",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 1079855669,
+            "nodeId": "R_kgDOQF1KNQ",
+            "fullNameAtCapture": "Kiramei/baas-tauri",
+            "ownerId": 54705837,
+            "ownerType": "User",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2025-10-20T13:45:03Z",
+            "starsAtCapture": 16,
+            "primaryLanguage": "TypeScript",
+            "licenseSpdx": "GPL-3.0"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOQF1KNc8AAAABYNyCcw",
+            "number": 231,
+            "title": "fix(macos): 桌面端右键菜单让渡原生 WKWebView 并在非 Windows 桌面隐藏 Windows 专属截图方式",
+            "state": "MERGED",
+            "createdAt": "2026-12-19T05:57:51Z",
+            "mergedAt": "2026-12-23T02:11:30Z",
+            "closedAt": "2026-12-23T02:11:30Z",
+            "baseRefName": "dev",
+            "headCommitSha": "e3541f260addd3986e4a5db7193ddcd511261532",
+            "mergeCommitSha": "501df7cbeb4d8d4b57946db06074de583bc0a590",
+            "gitObjects": {
+              "mergeCommitTreeSha": "7ee713a6b83fdb1d9db53c1d64f46105997b6b93",
+              "mergeCommitParentShas": [
+                "1b292e1c23e90459878902f6071485eba9a48e7f"
+              ]
+            },
+            "mergedBy": {
+              "userId": 54705837,
+              "loginAtCapture": "Kiramei"
+            },
+            "authorAssociation": "CONTRIBUTOR",
+            "additions": 85,
+            "deletions": 12,
+            "changedFiles": 7,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 9546
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-23T08:47:59.944Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "Kiramei/baas-tauri"
+      }
+    },
+    {
+      "schema": "https://gitreceipt.org/envelope/v0.1",
+      "recordId": "PR_kwDOQF1KNc8AAAABYOA-rg",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOQF1KNc8AAAABYOA-rg",
+            "digest": {
+              "sha256": "3a61023b32cea0e36f0768684fbeab10ecca76bd98276bb8b0197e49e57ba17c",
+              "sha384": "42eb67fbe2d4b578a21d40b0b05d52606f999f35d0abdd9d43618bf77d4c83cd26f13e1ab7442595c5e259a27fcc8143",
+              "sha3_256": "372cba4703e62969ad497bf46a425c8314521fd89ce3fd101723694a2c8c79a1"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.org/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-23T08:47:59.944Z",
+          "captureMode": "incremental",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@c53161c604126e43cbc8395f754b33b3962fe95f",
+            "workflowSha": "c53161c604126e43cbc8395f754b33b3962fe95f",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 74997410,
+            "loginAtCapture": "MiohalationM",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 1079855669,
+            "nodeId": "R_kgDOQF1KNQ",
+            "fullNameAtCapture": "Kiramei/baas-tauri",
+            "ownerId": 54705837,
+            "ownerType": "User",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2025-10-20T13:45:03Z",
+            "starsAtCapture": 16,
+            "primaryLanguage": "TypeScript",
+            "licenseSpdx": "GPL-3.0"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOQF1KNc8AAAABYOA-rg",
+            "number": 234,
+            "title": "fix(macos): 适配 tray_smoke 在 macOS 最小化至 Dock 后的窗口可见性断言",
+            "state": "MERGED",
+            "createdAt": "2026-12-19T06:27:18Z",
+            "mergedAt": "2026-12-23T01:47:27Z",
+            "closedAt": "2026-12-23T01:47:27Z",
+            "baseRefName": "dev",
+            "headCommitSha": "c2115f42d9ce28491f4a837be020aae55a212acc",
+            "mergeCommitSha": "d2c71a14f5cd0a624b6e167bdf1bb4973d40bcd0",
+            "gitObjects": {
+              "mergeCommitTreeSha": "68d4103dd2905c2e0819e05b015ccc62ffb7cd5d",
+              "mergeCommitParentShas": [
+                "f095fa8c888e12a278ecf9e2feaaeffc2afd762a"
+              ]
+            },
+            "mergedBy": {
+              "userId": 54705837,
+              "loginAtCapture": "Kiramei"
+            },
+            "authorAssociation": "CONTRIBUTOR",
+            "additions": 37,
+            "deletions": 2,
+            "changedFiles": 1,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 2645
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-23T08:47:59.944Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "Kiramei/baas-tauri"
+      }
+    },
+    {
+      "schema": "https://gitreceipt.org/envelope/v0.1",
+      "recordId": "PR_kwDOQF1KNc8AAAABYOA6_Q",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOQF1KNc8AAAABYOA6_Q",
+            "digest": {
+              "sha256": "3cc1ee7c7402249a45744c997c0dcf0b9f888cb2573d3b6bde1c2813f0b3e30e",
+              "sha384": "89fc4b8f8a37ce8603207e8ad61fc5b1fbec1a33a12cb8827c7eda136db25d92043bda747db9481303f69221a0b278e2",
+              "sha3_256": "dfa21e210abc93dfd735edfaf0a2add886126ea08673415b0e5b63723e3aa3dc"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.org/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-23T08:47:59.944Z",
+          "captureMode": "incremental",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@c53161c604126e43cbc8395f754b33b3962fe95f",
+            "workflowSha": "c53161c604126e43cbc8395f754b33b3962fe95f",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 74997410,
+            "loginAtCapture": "MiohalationM",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 1079855669,
+            "nodeId": "R_kgDOQF1KNQ",
+            "fullNameAtCapture": "Kiramei/baas-tauri",
+            "ownerId": 54705837,
+            "ownerType": "User",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2025-10-20T13:45:03Z",
+            "starsAtCapture": 16,
+            "primaryLanguage": "TypeScript",
+            "licenseSpdx": "GPL-3.0"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOQF1KNc8AAAABYOA6_Q",
+            "number": 232,
+            "title": "fix(macos): 补齐脱离终端启动时的 git/adb 路径探测并静默规避 Xcode CLT 弹窗",
+            "state": "MERGED",
+            "createdAt": "2026-12-19T06:27:10Z",
+            "mergedAt": "2026-12-23T02:08:01Z",
+            "closedAt": "2026-12-23T02:08:01Z",
+            "baseRefName": "dev",
+            "headCommitSha": "497a96d09843b3e42730453fa996504d962a8b70",
+            "mergeCommitSha": "1b292e1c23e90459878902f6071485eba9a48e7f",
+            "gitObjects": {
+              "mergeCommitTreeSha": "6099a0ea0830416fe55d1b4908885ba8991900aa",
+              "mergeCommitParentShas": [
+                "ed2b009c517ef383e04d564ce3fd3206931cfd9e"
+              ]
+            },
+            "mergedBy": {
+              "userId": 54705837,
+              "loginAtCapture": "Kiramei"
+            },
+            "authorAssociation": "CONTRIBUTOR",
+            "additions": 609,
+            "deletions": 25,
+            "changedFiles": 3,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 27234
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-23T08:47:59.944Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "Kiramei/baas-tauri"
+      }
+    },
+    {
+      "schema": "https://gitreceipt.org/envelope/v0.1",
+      "recordId": "PR_kwDOQF1KNc8AAAABYOA88A",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOQF1KNc8AAAABYOA88A",
+            "digest": {
+              "sha256": "edfe9d9c03dc44e7acd964525110d4be1d9bec6583b7b975cc1a2e591cc4dbf0",
+              "sha384": "746390644e965f2c4c911d59bcf15899fa7e412a62166ced15750f685d54b61250fa5f6a25f865a32d7a5fbcf448ce43",
+              "sha3_256": "0baf1a3057407569428f773209af6ad13bda8dfa92337546f1df4963ed21b1c2"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.org/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-23T08:47:59.944Z",
+          "captureMode": "incremental",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@c53161c604126e43cbc8395f754b33b3962fe95f",
+            "workflowSha": "c53161c604126e43cbc8395f754b33b3962fe95f",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 74997410,
+            "loginAtCapture": "MiohalationM",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 1079855669,
+            "nodeId": "R_kgDOQF1KNQ",
+            "fullNameAtCapture": "Kiramei/baas-tauri",
+            "ownerId": 54705837,
+            "ownerType": "User",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2025-10-20T13:45:03Z",
+            "starsAtCapture": 16,
+            "primaryLanguage": "TypeScript",
+            "licenseSpdx": "GPL-3.0"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOQF1KNc8AAAABYOA88A",
+            "number": 233,
+            "title": "fix(unix): 后端进程独立进程组并在停止/取消时回收子进程树",
+            "state": "MERGED",
+            "createdAt": "2026-12-19T06:27:14Z",
+            "mergedAt": "2026-12-23T01:57:29Z",
+            "closedAt": "2026-12-23T01:57:29Z",
+            "baseRefName": "dev",
+            "headCommitSha": "42a6a0e1a562000eb6d68f6767ed0fc9cf576a96",
+            "mergeCommitSha": "ed2b009c517ef383e04d564ce3fd3206931cfd9e",
+            "gitObjects": {
+              "mergeCommitTreeSha": "ddddf0cc4ff86ab18955400ddf5b4d6f535ff2d5",
+              "mergeCommitParentShas": [
+                "d2c71a14f5cd0a624b6e167bdf1bb4973d40bcd0"
+              ]
+            },
+            "mergedBy": {
+              "userId": 54705837,
+              "loginAtCapture": "Kiramei"
+            },
+            "authorAssociation": "CONTRIBUTOR",
+            "additions": 320,
+            "deletions": 21,
+            "changedFiles": 3,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 16731
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-23T08:47:59.944Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "Kiramei/baas-tauri"
+      }
+    },
+    {
       "schema": "https://gitreceipt.dev/envelope/v0.1",
       "recordId": "PR_kwDOWKE-us8AAAABX_Ac8Q",
       "revision": 1,
@@ -1079,6 +1782,13 @@
         "otsBase64": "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",
         "status": "confirmed",
         "bitcoinBlockHeight": 980988
+      },
+      {
+        "headSeq": 4,
+        "headDigest": "9aa9ad3d311e4d48293aca5f4675c589988f3b4f5583495c2270198270151ecc",
+        "otsBase64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEImqmtPTEeTUgpOspfRnXFiZiPO09Vg0lcInAZgnAVHsz/8Agsy45rQ3WTnwjwIL5y6GOh1YHtuGhOTOw2LXtaKB86yyf6qEPBIResw5WZCPAgcr2RsyBPEILB1L84A5ccExt/pyRg6zTR84RlHH6PtboI8CD3h3sFgw+KkslsAtJCW3jPREBoLCLQ1Sgsz1NxPp8A/wjwEIvE56wXQFKSNSEE3R2n2zYI8SCGfPQZdLwRB8kkdqaScBQdctKpUQFQOxhRbvTeDuklqAjxIEpLLKX7xXACGi2A3yxOeUaspkInUK0sRHXyqIVVGi6NCPAgGRopp5jp0w/nibpwh8MYg79X3J2yzArxgtUfW9UhxZEI8QRrK4rJ8AhTLuvNQEnDpACD3+MNLvkMji4taHR0cHM6Ly9hbGljZS5idGMuY2FsZW5kYXIub3BlbnRpbWVzdGFtcHMub3Jn//AQca94j4gFz9fMVSyyfZba2gjwII03Jg+17FwmX4JZF3L/OLkilC+BkIw6y34koKisLbFqCPAgbyDML6rcjzn5MdYiGKnR91p6PgPSlrhQyCIesPbXxa4I8SD87Aagr5XesZKFEoICV0cwJ77O4icw+Xa85nq21t5RrQjxBGsrisnwCOQmYHSJqzyXAIPf4w0u+QyOKShodHRwczovL2Zpbm5leS5jYWxlbmRhci5ldGVybml0eXdhbGwuY29t//AIfJhgDkyC9lwI8BBx9faVPuE9gTg41zli3sPtCPAg4ZoKWklqlm6SFfROo2FROIuYQyoEyTSWUSsbRkyR8ZEI8CDa2DkVsrfO7YeoZe8cEhNiF7HHLrXZh+3ZUAKqZnA9TAjxIJkkN0lVF+GRW7RgbuY57wOFNVDzIj7+lYgZ+iPD4S7UCPEEayuKyfAIU2FVwyDjg8QAg9/jDS75DI4sK2h0dHBzOi8vYm9iLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmfwEOmcEvyYsk4MSak17CvELSUI8CAHpCjpPXlk52vb42W7GjeqAw4Dm8QokORm+ZQ/aDVLogjwIMThV38TQL19Aojcu/xlasW89AR3oNYfiPF16uIPr7Q9CPAgKCMbkPdnpgFSNbBxWlqql/sAy7nJ3Dp6Kxi9oYmqBIoI8CCGrYFRKZoS6aKzVB8NMKUThmcqhXIA1G4PDUTvfTchhwjxIMzarYDPPiOgnoJMx2zu0peQhIggODKHkw4wkrrZEhJICPEEayuKyfAIomTMM2RVLE8Ag9/jDS75DI4jImh0dHBzOi8vYnRjLmNhbGVuZGFyLmNhdGFsbGF4eS5jb20=",
+        "status": "pending",
+        "bitcoinBlockHeight": null
       }
     ],
     "headers": [
@@ -1163,6 +1873,41 @@
       "commitSha": "e5778835b15439a4ddb468a2be4ea8c401be32f1",
       "payload": "tree 216b1c4c4fc703fc7fef3991aa7d0bd1eb0e474a\nparent 663dfb4afed75277d12b00bae4964d4ac2e9e8fd\nauthor Miohalation <74997410+MiohalationM@users.noreply.github.com> 1797606049 +0800\ncommitter GitHub <noreply@github.com> 1797606049 +0800\n\nfix(macos): 原生编辑菜单的剪贴板与全选改用 AppKit 预定义项以修复 Cmd+V 弹窗与失败 (#221)\n\nCo-authored-by: キラメイ <1710623513@qq.com>",
       "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrJUqhCRC1aQ7uu5UhlAAA+wEQAAxoeDdbFPShMPEQ0XmKeTbd\nbr21Kzpn5H2mXb8WdgBSyM6K9jhUApJa3cBydYDBYzVzD9HfwQTlsX9ou1Kpky2z\ngq2flQgx7daRuL24VlNyT2DIhpCbGG60Izn7AukB1/eZuvQxEkTgX0AslAf3H+uO\noUXmRYR8TiDCBBwtVmjV2WZjGM4qhh9fM5dIgk/8F0lJTKaXBiPqiphw+c7DWn+e\nIyaq9U8lXQGkKvxtYOACKEOf2++UjBvxV4uv8yLqZaLGt/JtpNx0lY0uHK+OIOdU\npnQIwSgpytyJQxxFqdfas8MMUkZtA9zA2dL3XzerVdBOX0cbR2tTL1vp288dH0OS\n4Ez44Pj3/BlGbNtEs2uiuaYxvNuNDNwqz/zY3OG+nUWwevOUdUd8RolFraTvvBnp\nv/MuOZSPs9OFxg/ZTw7so8cVYw0r87xuBA32/Pdx57tdBUHKbEN0zKZChQdUjSRv\nRoZKNJUzLJ2smi9e59AQBLjMq6V5ljip1gg9puaycyA2NFDj0lKG7BrJrSQdVWBR\nm9qGAd2u55p7cCfCsbPbWNeqYe5BWy4zkhKpLkAseYUWW8YKCm/hqKHW9WkaT0Iq\nWtAEf2TuyNBgZr+gMjP+TZVukIFhgYFytrdGfbx1phNJ2LCDYOuZeSrtE6oAkX47\np3Fb4YUqfuCBAt/FUiBQ\n=dy95\n-----END PGP SIGNATURE-----\n"
+    },
+    {
+      "schema": "https://gitreceipt.org/origin-receipt/v0.2",
+      "recordId": "PR_kwDOQF1KNc8AAAABYNyAWQ",
+      "commitSha": "4fa339e6fe453fdf79c32131244f43ee8024c555",
+      "payload": "tree 11dc8ef1a5f5d6f05d6369611ae4694713db5169\nparent 501df7cbeb4d8d4b57946db06074de583bc0a590\nauthor Miohalation <74997410+MiohalationM@users.noreply.github.com> 1797992114 +0800\ncommitter GitHub <noreply@github.com> 1797992114 +0800\n\nfix(settings): split multi-control search spotlight blocks and fix WebKit highlight rendering (#230)\n\nFixes two settings/configuration search highlight issues observed on macOS WKWebView:\n\n1. Spotlight granularity: split multi-control settings cards that previously wrapped distinct controls inside one .settings-block (Background Image selector vs Opacity slider in desktop/Android SettingsPage; System Logs vs Launch Logs in SystemLogSettings), and include Mirror CDK rows (.settings-update-form > div) and SHA results toggle (.sha-diagnostics-results-toggle) in SETTINGS_SEARCH_SPOTLIGHT_SELECTOR.\n\n2. WebKit invisible highlights: WebKit (macOS WKWebView, Safari, iOS WebKit, Linux WebKitGTK) exposes CSS.highlights, skipping the measured-range overlay, yet refuses to paint ::highlight() inside global user-select:none subtrees (WebKit bug 278455) and direct <button> text (and corrupts subsequent ranges when non-selectable/selectable ranges share a Highlight). Gate CSS.highlights via supportsNativeSearchHighlights() in both settings and configuration search hooks so WebKit uses the existing non-mutating measured-range overlay while Chromium/WebView2/Firefox retain native CSS.highlights. Add Light/Dark contrast tuning for both native ::highlight() and overlay marks.\n\nAlternatives considered and rejected:\n- CSS-only user-select:text override on .settings-page: empirically verified in macOS WKWebView to still leave direct <button> text unhighlighted, trigger WebKit range-bleed corruption across mixed ranges, and break the app's intentional desktop non-selectable chrome.\n- DOM <mark> text splitting: violates the non-mutating React text ownership invariant.\n- Unconditionally dropping CSS.highlights on all engines: unnecessary regression for Chromium/WebView2/Firefox where native ::highlight() paints behind text cleanly.\n\nCo-authored-by: キラメイ <1710623513@qq.com>",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrKy6yCRC1aQ7uu5UhlAAAopAQADdb07iyLgyv+B26zgZwYrM9\nfeTeFJPk7LA2NKK8XBO3Sv1Le27OWJZw72g2WeMauSklCkq2Y4h6osltR1lajnsR\nkyxS/iqRRJA5x5wYDNY08esSHAdeChBfFP2oXbmmHyFcZ+NrBZxYf2hXJ1m+MQ58\nh2ViVUiuKh6vcu6FuzUyFzUQGLKQsTOlbf4zYPxCYUc2Tx+h9KjqOh79W145eDJM\ni6K6gdP3Ox12WL0iLvrC6EjFRcDIerfsVeAfAkN1v4mEbhsfcH+81vsUZb6NwaK9\npec1z6MfQnFl4jzQcVemNGPiSlTN0yhDkDw2lxCg/upa3c1aLWrY8e9fp7qSlLGI\nl8uo8TPsfq7qhGYufdMWqzv9CByVHg1o5jVDIg8HS4GYuhdN0rZfizl87MtOn7Hn\nRepEyKC2H1sR48puPr9AxD1OVtS1GDSDmE+WKPtuvKKFQtm3+sZEyiC1yM5zZTFP\nyU98TGguKl0xfKs8MC2lETY71xMupffvxsuPDR534OteuWx1Ye4TRIOVZpMTROCz\neEgPBW25kDMv+CfX5LN5sKASYA+4/dKTyXuTbBPVepfQCreze64EN5XQ2jNIFMTl\nGS4/qCffqR1Z4EFXkxCIlWWl0HckktYMAr8OZ0W5dW/HNsVwoZhgOD5HZRvYMsll\nQqOuvsa4kwUjfX3cAQ6L\n=R1cK\n-----END PGP SIGNATURE-----\n"
+    },
+    {
+      "schema": "https://gitreceipt.org/origin-receipt/v0.2",
+      "recordId": "PR_kwDOQF1KNc8AAAABYNyCcw",
+      "commitSha": "501df7cbeb4d8d4b57946db06074de583bc0a590",
+      "payload": "tree 7ee713a6b83fdb1d9db53c1d64f46105997b6b93\nparent 1b292e1c23e90459878902f6071485eba9a48e7f\nauthor Miohalation <74997410+MiohalationM@users.noreply.github.com> 1797991889 +0800\ncommitter GitHub <noreply@github.com> 1797991889 +0800\n\nfix(macos): 桌面端右键菜单让渡原生 WKWebView 并在非 Windows 桌面隐藏 Windows 专属截图方式 (#231)\n\n* fix(macos): yield context menu to WKWebView and show Cmd shortcuts on macOS\n\nOn macOS desktop (Tauri WKWebView), let right-click open the native WKWebView context menu so Paste uses AppKit's native responder instead of triggering WKWebView's clipboard permission popover or failing via navigator.clipboard.readText(). On macOS WebUI browsers, display Cmd+C/Cmd+V hints instead of hardcoded Ctrl+C/Ctrl+V, and route copySelection through copyBrowserText() for non-HTTPS fallback.\n\n* fix(desktop): hide Windows-only screenshot and control methods on non-Windows desktop\n\nPass desktop Windows capability (supportsPcServers()) into scriptMethodOptions() so macOS and Linux desktop builds hide Windows-only host methods (nemu, mss, pyautogui, android_local) from new selection while keeping imported values visible as disabled, matching Docker WebUI behavior.\n\n---------\n\nCo-authored-by: キラメイ <1710623513@qq.com>",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrKy3RCRC1aQ7uu5UhlAAAX5MQAJyf/Z0yM6WBXoMzr9+q/GT6\nJct9MRaOWmzP+nzps74JrrCSJAajO8crJIYytQZUPtGaGfo+8SRannuEnjGjuyFu\nRfIG3IOQJhG47fB1mRuIB0uJMWZZpLf+MMufCk47KKQXpnSpvb9n2DB4pAlPAmkk\nqF7a1IdzgvjRA2PlyEVZ+6TxT3nq5oICKj4TMwqtWvvai26ryBmr3vAj+iQEz3VO\nwzCzQa631ekEBIzyJUd0ENPWtg0ACrLIm97uRP2Kn0S6TlEThRmT5TScur/M2st0\n0IQA5FgW3hhh8NtnlAE/j/wDseLw/yx8OPxGpgJC9hTVvhhnB2dG5RxPj1d7RHp1\nuENG1dn8JyrBOnr88GUCqT7/qs/b2dw8qJWVQCH3tAzc+JoHZa2HkXaPH3Ual8f8\ntDdjR6cnN9+rV8X1J71I+jG+lZ+qG6TYn7pqo3F1HvE95vvbpQtzxNRcXnUe2l8M\nrkpfUWcgxNzhx4C8hw2YJnQq29wnpCVy778L83mtR9+AT9b8QLPRF93VSK2f/XoW\nQxyNogS9K7JqEfSIlKsFRb2pbSi/s74amFxJLFe6JgRuL4xRy3Qa7N/BY/fKsqg/\nwodDrAICJZ8hTudKKX3QiTAw9IMCVwDTj8NdATBRvTiq/TsW2uGn06h13dz5Kyoc\nqFGdWahSiX5N0Ir2M+k4\n=apsQ\n-----END PGP SIGNATURE-----\n"
+    },
+    {
+      "schema": "https://gitreceipt.org/origin-receipt/v0.2",
+      "recordId": "PR_kwDOQF1KNc8AAAABYOA-rg",
+      "commitSha": "d2c71a14f5cd0a624b6e167bdf1bb4973d40bcd0",
+      "payload": "tree 68d4103dd2905c2e0819e05b015ccc62ffb7cd5d\nparent f095fa8c888e12a278ecf9e2feaaeffc2afd762a\nauthor Miohalation <74997410+MiohalationM@users.noreply.github.com> 1797990446 +0800\ncommitter GitHub <noreply@github.com> 1797990446 +0800\n\nfix(macos): match AppKit minimized visibility semantics in tray_smoke (#234)\n\nAppKit reports NSWindow.isVisible() == false while a window is miniaturized in the Dock, causing tray_smoke to panic on macOS in both --no-tray and disabled minimize-to-tray checks. Extract a platform-aware normal-minimize predicate with unit coverage and preserve Windows/Linux assertions unchanged.\n\nCo-authored-by: キラメイ <1710623513@qq.com>",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrKyguCRC1aQ7uu5UhlAAA6E4QADWajm5XJ5rZ0+DHbUiMG8FL\nEH3dsNBXTmi2Q+Zc9bk75b5yaIPKJjN2s2lETzpBGbWoyDEsW4nt+rWMrkQ/O1c8\n+9B97lj1ky0w/yIezaKrRm4bh1V5ONPg3OW4dnUXrJRvFzkracG9sv767sIA7niT\ne9qzGLCaEJwc6BOAyO8dg5PjZ5NQhhDZE9d8+UFILUstx8fjBya+xcd6tV/YBoZF\nBPn1u00updrKtcC90g+vphGQA7eVfl7mlY0u+1HCWW2Fhg1fuvgVblexgfZSK3lE\n9HxjyuiJ+a5xVEdj6BxWIPZ0B0JKXxA3kS9/UGgMB8DqYDVqQjtSddWJOcjaBCH9\n05k+XrDCDBLfz6rXgKpy67NedvEUMFU2VFImC351RSd7xcy4j9W4/2ukDsU4/F/5\nhpqlBU+Yd56lp4XqrGlwCm+7n9ejWOyKPxw5KxojHK01QVJ9PBK42G+FAgIqDIwe\nNQTf7QvjYFrZ8aVJl75GZMUgcAQqVXFmCnCwYJZXynEoFtcyUZr16f3a0/xTRVRL\nFDYa2wdIOyOlVKC04PlS3Sy+B0gIGZxlmBOQ69i0XEsXa65LcSUiQ20raq5+Okyp\nBTX5lBhpJtBfqOr176C4gDqoVxXUDzxaVLpXU3DlGdrssdYWB0e//HYj9QVt6dzy\n3U8RA7skzBgIS2Z8H8Ay\n=5HXC\n-----END PGP SIGNATURE-----\n"
+    },
+    {
+      "schema": "https://gitreceipt.org/origin-receipt/v0.2",
+      "recordId": "PR_kwDOQF1KNc8AAAABYOA6_Q",
+      "commitSha": "1b292e1c23e90459878902f6071485eba9a48e7f",
+      "payload": "tree 6099a0ea0830416fe55d1b4908885ba8991900aa\nparent ed2b009c517ef383e04d564ce3fd3206931cfd9e\nauthor Miohalation <74997410+MiohalationM@users.noreply.github.com> 1797991680 +0800\ncommitter GitHub <noreply@github.com> 1797991680 +0800\n\nfix(macos): discover git and adb outside shell PATH without triggering CLT prompt (#232)\n\nCache Git CLI discovery with OnceLock in baas_updater::repo::git_cli_executable() and reuse it across repo.rs, workflow.rs, and commands.rs. On macOS, guard the /usr/bin/git shim silently with xcode-select -p before executing it so Finder/Dock launches and concurrent SHA probes never trigger Xcode Command Line Tools install dialogs, and fall back to /opt/homebrew/bin and /usr/local/bin.\n\nFor desktop ADB commands on macOS, prefer PATH hits and fall back to Homebrew, Android SDK platform-tools, and MuMuPlayer.app bundled adb paths.\n\nCo-authored-by: キラメイ <1710623513@qq.com>",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrKy0ACRC1aQ7uu5UhlAAAPZcQAEtCZpD+mNJ5rQMJcFprhe50\nHPJ0mb7ajaBn9kg4i4jetpOz8lINPt9MoQ1h6bY04sygPGRUOyGilKiWcdSW03Lk\nU/98G6qwvUUT/E4zc66xdE/9pbF8h9Gu/q3Enwe6StMLnXAKsWAOZPewIMaEBzhj\n3iIl5yKa6cKfpaQNfm4ckv+bGBQbllF7g2gBp2sPl7tuj08iERyTNZfNhAX2+Jjo\ncQdhWRdIq+k2o97zU2HZyHsx/UHgI/+4CvHuP7oEV/6SUTreRumxVwF9ION2iYmb\nPU8SAOgAFcdUEBrYGtGwPXHLsIUzRcEGx2FMUNpJ99TINImFFH1GJI+zZtpF7EV7\nUoMPUaZ+cZ1yfF4m6aeeazl2eAGfYal0hNCPVN4KF5TvHBnKZmODymMq6+usSu+U\n3DjDbANHKf5K1Rlvfgr8BjerzFWbvQEpGzq5A1aqOg5RdYTahsyP1+z1XJSd8tyE\nBo2/xe/BH0qbXWzuqi2IEr7Qi4kFkbGCbzxBKjehFGFlNPENqB4+IfRByFDSgytm\nn21x/CmVFgq2+qzHTg+LYbPxUQRhC3+4hrBsIi9pMbEUIioKR1GvM/26sdqgoc+7\nD4QaCEBeMr0GRyyZXm7pfhgGYe9rjc0fo0i6QYRSlg7Q2AP0B4WqTgaribgZevir\nUPDjzQ5k4/VA7+iIRSW5\n=9Lft\n-----END PGP SIGNATURE-----\n"
+    },
+    {
+      "schema": "https://gitreceipt.org/origin-receipt/v0.2",
+      "recordId": "PR_kwDOQF1KNc8AAAABYOA88A",
+      "commitSha": "ed2b009c517ef383e04d564ce3fd3206931cfd9e",
+      "payload": "tree ddddf0cc4ff86ab18955400ddf5b4d6f535ff2d5\nparent d2c71a14f5cd0a624b6e167bdf1bb4973d40bcd0\nauthor Miohalation <74997410+MiohalationM@users.noreply.github.com> 1797991049 +0800\ncommitter GitHub <noreply@github.com> 1797991049 +0800\n\nfix(unix): 后端进程独立进程组并在停止/取消时回收子进程树 (#233)\n\n* fix(unix): isolate spawned backend process group and reap descendants on stop\n\nPlace detached Unix backend processes into their own process group via CommandExt::process_group(0) in SpawnedBackend::spawn and RealProcessRunner::run_single so child processes such as BAAS_ocr_server share the backend's PGID rather than baas-tauri's.\n\nOn terminate and kill_backend_pid, verify that target_pgid == pid and target_pgid != caller_pgid before signaling -pgid (falling back to single-PID signaling for unisolated/legacy processes), and monitor live non-zombie group members so unresponsive grandchildren are force-killed before returning.\n\n* fix(unix): use POSIX kill -SIGNAL -PGID syntax compatible with Linux dash\n\n---------\n\nCo-authored-by: キラメイ <1710623513@qq.com>",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrKyqJCRC1aQ7uu5UhlAAA+7cQAFoemeGwhcVn6utT+gNLU1tL\nxeKiPUsINhc3pc7skjDt0QmivJgGdHc2goiAx5Ap/V30tvSyfsKUg+IemwshftQb\nqpDlIRdEGYEkrk1fH0Y9seKwQAgAldns3iMvcb5bchlH7cGB4Xx7X30IJEtvDfVn\ncIVRr3LWCVdjfz4jqNTBoNHdeUpmFewhBn9oQMHtw+GlUGllxDqPCa/+afilkX+U\nzMbO0a2oZZ/2+7w2LLhDgOROaCxBjlh7P3BnsFiiOqCoXb02P9MdCrdcEDLqGu58\nR3VXSkNRYBZab/iTQYMdPN80z8jk1lshRV1oskI3nnGIzMzlHdvfmrfIVcr/gZlK\nT8v26qZP4HkBDRhosUf+XApqksCMDJ+wFtNSQXfu9g8WAmwjiCl/gkc6kVR0AQtm\nRfXy0Q5ZbQ+dgUFpvG/G5OWabyrEByFfwUaRxHB8wtsCMgCOyx8OSqn03e3s1mpa\nC2hQcTNOSrzCFzt4SMwJKLD4xzv8ejEt3t9ii18HeSLG4FzsGEpbFU0y7agNMkzE\ndgh6CD+NkRxVOAiEkJp6apMt7Je5iReXgzNn+sDHFVZVQOio8jqgK7qhehRdKoe3\nsOneJ39UAJqbAfoZeqOxqvSV0sObuaAOX4LnXYhAmBG0x3LDq+0jqvwNdVs/L9py\n0M1jvLWifmcEQTA4BHM4\n=qKz/\n-----END PGP SIGNATURE-----\n"
     },
     {
       "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
