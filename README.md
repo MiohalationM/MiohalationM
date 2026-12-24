@@ -29,11 +29,12 @@
       <td width="720">
         <a href="https://github.com/MiohalationM/zteplus"><strong>ZTEPlus</strong></a>
         &nbsp;
+        <a href="https://github.com/MiohalationM/zteplus/releases/latest"><img src="https://img.shields.io/github/v/release/MiohalationM/zteplus?style=flat-square&label=&color=0d9488" alt="Release" align="absmiddle" /></a>
         <a href="https://github.com/MiohalationM/zteplus/stargazers"><img src="https://img.shields.io/github/stars/MiohalationM/zteplus?style=flat-square&label=Stars&color=334155" alt="Stars" align="absmiddle" /></a>
         <br />
-        中兴原厂固件路由器零刷机可逆增强套件，附四端工具箱 <code>ZTEPlus-Tool</code>（架构整理中）。
+        原厂固件，无损增强。中兴原厂路由器开源增强套件，全程手机可装，附独立全平台开 SSH 工具箱、热加载插件市场与全链路 AI（MCP）运维（<a href="https://zteplus.org">官网文档</a> · <a href="https://zteplus.org/demo/">在线体验</a>）。
         <br />
-        <sub>Go · TypeScript / Preact · Win / macOS / Linux / Android</sub>
+        <sub>Go (Zero Deps) · TypeScript / Preact · MCP · Android / Win / macOS / Linux</sub>
       </td>
     </tr>
     <tr>
