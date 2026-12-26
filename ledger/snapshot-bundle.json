@@ -1,7 +1,7 @@
 {
   "schema": "https://gitreceipt.org/snapshot-bundle/v0.2",
   "format": "snapshot",
-  "generatedAt": "2026-12-24T08:52:48.610Z",
+  "generatedAt": "2026-12-26T08:40:02.112Z",
   "head": {
     "schema": "https://gitreceipt.org/envelope/v0.1",
     "canonicalization": "rfc8785",
@@ -9,11 +9,11 @@
       "mediaType": "application/vnd.dev.sigstore.bundle.v0.3+json",
       "verificationMaterial": {
         "certificate": {
-          "rawBytes": "MIIHSjCCBtCgAwIBAgIUFn3q0tnGAwJKuWarDyHrCHbQ88kwCgYIKoZIzj0EAwMwNzEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MR4wHAYDVQQDExVzaWdzdG9yZS1pbnRlcm1lZGlhdGUwHhcNMjYxMjIzMDg0ODA3WhcNMjYxMjIzMDg1ODA3WjAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEnGGiPzxluu8pmVVYx2qBRYkx84V41zqWEWezBX8T4D5NlLlHubL5C0UlDHw+nMifC31QUc2UEtTlC6kndc3Lg6OCBe8wggXrMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDAzAfBgNVHSMEGDAWgBTf0+nPViQRlvmo2OkoVaLGLhhkPzB6BgNVHREBAf8EcDBuhmxodHRwczovL2dpdGh1Yi5jb20vZ2l0cmVjZWlwdC9naXRyZWNlaXB0Ly5naXRodWIvd29ya2Zsb3dzL3N5bmMueW1sQGM1MzE2MWM2MDQxMjZlNDNjYmM4Mzk1Zjc1NGIzM2IzOTYyZmU5NWYwOQYKKwYBBAGDvzABAQQraHR0cHM6Ly90b2tlbi5hY3Rpb25zLmdpdGh1YnVzZXJjb250ZW50LmNvbTAWBgorBgEEAYO/MAECBAhzY2hlZHVsZTA2BgorBgEEAYO/MAEDBCg0YWM5Y2YwNTkxZWNkMTc2NjY3YzM0MWVjMTBlODJiMGI2YmZjYjJkMB0GCisGAQQBg78wAQQED0dpdFJlY2VpcHQgU3luYzAnBgorBgEEAYO/MAEFBBlNaW9oYWxhdGlvbk0vTWlvaGFsYXRpb25NMB0GCisGAQQBg78wAQYED3JlZnMvaGVhZHMvbWFpbjA7BgorBgEEAYO/MAEIBC0MK2h0dHBzOi8vdG9rZW4uYWN0aW9ucy5naXRodWJ1c2VyY29udGVudC5jb20wfAYKKwYBBAGDvzABCQRuDGxodHRwczovL2dpdGh1Yi5jb20vZ2l0cmVjZWlwdC9naXRyZWNlaXB0Ly5naXRodWIvd29ya2Zsb3dzL3N5bmMueW1sQGM1MzE2MWM2MDQxMjZlNDNjYmM4Mzk1Zjc1NGIzM2IzOTYyZmU5NWYwOAYKKwYBBAGDvzABCgQqDChjNTMxNjFjNjA0MTI2ZTQzY2JjODM5NWY3NTRiMzNiMzk2MmZlOTVmMB0GCisGAQQBg78wAQsEDwwNZ2l0aHViLWhvc3RlZDA8BgorBgEEAYO/MAEMBC4MLGh0dHBzOi8vZ2l0aHViLmNvbS9NaW9oYWxhdGlvbk0vTWlvaGFsYXRpb25NMDgGCisGAQQBg78wAQ0EKgwoNGFjOWNmMDU5MWVjZDE3NjY2N2MzNDFlYzEwZTgyYjBiNmJmY2IyZDAfBgorBgEEAYO/MAEOBBEMD3JlZnMvaGVhZHMvbWFpbjAaBgorBgEEAYO/MAEPBAwMCjE1MDA2MDQ5MTUwLwYKKwYBBAGDvzABEAQhDB9odHRwczovL2dpdGh1Yi5jb20vTWlvaGFsYXRpb25NMBgGCisGAQQBg78wAREECgwINzQ5OTc0MTAwbQYKKwYBBAGDvzABEgRfDF1odHRwczovL2dpdGh1Yi5jb20vTWlvaGFsYXRpb25NL01pb2hhbGF0aW9uTS8uZ2l0aHViL3dvcmtmbG93cy9naXRyZWNlaXB0LnltbEByZWZzL2hlYWRzL21haW4wOAYKKwYBBAGDvzABEwQqDCg0YWM5Y2YwNTkxZWNkMTc2NjY3YzM0MWVjMTBlODJiMGI2YmZjYjJkMBgGCisGAQQBg78wARQECgwIc2NoZWR1bGUwYAYKKwYBBAGDvzABFQRSDFBodHRwczovL2dpdGh1Yi5jb20vTWlvaGFsYXRpb25NL01pb2hhbGF0aW9uTS9hY3Rpb25zL3J1bnMvNTEyOTAzNTEzNzMvYXR0ZW1wdHMvMTAWBgorBgEEAYO/MAEWBAgMBnB1YmxpYzBWBgorBgEEAYO/MAEYBEgMRnJlcG86TWlvaGFsYXRpb25NQDc0OTk3NDEwL01pb2hhbGF0aW9uTUAxNTAwNjA0OTE1OnJlZjpyZWZzL2hlYWRzL21haW4wgYsGCisGAQQB1nkCBAIEfQR7AHkAdwDdPTBqxscRMmMZHhyZZzcCokpeuN48rf+HinKALynujgAAAaKiFhwQAAAEAwBIMEYCIQDza3irwVINrSOGH0f6JTbutJWHM7gVVwqOQlBmpDQ2ZQIhAOAZxxufFW6cNZ4BXbUJV8hKGgpILXY7aDfqC5SzMD07MAoGCCqGSM49BAMDA2gAMGUCMCXnJdo2HKy0QfYpzeOUtA3q7uppqO3MyyNttTXfIC8o/ndDV65+uxqEXnIz3KwZiAIxALOrnKqvkKPFieCrY/Rg8iN3lUKq7vhY4Cr7exFa6qUHwJ8rUwumYftYaes0062bJA=="
+          "rawBytes": "MIIHSjCCBs+gAwIBAgIUOurZ5byvLn0dsco/FQMDpdfItvwwCgYIKoZIzj0EAwMwNzEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MR4wHAYDVQQDExVzaWdzdG9yZS1pbnRlcm1lZGlhdGUwHhcNMjYxMjI2MDg0MDA2WhcNMjYxMjI2MDg1MDA2WjAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEu4q05IF72ib+XlST8l4PMogjcO71Gwx1k0r8MaPAVu/Md/Vk98Hfc/7AUok9UpU3pB+KcqZtd6Ckr2l43mgFSqOCBe4wggXqMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDAzAfBgNVHSMEGDAWgBTf0+nPViQRlvmo2OkoVaLGLhhkPzB6BgNVHREBAf8EcDBuhmxodHRwczovL2dpdGh1Yi5jb20vZ2l0cmVjZWlwdC9naXRyZWNlaXB0Ly5naXRodWIvd29ya2Zsb3dzL3N5bmMueW1sQGM1MzE2MWM2MDQxMjZlNDNjYmM4Mzk1Zjc1NGIzM2IzOTYyZmU5NWYwOQYKKwYBBAGDvzABAQQraHR0cHM6Ly90b2tlbi5hY3Rpb25zLmdpdGh1YnVzZXJjb250ZW50LmNvbTAWBgorBgEEAYO/MAECBAhzY2hlZHVsZTA2BgorBgEEAYO/MAEDBCg1ZWE0NGRiZjA0OTU2ZDQ0ODQ1M2NjMGJlODBkOGZlOTUxOGQ5YjAzMB0GCisGAQQBg78wAQQED0dpdFJlY2VpcHQgU3luYzAnBgorBgEEAYO/MAEFBBlNaW9oYWxhdGlvbk0vTWlvaGFsYXRpb25NMB0GCisGAQQBg78wAQYED3JlZnMvaGVhZHMvbWFpbjA7BgorBgEEAYO/MAEIBC0MK2h0dHBzOi8vdG9rZW4uYWN0aW9ucy5naXRodWJ1c2VyY29udGVudC5jb20wfAYKKwYBBAGDvzABCQRuDGxodHRwczovL2dpdGh1Yi5jb20vZ2l0cmVjZWlwdC9naXRyZWNlaXB0Ly5naXRodWIvd29ya2Zsb3dzL3N5bmMueW1sQGM1MzE2MWM2MDQxMjZlNDNjYmM4Mzk1Zjc1NGIzM2IzOTYyZmU5NWYwOAYKKwYBBAGDvzABCgQqDChjNTMxNjFjNjA0MTI2ZTQzY2JjODM5NWY3NTRiMzNiMzk2MmZlOTVmMB0GCisGAQQBg78wAQsEDwwNZ2l0aHViLWhvc3RlZDA8BgorBgEEAYO/MAEMBC4MLGh0dHBzOi8vZ2l0aHViLmNvbS9NaW9oYWxhdGlvbk0vTWlvaGFsYXRpb25NMDgGCisGAQQBg78wAQ0EKgwoNWVhNDRkYmYwNDk1NmQ0NDg0NTNjYzBiZTgwZDhmZTk1MThkOWIwMzAfBgorBgEEAYO/MAEOBBEMD3JlZnMvaGVhZHMvbWFpbjAaBgorBgEEAYO/MAEPBAwMCjE1MDA2MDQ5MTUwLwYKKwYBBAGDvzABEAQhDB9odHRwczovL2dpdGh1Yi5jb20vTWlvaGFsYXRpb25NMBgGCisGAQQBg78wAREECgwINzQ5OTc0MTAwbQYKKwYBBAGDvzABEgRfDF1odHRwczovL2dpdGh1Yi5jb20vTWlvaGFsYXRpb25NL01pb2hhbGF0aW9uTS8uZ2l0aHViL3dvcmtmbG93cy9naXRyZWNlaXB0LnltbEByZWZzL2hlYWRzL21haW4wOAYKKwYBBAGDvzABEwQqDCg1ZWE0NGRiZjA0OTU2ZDQ0ODQ1M2NjMGJlODBkOGZlOTUxOGQ5YjAzMBgGCisGAQQBg78wARQECgwIc2NoZWR1bGUwYAYKKwYBBAGDvzABFQRSDFBodHRwczovL2dpdGh1Yi5jb20vTWlvaGFsYXRpb25NL01pb2hhbGF0aW9uTS9hY3Rpb25zL3J1bnMvNTE5MjMwNTQ1NjEvYXR0ZW1wdHMvMTAWBgorBgEEAYO/MAEWBAgMBnB1YmxpYzBWBgorBgEEAYO/MAEYBEgMRnJlcG86TWlvaGFsYXRpb25NQDc0OTk3NDEwL01pb2hhbGF0aW9uTUAxNTAwNjA0OTE1OnJlZjpyZWZzL2hlYWRzL21haW4wgYoGCisGAQQB1nkCBAIEfAR6AHgAdgDdPTBqxscRMmMZHhyZZzcCokpeuN48rf+HinKALynujgAAAaKxgdo7AAAEAwBHMEUCIQDIjO2fZFex2IFA3Z5nuTrC+Faf7RXQaBNHR/c4KDAcSgIgYCWJpx2tp267erm5fadoUsjMSTF25C3kDIRS0c9KYOcwCgYIKoZIzj0EAwMDaQAwZgIxAJMg/nNzwpNXIlEze0yVVxYigSTBh8PTdVn0jsFCIHB3EN0GNpvhByTQu1fR4LK7nAIxAO04+n6xvV7p7Av/VmcXxrSGOrTXr1Et7d77P9ScQCszFybuia7G+l7OrCyKLFFl9g=="
         },
         "tlogEntries": [
           {
-            "logIndex": "4562437686",
+            "logIndex": "4592578617",
             "logId": {
               "keyId": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0="
             },
@@ -21,56 +21,56 @@
               "kind": "dsse",
               "version": "0.0.1"
             },
-            "integratedTime": "1798015687",
+            "integratedTime": "1798274407",
             "inclusionPromise": {
-              "signedEntryTimestamp": "MEUCIQC81LFVpyTRQvBxA+al6BAqQur71pMsojdtCZF4PZc6aAIgFJulMIEbuw0SHZeitjYaEy46e0NYMVwTnlG4aLqDuPE="
+              "signedEntryTimestamp": "MEUCIGeZauEWpSywiBXOq4FJBSF4LK5Vvxu5GvkS0zOMO6nLAiEAlRGAb0KNRX8EuX2wZzDmouIwuVxwhSnmtO30eod/Y/I="
             },
             "inclusionProof": {
-              "logIndex": "215372900",
-              "rootHash": "5rdbtEm7PkoSJbsEUr5UCdjKsS+0J/6hMOtkpQI4qrY=",
-              "treeSize": "215373065",
+              "logIndex": "245513831",
+              "rootHash": "kMGR3vK+JXmwYOl+s1F5e4lTQ26IsOa55a5MaFf0Cso=",
+              "treeSize": "245513861",
               "hashes": [
-                "JvJvwqoanY6uNMoAIbtvICOytHQXLAwq0mscSVX/gBY=",
-                "iLZa8U3sJkaozsDqJsorazpGYYt84q30Tt4CK3GiWwM=",
-                "qgCcbQqSh4z1rIJUQ/DSLhcTYo1WAQSbrC7PtmSbR2s=",
-                "IOZSBINANiqTDC5BQU59xFW3GX2NIjWzUAoHvM49ejw=",
-                "V27sIFQXIFVK8zxiAJlyJXQnL7rJQarAXTIBZGSJH+Y=",
-                "B/zIg7S5zu7DMrIqx4Vr+TK5uXB3p+c3oQIfxaTgngo=",
-                "wsM+/2I4wHXMAg1RuCfeP+QJk4iVfroeXgXKt9K7kbc=",
-                "ARrSgDPeFYV9XfPsMevg3OwX+Wui8Hs3E6xpgqrjPsA=",
-                "19ju7Ayo40RTmpakYQ5E7H8/npn5SkoZK7OTf32kzx0=",
-                "W6uq58z4EYEag8QCnlhDPD67w2pldtmYCBp9O9l/+EU=",
-                "yZzqkTg11RlmvhT/WgFXlDSV6rTR4z9aOgFxJzXRY9Q=",
-                "wSxa8QbE+1mA6vRX3Y9EiACceI1HWdLJ3JM0NNUWeNw=",
-                "cVjtkoCSOhfRluNF7vOsk2nByhZRlBiV8WZDjMZjc3o=",
-                "E5P3JB+Y0tfoZmkocBi+MrYIT7oQL021W+vGTot3ios=",
-                "fSg9nbuFyQ+xEIVedtfXfmpeteq6PoK1BqzEBG2/Mi8=",
-                "WtORi531TlVRxipWTmgqpd/0vu1J+D6cyXKBJqqPOIE=",
-                "enpZloaBlYrFASdRKAZhIZaHs/FmcH+pl1sxks6eigw=",
+                "Enob6k0xHzCbOvwFHOXTJ28U1oLJy0Jt0sY3Vezs/7A=",
+                "LN+QNNEfbm+Lm0/oQoYoGst/6LsVHfdLEUOn3X6Cks8=",
+                "E8pYUCx+woFIjlFf34ANn2OyIBgaiQewK8wEqvhMnEU=",
+                "mOaIYAvYuRld6I72WQmjgshBDb7Rwa1/B6XiHzvIQwM=",
+                "cQTHD6sE+fmiiKS1c223xvQmToFnCwxq1ml1WiF6TCw=",
+                "j1PMcMNuiQtPk+Jg8jFvfxn17eXID6mRNuMNAIIRqgs=",
+                "WCyL92hBXOgJ3Q+7cyT4z5w1fSROQO0jk/IU+/VfOW4=",
+                "BseAdJZxK49TuYsdh6KzFEISNv0htMcJWGWoFEeeMhI=",
+                "iFNpdycerf0FHXjL9SBqrmHwi4HFVYDCwFf8vMQDvrk=",
+                "c938DT73Obn8+lmOswXx4dtX1I13UctK0Id5tVG8aPg=",
+                "ND7fM2RnUf/Ki1d1eEzeSj58qDe691j2vqSbU+ANOCI=",
+                "hwbLWl3tICObNSoO7vtsoerIgiEyhIATQ14/2JTrH9A=",
+                "L9QsCTrUg0ghj/E2llDQEZoqwJAoI7brMgXA8IsJt44=",
+                "axzU3kpFedfftPrpHvjp+4EOYqkwP+MAjEMNf2bvECg=",
+                "l5/U8CI7x+Q1GVcGiLT71D4we5dkgxcTBExT1yhahP0=",
+                "ztN9ZZlgrjpWBj/BQIVBPJ0a1v6MPYXmlQeyqgkhKQ4=",
+                "06E2sKMQsEiS/3Jm7l8KxR0Mxs5MDywHEhcsITQdHks=",
                 "RvotKjF0rkKBW5hGrexeBSmXebuBgZcefR/nGtebKSo=",
                 "ZKHphMcJ6pVLak63JHFdYvmO6L2P6tHVXCEq2QXIXaU="
               ],
               "checkpoint": {
-                "envelope": "rekor.sigstore.dev - 4550998590437189948\n215373065\n5rdbtEm7PkoSJbsEUr5UCdjKsS+0J/6hMOtkpQI4qrY=\n\n— rekor.sigstore.dev wNI9ajBEAiAbPHmFZlQVSpe0xpf+HmdRayHdI5CrDn6uGyKkwDXUDwIgS7ACtgo9/vVc4p4D/bovtiTiiiD2XWxuqCclK6ET3kw=\n"
+                "envelope": "rekor.sigstore.dev - 4550998590437189948\n245513861\nkMGR3vK+JXmwYOl+s1F5e4lTQ26IsOa55a5MaFf0Cso=\n\n— rekor.sigstore.dev wNI9ajBFAiAdjZAuWnYQSQyHnoAQ40w+ngyV59d7EOnedAlFvNk0aAIhAIV4/LQsZ1X2RpGDvM5skW8mClvROwXHCAr+zZzTIuMb\n"
               }
             },
-            "canonicalizedBody": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiZHNzZSIsInNwZWMiOnsiZW52ZWxvcGVIYXNoIjp7ImFsZ29yaXRobSI6InNoYTI1NiIsInZhbHVlIjoiYzdkMDQ0NjEwMjVmMGNmODZhZGU2ODZjMmEyOGI3ZTNmZDU2NjM1YWZkOGRlMDY3YzY1ZWI4ODkzMjQzMDJkZSJ9LCJwYXlsb2FkSGFzaCI6eyJhbGdvcml0aG0iOiJzaGEyNTYiLCJ2YWx1ZSI6IjgyMTI2ZjA1YTMwMDE5MDk4NGIxYzZjMzc2OTMxYjdiYzY0MmNmOGIxMTI5YjZkYmZhMjI0ODllNmRhYjFiMDgifSwic2lnbmF0dXJlcyI6W3sic2lnbmF0dXJlIjoiTUVVQ0lRQ3dyVWlkczhIWFRicUlkd2ZYV0R6dlQ2dWtZeEp2OHVIOTNpQ2lEVWg4QkFJZ1phVWw0eVk4eC9FMGRwZEF6VlVNZ1hnLytoWXRVSXozY3dqSzJ3ZzU5YU09IiwidmVyaWZpZXIiOiJMUzB0TFMxQ1JVZEpUaUJEUlZKVVNVWkpRMEZVUlMwdExTMHRDazFKU1VoVGFrTkRRblJEWjBGM1NVSkJaMGxWUm00emNUQjBia2RCZDBwTGRWZGhja1I1U0hKRFNHSlJPRGhyZDBObldVbExiMXBKZW1vd1JVRjNUWGNLVG5wRlZrMUNUVWRCTVZWRlEyaE5UV015Ykc1ak0xSjJZMjFWZFZwSFZqSk5ValIzU0VGWlJGWlJVVVJGZUZaNllWZGtlbVJIT1hsYVV6RndZbTVTYkFwamJURnNXa2RzYUdSSFZYZElhR05PVFdwWmVFMXFTWHBOUkdjd1QwUkJNMWRvWTA1TmFsbDRUV3BKZWsxRVp6RlBSRUV6VjJwQlFVMUdhM2RGZDFsSUNrdHZXa2w2YWpCRFFWRlpTVXR2V2tsNmFqQkVRVkZqUkZGblFVVnVSMGRwVUhwNGJIVjFPSEJ0VmxaWmVESnhRbEpaYTNnNE5GWTBNWHB4VjBWWFpYb0tRbGc0VkRSRU5VNXNUR3hJZFdKTU5VTXdWV3hFU0hjcmJrMXBaa016TVZGVll6SlZSWFJVYkVNMmEyNWtZek5NWnpaUFEwSmxPSGRuWjFoeVRVRTBSd3BCTVZWa1JIZEZRaTkzVVVWQmQwbElaMFJCVkVKblRsWklVMVZGUkVSQlMwSm5aM0pDWjBWR1FsRmpSRUY2UVdaQ1owNVdTRk5OUlVkRVFWZG5RbFJtQ2pBcmJsQldhVkZTYkhadGJ6SlBhMjlXWVV4SFRHaG9hMUI2UWpaQ1owNVdTRkpGUWtGbU9FVmpSRUoxYUcxNGIyUklVbmRqZW05MlRESmtjR1JIYURFS1dXazFhbUl5TUhaYU1td3dZMjFXYWxwWGJIZGtRemx1WVZoU2VWcFhUbXhoV0VJd1RIazFibUZZVW05a1YwbDJaREk1ZVdFeVduTmlNMlI2VEROT05RcGliVTExWlZjeGMxRkhUVEZOZWtVeVRWZE5NazFFVVhoTmFscHNUa1JPYWxsdFRUUk5lbXN4V21wak1VNUhTWHBOTWtsNlQxUlplVnB0VlRWT1YxbDNDazlSV1V0TGQxbENRa0ZIUkhaNlFVSkJVVkZ5WVVoU01HTklUVFpNZVRrd1lqSjBiR0pwTldoWk0xSndZakkxZWt4dFpIQmtSMmd4V1c1V2VscFlTbW9LWWpJMU1GcFhOVEJNYlU1MllsUkJWMEpuYjNKQ1owVkZRVmxQTDAxQlJVTkNRV2g2V1RKb2JGcElWbk5hVkVFeVFtZHZja0puUlVWQldVOHZUVUZGUkFwQ1EyY3dXVmROTlZreVdYZE9WR3Q0V2xkT2EwMVVZekpPYWxreldYcE5NRTFYVm1wTlZFSnNUMFJLYVUxSFNUSlpiVnBxV1dwS2EwMUNNRWREYVhOSENrRlJVVUpuTnpoM1FWRlJSVVF3WkhCa1JrcHNXVEpXY0dOSVVXZFZNMngxV1hwQmJrSm5iM0pDWjBWRlFWbFBMMDFCUlVaQ1FteE9ZVmM1YjFsWGVHZ0taRWRzZG1Kck1IWlVWMngyWVVkR2MxbFlVbkJpTWpWT1RVSXdSME5wYzBkQlVWRkNaemM0ZDBGUldVVkVNMHBzV201TmRtRkhWbWhhU0UxMllsZEdjQXBpYWtFM1FtZHZja0puUlVWQldVOHZUVUZGU1VKRE1FMUxNbWd3WkVoQ2VrOXBPSFprUnpseVdsYzBkVmxYVGpCaFZ6bDFZM2sxYm1GWVVtOWtWMG94Q21NeVZubFpNamwxWkVkV2RXUkROV3BpTWpCM1prRlpTMHQzV1VKQ1FVZEVkbnBCUWtOUlVuVkVSM2h2WkVoU2QyTjZiM1pNTW1Sd1pFZG9NVmxwTldvS1lqSXdkbG95YkRCamJWWnFXbGRzZDJSRE9XNWhXRko1V2xkT2JHRllRakJNZVRWdVlWaFNiMlJYU1haa01qbDVZVEphYzJJelpIcE1NMDQxWW0xTmRRcGxWekZ6VVVkTk1VMTZSVEpOVjAweVRVUlJlRTFxV214T1JFNXFXVzFOTkUxNmF6RmFhbU14VGtkSmVrMHlTWHBQVkZsNVdtMVZOVTVYV1hkUFFWbExDa3QzV1VKQ1FVZEVkbnBCUWtOblVYRkVRMmhxVGxSTmVFNXFSbXBPYWtFd1RWUkpNbHBVVVhwWk1rcHFUMFJOTlU1WFdUTk9WRkpwVFhwT2FVMTZheklLVFcxYWJFOVVWbTFOUWpCSFEybHpSMEZSVVVKbk56aDNRVkZ6UlVSM2QwNWFNbXd3WVVoV2FVeFhhSFpqTTFKc1drUkJPRUpuYjNKQ1owVkZRVmxQTHdwTlFVVk5Ra00wVFV4SGFEQmtTRUo2VDJrNGRsb3liREJoU0ZacFRHMU9kbUpUT1U1aFZ6bHZXVmQ0YUdSSGJIWmlhekIyVkZkc2RtRkhSbk5aV0ZKd0NtSXlOVTVOUkdkSFEybHpSMEZSVVVKbk56aDNRVkV3UlV0bmQyOU9SMFpxVDFkT2JVMUVWVFZOVjFacVdrUkZNMDVxV1RKT01rMTZUa1JHYkZsNlJYY0tXbFJuZVZscVFtbE9iVXB0V1RKSmVWcEVRV1pDWjI5eVFtZEZSVUZaVHk5TlFVVlBRa0pGVFVRelNteGFiazEyWVVkV2FGcElUWFppVjBad1ltcEJZUXBDWjI5eVFtZEZSVUZaVHk5TlFVVlFRa0YzVFVOcVJURk5SRUV5VFVSUk5VMVVWWGRNZDFsTFMzZFpRa0pCUjBSMmVrRkNSVUZSYUVSQ09XOWtTRkozQ21ONmIzWk1NbVJ3WkVkb01WbHBOV3BpTWpCMlZGZHNkbUZIUm5OWldGSndZakkxVGsxQ1owZERhWE5IUVZGUlFtYzNPSGRCVWtWRlEyZDNTVTU2VVRVS1QxUmpNRTFVUVhkaVVWbExTM2RaUWtKQlIwUjJla0ZDUldkU1prUkdNVzlrU0ZKM1kzcHZka3d5WkhCa1IyZ3hXV2sxYW1JeU1IWlVWMngyWVVkR2N3cFpXRkp3WWpJMVRrd3dNWEJpTW1ob1lrZEdNR0ZYT1hWVVV6aDFXakpzTUdGSVZtbE1NMlIyWTIxMGJXSkhPVE5qZVRsdVlWaFNlVnBYVG14aFdFSXdDa3h1YkhSaVJVSjVXbGRhZWt3eWFHeFpWMUo2VERJeGFHRlhOSGRQUVZsTFMzZFpRa0pCUjBSMmVrRkNSWGRSY1VSRFp6QlpWMDAxV1RKWmQwNVVhM2dLV2xkT2EwMVVZekpPYWxreldYcE5NRTFYVm1wTlZFSnNUMFJLYVUxSFNUSlpiVnBxV1dwS2EwMUNaMGREYVhOSFFWRlJRbWMzT0hkQlVsRkZRMmQzU1Fwak1rNXZXbGRTTVdKSFZYZFpRVmxMUzNkWlFrSkJSMFIyZWtGQ1JsRlNVMFJHUW05a1NGSjNZM3B2ZGt3eVpIQmtSMmd4V1drMWFtSXlNSFpVVjJ4MkNtRkhSbk5aV0ZKd1lqSTFUa3d3TVhCaU1taG9Za2RHTUdGWE9YVlVVemxvV1ROU2NHSXlOWHBNTTBveFltNU5kazVVUlhsUFZFRjZUbFJGZWs1NlRYWUtXVmhTTUZwWE1YZGtTRTEyVFZSQlYwSm5iM0pDWjBWRlFWbFBMMDFCUlZkQ1FXZE5RbTVDTVZsdGVIQlpla0pYUW1kdmNrSm5SVVZCV1U4dlRVRkZXUXBDUldkTlVtNUtiR05IT0RaVVYyeDJZVWRHYzFsWVVuQmlNalZPVVVSak1FOVVhek5PUkVWM1REQXhjR0l5YUdoaVIwWXdZVmM1ZFZSVlFYaE9WRUYzQ2s1cVFUQlBWRVV4VDI1S2JGcHFjSGxhVjFwNlRESm9iRmxYVW5wTU1qRm9ZVmMwZDJkWmMwZERhWE5IUVZGUlFqRnVhME5DUVVsRlpsRlNOMEZJYTBFS1pIZEVaRkJVUW5GNGMyTlNUVzFOV2tob2VWcGFlbU5EYjJ0d1pYVk9ORGh5Wml0SWFXNUxRVXg1Ym5WcVowRkJRV0ZMYVVab2QxRkJRVUZGUVhkQ1NRcE5SVmxEU1ZGRWVtRXphWEozVmtsT2NsTlBSMGd3WmpaS1ZHSjFkRXBYU0UwM1oxWldkM0ZQVVd4Q2JYQkVVVEphVVVsb1FVOUJXbmg0ZFdaR1Z6WmpDazVhTkVKWVlsVktWamhvUzBkbmNFbE1XRmszWVVSbWNVTTFVM3BOUkRBM1RVRnZSME5EY1VkVFRUUTVRa0ZOUkVFeVowRk5SMVZEVFVOWWJrcGtieklLU0V0NU1GRm1XWEI2WlU5VmRFRXpjVGQxY0hCeFR6Tk5lWGxPZEhSVVdHWkpRemh2TDI1a1JGWTJOU3QxZUhGRldHNUplak5MZDFwcFFVbDRRVXhQY2dwdVMzRjJhMHRRUm1sbFEzSlpMMUpuT0dsT00yeFZTM0UzZG1oWk5FTnlOMlY0Um1FMmNWVklkMG80Y2xWM2RXMVpablJaWVdWek1EQTJNbUpLUVQwOUNpMHRMUzB0UlU1RUlFTkZVbFJKUmtsRFFWUkZMUzB0TFMwSyJ9XX19"
+            "canonicalizedBody": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiZHNzZSIsInNwZWMiOnsiZW52ZWxvcGVIYXNoIjp7ImFsZ29yaXRobSI6InNoYTI1NiIsInZhbHVlIjoiYzhkODBjZjY0ZjA4ZjUyM2FmMDUyMGMxYzI2MmJkZjVmOTg3N2Y3YWJiY2JiOWMzNmVjYTgyYTU2ZTBlNDllNyJ9LCJwYXlsb2FkSGFzaCI6eyJhbGdvcml0aG0iOiJzaGEyNTYiLCJ2YWx1ZSI6IjNlYmFlNjZjODc3Mzk0MjYxOTRhNDhhZGY5NjY4Y2Y3ZTRjZTRmMDUzZjdiYTRhODU3Y2Y1NjQxNWY3YjMzMWUifSwic2lnbmF0dXJlcyI6W3sic2lnbmF0dXJlIjoiTUVZQ0lRRGpvSEZRcDRRTVNvK0lRQmZNQnBCYVdDWVpwYmh4bmczZERhVHNsMlU4WndJaEFKdmw4ZklKQ3JQR0tKTU0rd0xoVkJ1VlRHa05EV2NIcE1RSWlma05TZlp4IiwidmVyaWZpZXIiOiJMUzB0TFMxQ1JVZEpUaUJEUlZKVVNVWkpRMEZVUlMwdExTMHRDazFKU1VoVGFrTkRRbk1yWjBGM1NVSkJaMGxWVDNWeVdqVmllWFpNYmpCa2MyTnZMMFpSVFVSd1pHWkpkSFozZDBObldVbExiMXBKZW1vd1JVRjNUWGNLVG5wRlZrMUNUVWRCTVZWRlEyaE5UV015Ykc1ak0xSjJZMjFWZFZwSFZqSk5ValIzU0VGWlJGWlJVVVJGZUZaNllWZGtlbVJIT1hsYVV6RndZbTVTYkFwamJURnNXa2RzYUdSSFZYZElhR05PVFdwWmVFMXFTVEpOUkdjd1RVUkJNbGRvWTA1TmFsbDRUV3BKTWsxRVp6Rk5SRUV5VjJwQlFVMUdhM2RGZDFsSUNrdHZXa2w2YWpCRFFWRlpTVXR2V2tsNmFqQkVRVkZqUkZGblFVVjFOSEV3TlVsR056SnBZaXRZYkZOVU9HdzBVRTF2WjJwalR6Y3hSM2Q0TVdzd2NqZ0tUV0ZRUVZaMUwwMWtMMVpyT1RoSVptTXZOMEZWYjJzNVZYQlZNM0JDSzB0amNWcDBaRFpEYTNJeWJEUXpiV2RHVTNGUFEwSmxOSGRuWjFoeFRVRTBSd3BCTVZWa1JIZEZRaTkzVVVWQmQwbElaMFJCVkVKblRsWklVMVZGUkVSQlMwSm5aM0pDWjBWR1FsRmpSRUY2UVdaQ1owNVdTRk5OUlVkRVFWZG5RbFJtQ2pBcmJsQldhVkZTYkhadGJ6SlBhMjlXWVV4SFRHaG9hMUI2UWpaQ1owNVdTRkpGUWtGbU9FVmpSRUoxYUcxNGIyUklVbmRqZW05MlRESmtjR1JIYURFS1dXazFhbUl5TUhaYU1td3dZMjFXYWxwWGJIZGtRemx1WVZoU2VWcFhUbXhoV0VJd1RIazFibUZZVW05a1YwbDJaREk1ZVdFeVduTmlNMlI2VEROT05RcGliVTExWlZjeGMxRkhUVEZOZWtVeVRWZE5NazFFVVhoTmFscHNUa1JPYWxsdFRUUk5lbXN4V21wak1VNUhTWHBOTWtsNlQxUlplVnB0VlRWT1YxbDNDazlSV1V0TGQxbENRa0ZIUkhaNlFVSkJVVkZ5WVVoU01HTklUVFpNZVRrd1lqSjBiR0pwTldoWk0xSndZakkxZWt4dFpIQmtSMmd4V1c1V2VscFlTbW9LWWpJMU1GcFhOVEJNYlU1MllsUkJWMEpuYjNKQ1owVkZRVmxQTDAxQlJVTkNRV2g2V1RKb2JGcElWbk5hVkVFeVFtZHZja0puUlVWQldVOHZUVUZGUkFwQ1EyY3hXbGRGTUU1SFVtbGFha0V3VDFSVk1scEVVVEJQUkZFeFRUSk9hazFIU214UFJFSnJUMGRhYkU5VVZYaFBSMUUxV1dwQmVrMUNNRWREYVhOSENrRlJVVUpuTnpoM1FWRlJSVVF3WkhCa1JrcHNXVEpXY0dOSVVXZFZNMngxV1hwQmJrSm5iM0pDWjBWRlFWbFBMMDFCUlVaQ1FteE9ZVmM1YjFsWGVHZ0taRWRzZG1Kck1IWlVWMngyWVVkR2MxbFlVbkJpTWpWT1RVSXdSME5wYzBkQlVWRkNaemM0ZDBGUldVVkVNMHBzV201TmRtRkhWbWhhU0UxMllsZEdjQXBpYWtFM1FtZHZja0puUlVWQldVOHZUVUZGU1VKRE1FMUxNbWd3WkVoQ2VrOXBPSFprUnpseVdsYzBkVmxYVGpCaFZ6bDFZM2sxYm1GWVVtOWtWMG94Q21NeVZubFpNamwxWkVkV2RXUkROV3BpTWpCM1prRlpTMHQzV1VKQ1FVZEVkbnBCUWtOUlVuVkVSM2h2WkVoU2QyTjZiM1pNTW1Sd1pFZG9NVmxwTldvS1lqSXdkbG95YkRCamJWWnFXbGRzZDJSRE9XNWhXRko1V2xkT2JHRllRakJNZVRWdVlWaFNiMlJYU1haa01qbDVZVEphYzJJelpIcE1NMDQxWW0xTmRRcGxWekZ6VVVkTk1VMTZSVEpOVjAweVRVUlJlRTFxV214T1JFNXFXVzFOTkUxNmF6RmFhbU14VGtkSmVrMHlTWHBQVkZsNVdtMVZOVTVYV1hkUFFWbExDa3QzV1VKQ1FVZEVkbnBCUWtOblVYRkVRMmhxVGxSTmVFNXFSbXBPYWtFd1RWUkpNbHBVVVhwWk1rcHFUMFJOTlU1WFdUTk9WRkpwVFhwT2FVMTZheklLVFcxYWJFOVVWbTFOUWpCSFEybHpSMEZSVVVKbk56aDNRVkZ6UlVSM2QwNWFNbXd3WVVoV2FVeFhhSFpqTTFKc1drUkJPRUpuYjNKQ1owVkZRVmxQTHdwTlFVVk5Ra00wVFV4SGFEQmtTRUo2VDJrNGRsb3liREJoU0ZacFRHMU9kbUpUT1U1aFZ6bHZXVmQ0YUdSSGJIWmlhekIyVkZkc2RtRkhSbk5aV0ZKd0NtSXlOVTVOUkdkSFEybHpSMEZSVVVKbk56aDNRVkV3UlV0bmQyOU9WMVpvVGtSU2ExbHRXWGRPUkdzeFRtMVJNRTVFWnpCT1ZFNXFXWHBDYVZwVVozY0tXa1JvYlZwVWF6Rk5WR2hyVDFkSmQwMTZRV1pDWjI5eVFtZEZSVUZaVHk5TlFVVlBRa0pGVFVRelNteGFiazEyWVVkV2FGcElUWFppVjBad1ltcEJZUXBDWjI5eVFtZEZSVUZaVHk5TlFVVlFRa0YzVFVOcVJURk5SRUV5VFVSUk5VMVVWWGRNZDFsTFMzZFpRa0pCUjBSMmVrRkNSVUZSYUVSQ09XOWtTRkozQ21ONmIzWk1NbVJ3WkVkb01WbHBOV3BpTWpCMlZGZHNkbUZIUm5OWldGSndZakkxVGsxQ1owZERhWE5IUVZGUlFtYzNPSGRCVWtWRlEyZDNTVTU2VVRVS1QxUmpNRTFVUVhkaVVWbExTM2RaUWtKQlIwUjJla0ZDUldkU1prUkdNVzlrU0ZKM1kzcHZka3d5WkhCa1IyZ3hXV2sxYW1JeU1IWlVWMngyWVVkR2N3cFpXRkp3WWpJMVRrd3dNWEJpTW1ob1lrZEdNR0ZYT1hWVVV6aDFXakpzTUdGSVZtbE1NMlIyWTIxMGJXSkhPVE5qZVRsdVlWaFNlVnBYVG14aFdFSXdDa3h1YkhSaVJVSjVXbGRhZWt3eWFHeFpWMUo2VERJeGFHRlhOSGRQUVZsTFMzZFpRa0pCUjBSMmVrRkNSWGRSY1VSRFp6RmFWMFV3VGtkU2FWcHFRVEFLVDFSVk1scEVVVEJQUkZFeFRUSk9hazFIU214UFJFSnJUMGRhYkU5VVZYaFBSMUUxV1dwQmVrMUNaMGREYVhOSFFWRlJRbWMzT0hkQlVsRkZRMmQzU1Fwak1rNXZXbGRTTVdKSFZYZFpRVmxMUzNkWlFrSkJSMFIyZWtGQ1JsRlNVMFJHUW05a1NGSjNZM3B2ZGt3eVpIQmtSMmd4V1drMWFtSXlNSFpVVjJ4MkNtRkhSbk5aV0ZKd1lqSTFUa3d3TVhCaU1taG9Za2RHTUdGWE9YVlVVemxvV1ROU2NHSXlOWHBNTTBveFltNU5kazVVUlRWTmFrMTNUbFJSTVU1cVJYWUtXVmhTTUZwWE1YZGtTRTEyVFZSQlYwSm5iM0pDWjBWRlFWbFBMMDFCUlZkQ1FXZE5RbTVDTVZsdGVIQlpla0pYUW1kdmNrSm5SVVZCV1U4dlRVRkZXUXBDUldkTlVtNUtiR05IT0RaVVYyeDJZVWRHYzFsWVVuQmlNalZPVVVSak1FOVVhek5PUkVWM1REQXhjR0l5YUdoaVIwWXdZVmM1ZFZSVlFYaE9WRUYzQ2s1cVFUQlBWRVV4VDI1S2JGcHFjSGxhVjFwNlRESm9iRmxYVW5wTU1qRm9ZVmMwZDJkWmIwZERhWE5IUVZGUlFqRnVhME5DUVVsRlprRlNOa0ZJWjBFS1pHZEVaRkJVUW5GNGMyTlNUVzFOV2tob2VWcGFlbU5EYjJ0d1pYVk9ORGh5Wml0SWFXNUxRVXg1Ym5WcVowRkJRV0ZMZUdka2J6ZEJRVUZGUVhkQ1NBcE5SVlZEU1ZGRVNXcFBNbVphUm1WNE1rbEdRVE5hTlc1MVZISkRLMFpoWmpkU1dGRmhRazVJVWk5ak5FdEVRV05UWjBsbldVTlhTbkI0TW5Sd01qWTNDbVZ5YlRWbVlXUnZWWE5xVFZOVVJqSTFRek5yUkVsU1V6QmpPVXRaVDJOM1EyZFpTVXR2V2tsNmFqQkZRWGROUkdGUlFYZGFaMGw0UVVwTlp5OXVUbm9LZDNCT1dFbHNSWHBsTUhsV1ZuaFphV2RUVkVKb09GQlVaRlp1TUdwelJrTkpTRUl6UlU0d1IwNXdkbWhDZVZSUmRURm1ValJNU3pkdVFVbDRRVTh3TkFvcmJqWjRkbFkzY0RkQmRpOVdiV05ZZUhKVFIwOXlWRmh5TVVWME4yUTNOMUE1VTJOUlEzTjZSbmxpZFdsaE4wY3JiRGRQY2tONVMweEdSbXc1WnowOUNpMHRMUzB0UlU1RUlFTkZVbFJKUmtsRFFWUkZMUzB0TFMwSyJ9XX19"
           }
         ],
         "timestampVerificationData": {
           "rfc3161Timestamps": [
             {
-              "signedTimestamp": "MIICyTADAgEAMIICwAYJKoZIhvcNAQcCoIICsTCCAq0CAQMxDTALBglghkgBZQMEAgEwgbcGCyqGSIb3DQEJEAEEoIGnBIGkMIGhAgEBBgkrBgEEAYO/MAIwMTANBglghkgBZQMEAgEFAAQgPpJYUAKLf/FPe4+o9bYq3Y+tgYWl6QOcWy7AiaN8GPgCFBJLtLLWlH3ESzpyvGuTLDecapkKGA8yMDI2MTIyMzA4NDgwN1owAwIBAaAypDAwLjEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MRUwEwYDVQQDEwxzaWdzdG9yZS10c2GgADGCAdswggHXAgEBMFEwOTEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MSAwHgYDVQQDExdzaWdzdG9yZS10c2Etc2VsZnNpZ25lZAIUOhNULwyQYe68wUMvy4qOiyojiwwwCwYJYIZIAWUDBAIBoIH8MBoGCSqGSIb3DQEJAzENBgsqhkiG9w0BCRABBDAcBgkqhkiG9w0BCQUxDxcNMjYxMjIzMDg0ODA3WjAvBgkqhkiG9w0BCQQxIgQgAZX7nQcwxquQsP0W8Hc5qCAiFZBd7DYuXq2zwPe9AOcwgY4GCyqGSIb3DQEJEAIvMX8wfTB7MHkEIIX5J7wHq2LKw7RDVsEO/IGyxog/2nq55thw2dE6zQW3MFUwPaQ7MDkxFTATBgNVBAoTDHNpZ3N0b3JlLmRldjEgMB4GA1UEAxMXc2lnc3RvcmUtdHNhLXNlbGZzaWduZWQCFDoTVC8MkGHuvMFDL8uKjosqI4sMMAoGCCqGSM49BAMCBGcwZQIxAOuDkJTTzEyuKiY0TOaBXk3BYTs/lYjc7WRwkzOSzWZyh5JNJWIUcvXbP4kl2RCdtAIwEjKdzUpPySzhMht+qVCGSKIcmdXkFqS+xrOFQsZcglZX1ok/KR1IwTnduUlvuH5R"
+              "signedTimestamp": "MIICyTADAgEAMIICwAYJKoZIhvcNAQcCoIICsTCCAq0CAQMxDTALBglghkgBZQMEAgEwgbcGCyqGSIb3DQEJEAEEoIGnBIGkMIGhAgEBBgkrBgEEAYO/MAIwMTANBglghkgBZQMEAgEFAAQgNBVWdmEV0dyOnAJ7xcy4NvFHR1DX4frXNvOLmR5uwPwCFCcOxEuhM9dBldwc/3fJ+j6RZ801GA8yMDI2MTIyNjA4NDAwN1owAwIBAaAypDAwLjEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MRUwEwYDVQQDEwxzaWdzdG9yZS10c2GgADGCAdswggHXAgEBMFEwOTEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MSAwHgYDVQQDExdzaWdzdG9yZS10c2Etc2VsZnNpZ25lZAIUOhNULwyQYe68wUMvy4qOiyojiwwwCwYJYIZIAWUDBAIBoIH8MBoGCSqGSIb3DQEJAzENBgsqhkiG9w0BCRABBDAcBgkqhkiG9w0BCQUxDxcNMjYxMjI2MDg0MDA3WjAvBgkqhkiG9w0BCQQxIgQgz09c1peWdUzqU4gwzck08/XFeKBIhY23di3yQANeAdkwgY4GCyqGSIb3DQEJEAIvMX8wfTB7MHkEIIX5J7wHq2LKw7RDVsEO/IGyxog/2nq55thw2dE6zQW3MFUwPaQ7MDkxFTATBgNVBAoTDHNpZ3N0b3JlLmRldjEgMB4GA1UEAxMXc2lnc3RvcmUtdHNhLXNlbGZzaWduZWQCFDoTVC8MkGHuvMFDL8uKjosqI4sMMAoGCCqGSM49BAMCBGcwZQIxAMCwZC9aCwanZV5yCOC5SADVqQDFf+CtumrUyZeOiZIkV3J4NzjSPzxWeRsgtyoRCQIwSNt6OtoWnLumV5ccahktEleM0pIKEKUW3VRGH12FqagQcMswemfi7REcay9lFyQW"
             }
           ]
         }
       },
       "dsseEnvelope": {
-        "payload": "eyJfdHlwZSI6Imh0dHBzOi8vaW4tdG90by5pby9TdGF0ZW1lbnQvdjEiLCJwcmVkaWNhdGUiOnsiY29udHJpYnV0b3JVc2VySWQiOjc0OTk3NDEwLCJnZW5lcmF0ZWRBdCI6IjIwMjYtMTItMjNUMDg6NDc6NTkuOTQ0WiIsImhlYWRTZXEiOjQsImluZGV4U2hhMjU2IjoiM2Q2NjYzNWNhMDk0MmUwM2M3M2E2NjBjYWE4OTBkMWVmMjQ2NjcwMzFmYjA0MjI2NmYwMGNmYzBjY2MzOGIxNCIsIm1hbmlmZXN0U2hhMjU2IjoiODZkOTQ1OGZkZGQ0NDRjY2EwM2ZlZTgzOWU2NGU3N2I3Yjk5ZmVmNGQwMWNmYTEwZWY0YTEzOWRkNWU0NTY2YSIsInByZXZIZWFkRGlnZXN0IjoiNzVjYjY1NDE4MWJmZjJhODI0OWQ4MzFlM2Q0NmZiM2M5NWUyMDA4NzAzMWE2MTBlMGFjYzEyMTNlMjFkZTgxOSIsInJlY29yZENvdW50IjoxNCwicmVjb3Jkc01lcmtsZVJvb3QiOiJiNzE3YjNmMTQ4MzFlMDBjNzNmZjdlYmJmNWU5MmM4MDg4MjVlN2IzZWVmN2ZkYjFhNjAzYjA4OTZhZjI1MDdkIiwidG9tYnN0b25lc1NoYTI1NiI6IjRmNTNjZGExOGMyYmFhMGMwMzU0YmI1ZjlhM2VjYmU1ZWQxMmFiNGQ4ZTExYmE4NzNjMmYxMTE2MTIwMmI5NDUifSwicHJlZGljYXRlVHlwZSI6Imh0dHBzOi8vZ2l0cmVjZWlwdC5vcmcvc2NoZW1hcy9sZWRnZXItaGVhZC92MC4xIiwic3ViamVjdCI6W3siZGlnZXN0Ijp7InNoYTI1NiI6ImI3MTdiM2YxNDgzMWUwMGM3M2ZmN2ViYmY1ZTkyYzgwODgyNWU3YjNlZWY3ZmRiMWE2MDNiMDg5NmFmMjUwN2QifSwibmFtZSI6ImdpdHJlY2VpcHQ6bGVkZ2VyOjc0OTk3NDEwIn1dfQ==",
+        "payload": "eyJfdHlwZSI6Imh0dHBzOi8vaW4tdG90by5pby9TdGF0ZW1lbnQvdjEiLCJwcmVkaWNhdGUiOnsiY29udHJpYnV0b3JVc2VySWQiOjc0OTk3NDEwLCJnZW5lcmF0ZWRBdCI6IjIwMjYtMTItMjZUMDg6NDA6MDIuMTEyWiIsImhlYWRTZXEiOjUsImluZGV4U2hhMjU2IjoiODNkYmQ5MzUyNjhhMzY0YWM3ZTVhMjY2MGQ1NzU0NzU3MzI1ZWI5Y2U5NWFhMmNkOGEwNTgyNWQ4MzVmOGZkOSIsIm1hbmlmZXN0U2hhMjU2IjoiYWI3MWM4OGRiYTYwM2UxMTJiYjhiOTFiNzkyYWM2ZDdmMmI3MjFmMDlhNTFjNjQyNGMyNzUyMmFjZWVmZWM0MSIsInByZXZIZWFkRGlnZXN0IjoiOWFhOWFkM2QzMTFlNGQ0ODI5M2FjYTVmNDY3NWM1ODk5ODhmM2I0ZjU1ODM0OTVjMjI3MDE5ODI3MDE1MWVjYyIsInJlY29yZENvdW50IjoxNiwicmVjb3Jkc01lcmtsZVJvb3QiOiJkYTVmNzY5ZjJjMTEzNzRlMjIyYjI2NWQ3YzBhN2RhNDZlYzJmNjBiZDMxNTM1ZmQxNjZlM2NlODg4MTYwMzEzIiwidG9tYnN0b25lc1NoYTI1NiI6IjRmNTNjZGExOGMyYmFhMGMwMzU0YmI1ZjlhM2VjYmU1ZWQxMmFiNGQ4ZTExYmE4NzNjMmYxMTE2MTIwMmI5NDUifSwicHJlZGljYXRlVHlwZSI6Imh0dHBzOi8vZ2l0cmVjZWlwdC5vcmcvc2NoZW1hcy9sZWRnZXItaGVhZC92MC4xIiwic3ViamVjdCI6W3siZGlnZXN0Ijp7InNoYTI1NiI6ImRhNWY3NjlmMmMxMTM3NGUyMjJiMjY1ZDdjMGE3ZGE0NmVjMmY2MGJkMzE1MzVmZDE2NmUzY2U4ODgxNjAzMTMifSwibmFtZSI6ImdpdHJlY2VpcHQ6bGVkZ2VyOjc0OTk3NDEwIn1dfQ==",
         "payloadType": "application/vnd.in-toto+json",
         "signatures": [
           {
-            "sig": "MEUCIQCwrUids8HXTbqIdwfXWDzvT6ukYxJv8uH93iCiDUh8BAIgZaUl4yY8x/E0dpdAzVUMgXg/+hYtUIz3cwjK2wg59aM="
+            "sig": "MEYCIQDjoHFQp4QMSo+IQBfMBpBaWCYZpbhxng3dDaTsl2U8ZwIhAJvl8fIJCrPGKJMM+wLhVBuVTGkNDWcHpMQIifkNSfZx"
           }
         ]
       }
@@ -80,7 +80,7 @@
   },
   "manifest": {
     "schema": "https://gitreceipt.org/manifest/v0.1",
-    "generatedAt": "2026-12-23T08:47:59.944Z",
+    "generatedAt": "2026-12-26T08:40:02.112Z",
     "attestationMode": "p1-attested",
     "contributor": {
       "userId": 74997410,
@@ -90,16 +90,16 @@
       "backfillCompleted": true,
       "backfillCursorYear": null,
       "backfillProgress": {
-        "discovered": 14,
-        "processed": 14
+        "discovered": 16,
+        "processed": 16
       },
-      "lastIncrementalCursor": "2026-12-23T08:47:59.944Z",
-      "lastHeartbeatAt": "2026-12-23T08:47:59.944Z",
-      "lastProbeAt": "2026-12-23T08:47:59.944Z"
+      "lastIncrementalCursor": "2026-12-26T08:40:02.112Z",
+      "lastHeartbeatAt": "2026-12-26T08:40:02.112Z",
+      "lastProbeAt": "2026-12-26T08:40:02.112Z"
     },
     "stats": {
-      "totalExternalMergedPRs": 14,
-      "attestedMergedPRs": 14,
+      "totalExternalMergedPRs": 16,
+      "attestedMergedPRs": 16,
       "retainedUnverifiedCount": 0,
       "uniqueExternalRepos": 5,
       "anchoredRecords": 0,
@@ -116,9 +116,9 @@
       "excludeSelfMerged": true,
       "blacklistedRepoIds": [],
       "showStats": false,
-      "shownCount": 14,
-      "collectedCount": 14,
-      "attestedCount": 14
+      "shownCount": 16,
+      "collectedCount": 16,
+      "attestedCount": 16
     },
     "policyVersion": "2026.12"
   },
@@ -199,6 +199,31 @@
       "recordPath": "ledger/records/PR_kwDOKMOiQ88AAAABX2a_DA.json"
     },
     {
+      "recordId": "PR_kwDOKMOiQ88AAAABX4VY5g",
+      "repoFullName": "pur1fying/blue_archive_auto_script",
+      "repoId": 683909699,
+      "repoCreatedAt": "2023-08-28T03:31:34Z",
+      "isFork": false,
+      "starsAtCapture": 1564,
+      "primaryLanguage": "Python",
+      "prNumber": 668,
+      "title": "feat(total-assault): 补齐国际服繁中/韩文总力战模板，修复英文素材及国际服 UI 偏移",
+      "state": "MERGED",
+      "createdAt": "2026-12-17T23:31:49Z",
+      "mergedAt": "2026-12-25T17:02:35Z",
+      "additions": 35,
+      "deletions": 25,
+      "authorAssociation": "CONTRIBUTOR",
+      "selfMerged": false,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOKMOiQ88AAAABX4VY5g.json"
+    },
+    {
       "recordId": "PR_kwDOKMOiQ88AAAABX8KnIg",
       "repoFullName": "pur1fying/blue_archive_auto_script",
       "repoId": 683909699,
@@ -247,6 +272,31 @@
       "upstreamStatus": "alive",
       "upstreamDetail": "ok",
       "recordPath": "ledger/records/PR_kwDOKMOiQ88AAAABYOA1TA.json"
+    },
+    {
+      "recordId": "PR_kwDOKMOiQ88AAAABYTHHLw",
+      "repoFullName": "pur1fying/blue_archive_auto_script",
+      "repoId": 683909699,
+      "repoCreatedAt": "2023-08-28T03:31:34Z",
+      "isFork": false,
+      "starsAtCapture": 1564,
+      "primaryLanguage": "Python",
+      "prNumber": 678,
+      "title": "perf(macos): 消除 scrcpy 与 macOS SHM 的 1ms 忙等轮询，并更新 macOS 安装文档",
+      "state": "MERGED",
+      "createdAt": "2026-12-19T16:26:56Z",
+      "mergedAt": "2026-12-25T16:52:30Z",
+      "additions": 319,
+      "deletions": 96,
+      "authorAssociation": "CONTRIBUTOR",
+      "selfMerged": false,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOKMOiQ88AAAABYTHHLw.json"
     },
     {
       "recordId": "PR_kwDOQF1KNc8AAAABX2UXgQ",
@@ -491,12 +541,20 @@
         "leafDigest": "ae1dcfe30c26f7b426d139025d0a3f0ec6d600a3f9bccea5a883a8bc9d2459e5"
       },
       {
+        "recordId": "PR_kwDOKMOiQ88AAAABX4VY5g",
+        "leafDigest": "6b594bd6ed7d0a5d366528f7e845dcb01413453245c5f3f756511d22435f4879"
+      },
+      {
         "recordId": "PR_kwDOKMOiQ88AAAABX8KnIg",
         "leafDigest": "2dd9df1ed0886f3a802120de3cc1315626b87a3e5a09c68253116d10d9d0a447"
       },
       {
         "recordId": "PR_kwDOKMOiQ88AAAABYOA1TA",
         "leafDigest": "db7368edc9a7caa143357d4c64a639880d07e755decf09a5b94dd762c66b0cca"
+      },
+      {
+        "recordId": "PR_kwDOKMOiQ88AAAABYTHHLw",
+        "leafDigest": "d04f0e808c24355e60ffde4aa26be0b9e8e172294934a5d34de46860ceadae71"
       },
       {
         "recordId": "PR_kwDOQF1KNc8AAAABX2UXgQ",
@@ -801,6 +859,93 @@
       }
     },
     {
+      "schema": "https://gitreceipt.org/envelope/v0.1",
+      "recordId": "PR_kwDOKMOiQ88AAAABX4VY5g",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOKMOiQ88AAAABX4VY5g",
+            "digest": {
+              "sha256": "679176f4ec92f9b5748d623b605e112f4f43ba3497ef2bacace2ebb43ac67295",
+              "sha384": "b9ad1c41f6ede9520535835347dd3e2cb4be3bbc1c17991892f068a092592022efe18dc471b09e5296478d3a2ec2b4f7",
+              "sha3_256": "4c5bec046847f6ab20a893393eeae6875fbb1fc264789aa3e50583e3287c9fa7"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.org/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-26T08:40:02.112Z",
+          "captureMode": "incremental",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@c53161c604126e43cbc8395f754b33b3962fe95f",
+            "workflowSha": "c53161c604126e43cbc8395f754b33b3962fe95f",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 74997410,
+            "loginAtCapture": "MiohalationM",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 683909699,
+            "nodeId": "R_kgDOKMOiQw",
+            "fullNameAtCapture": "pur1fying/blue_archive_auto_script",
+            "ownerId": 139786997,
+            "ownerType": "User",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2023-08-28T03:31:34Z",
+            "starsAtCapture": 1564,
+            "primaryLanguage": "Python",
+            "licenseSpdx": "GPL-3.0"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOKMOiQ88AAAABX4VY5g",
+            "number": 668,
+            "title": "feat(total-assault): 补齐国际服繁中/韩文总力战模板，修复英文素材及国际服 UI 偏移",
+            "state": "MERGED",
+            "createdAt": "2026-12-17T23:31:49Z",
+            "mergedAt": "2026-12-25T17:02:35Z",
+            "closedAt": "2026-12-25T17:02:35Z",
+            "baseRefName": "master",
+            "headCommitSha": "e3c5922a7f6f4c3b7ba8e5e59c5a5c2fefbec77d",
+            "mergeCommitSha": "62d05d4bd409dd46624236fe7d9b02e4ffd656ff",
+            "gitObjects": {
+              "mergeCommitTreeSha": "c14a7148161cd9d69cb105486a7e3770f1813fb8",
+              "mergeCommitParentShas": [
+                "2de63ea4a3f5836f648c74937d8a370e8a3b2e78"
+              ]
+            },
+            "mergedBy": {
+              "userId": 54705837,
+              "loginAtCapture": "Kiramei"
+            },
+            "authorAssociation": "CONTRIBUTOR",
+            "additions": 35,
+            "deletions": 25,
+            "changedFiles": 28,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 11694
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-26T08:40:02.112Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "pur1fying/blue_archive_auto_script"
+      }
+    },
+    {
       "schema": "https://gitreceipt.dev/envelope/v0.1",
       "recordId": "PR_kwDOKMOiQ88AAAABX8KnIg",
       "revision": 1,
@@ -969,6 +1114,94 @@
       "temporalAnchors": [],
       "latestObservation": {
         "checkedAt": "2026-12-23T08:47:59.944Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "pur1fying/blue_archive_auto_script"
+      }
+    },
+    {
+      "schema": "https://gitreceipt.org/envelope/v0.1",
+      "recordId": "PR_kwDOKMOiQ88AAAABYTHHLw",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOKMOiQ88AAAABYTHHLw",
+            "digest": {
+              "sha256": "d67c75c5199cbecddf77aa84aea3989731d74f78660539f902de4ebd20e8722f",
+              "sha384": "e14fb700aa5c76b44e5344ac6c49a99a659a1b104bcaf04e03d5f59b80c5f7b2e140b19191f53a5faf3ea601c8aa4812",
+              "sha3_256": "7f495f09cc76a573fadef35573b4d11a7ae693b152a599d232c8fd14562d64f2"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.org/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-26T08:40:02.112Z",
+          "captureMode": "incremental",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@c53161c604126e43cbc8395f754b33b3962fe95f",
+            "workflowSha": "c53161c604126e43cbc8395f754b33b3962fe95f",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 74997410,
+            "loginAtCapture": "MiohalationM",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 683909699,
+            "nodeId": "R_kgDOKMOiQw",
+            "fullNameAtCapture": "pur1fying/blue_archive_auto_script",
+            "ownerId": 139786997,
+            "ownerType": "User",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2023-08-28T03:31:34Z",
+            "starsAtCapture": 1564,
+            "primaryLanguage": "Python",
+            "licenseSpdx": "GPL-3.0"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOKMOiQ88AAAABYTHHLw",
+            "number": 678,
+            "title": "perf(macos): 消除 scrcpy 与 macOS SHM 的 1ms 忙等轮询，并更新 macOS 安装文档",
+            "state": "MERGED",
+            "createdAt": "2026-12-19T16:26:56Z",
+            "mergedAt": "2026-12-25T16:52:30Z",
+            "closedAt": "2026-12-25T16:52:30Z",
+            "baseRefName": "master",
+            "headCommitSha": "09d64777e92f7e634374d8544777b26ed22bcee1",
+            "mergeCommitSha": "2de63ea4a3f5836f648c74937d8a370e8a3b2e78",
+            "gitObjects": {
+              "mergeCommitTreeSha": "26b38e59d86bd0556a11755a7b2e0438d306f61a",
+              "mergeCommitParentShas": [
+                "de96b603c98ccea33fc4fc3ecfe9ee94c9adb76e",
+                "09d64777e92f7e634374d8544777b26ed22bcee1"
+              ]
+            },
+            "mergedBy": {
+              "userId": 54705837,
+              "loginAtCapture": "Kiramei"
+            },
+            "authorAssociation": "CONTRIBUTOR",
+            "additions": 319,
+            "deletions": 96,
+            "changedFiles": 10,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 44357
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-26T08:40:02.112Z",
         "upstreamStatus": "alive",
         "upstreamDetail": "ok",
         "goneDetectedAt": null,
@@ -1789,6 +2022,13 @@
         "otsBase64": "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",
         "status": "confirmed",
         "bitcoinBlockHeight": 981293
+      },
+      {
+        "headSeq": 5,
+        "headDigest": "7e4ce9a4458e664e11fd060d553fa372662fb7ef9a687e1d1279e50824799911",
+        "otsBase64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIfkzppEWOZk4R/QYNVT+jcmYvt++aaH4dEnnlCCR5mRH/8BAIR4s+yh63SmJsIku8pFkOCPEgkYov4qN2Jb/d+76aMsytxe4iDT30Yhgzqgj5MP2dk4cI8SDYpyVIGWh3QjfS3HXJr5cI0g8kWq0Lx5CBDgio3IRkwwjxBGsvfWfwCKxJL3XSXsmfAIPf4w0u+QyOIyJodHRwczovL2J0Yy5jYWxlbmRhci5jYXRhbGxheHkuY29t//AQcog291MqXFCluRDk3N2WlAjxIDrrvntXhi7BwKiHhE5pkPV8MGgIm0eqr/bhayilN54kCPEgqXr7gHgijG8AHd0ESdtoeqgIF7TCMmtpsLVsshiXZtII8CCLe6Q3bqgeb5UJlVcSMY6vpwr026uhgIcRGnH7Ah0JgQjxBGsvfWjwCNU/Eu16nf5vAIPf4w0u+QyOKShodHRwczovL2Zpbm5leS5jYWxlbmRhci5ldGVybml0eXdhbGwuY29t8AixAq9EBAKHVgjwIDippYaL0odT/W6MmcqfSY7UBfRg6ZDfe89VmcnaqnGZCPAQ6DEu3A+rRM7R++x98YN62QjwIDgjgjPnOBb0XqM6zxNLHjfCur//Mim3gWgXEB5wEbGCCPAgQWaZg7NLaGebXnj3pZY8K7HrFMK5sVvci/55e0G52CoI8CAg+jF+yQIh5z6XhUMXG8N57eyw+JZ87KqpOJOPKlIX7AjxBGsvfWjwCKb+hDGbU5PcAIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmc=",
+        "status": "pending",
+        "bitcoinBlockHeight": null
       }
     ],
     "headers": [
@@ -1871,11 +2111,25 @@
       "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrJLJDCRC1aQ7uu5UhlAAAa/8QABxrrouB6wr+4IDvElQEcEtO\nc4OBhGk2/pe7BUtnQ8DbwgV0a6zU2XgaY0awS1JWFP0smWe65DxgMQ2IInhPZvc9\niYQ4eM6pJPqtVvrGf4jedzqlX8Sw1wijAIsdBdIZHHwiI7UFt3se20ZfrS1vYoaD\nfxlKjurRfuer2u4A3Ta0qazFj3fGX5UuCZHblJAo33B7HAJcOkGD3QANQRPRYwTt\naE7dUvV7ZGckjiE9eIk8KpfQSsrhHLISpKi8Co/XT76EM2Q5fdGDJvO+TJSk0+36\np1bdVm7MsiKKsKTBHZNS6f8U0xJGfNszytEZovAARe1ncH8SXX/uBpD/0NdnAA0f\n5+jcUKuzGCa/pW3wPNcRRyxFIZZ8RniTxgAc9Fqf28lOzSFSulQSc+almT/5Nhjk\nRvU/i/uZ23KU2ZSVVE5CnXzEH9phMfzxnFWXcDzm4q7FoFPltAq2vt4a1faI+dzv\npwOXuKCi2CS13nnQSjJUrHVObgR6ERQqQhiEG6ZmrfHvBZGu4eiHHxv6X5Qt7vzJ\nUoyIBGoWh3sOZV1LDgCQJeJ2wLLi8f8zQdXtiIxS0x3o4MSuSUk+dGtQTiIo7fV6\nh2AfK61rMYI2BcxvJ8a4ENDOtUOd969PHO3cMrKQL32oHFCeTRmu/XlUXyMHFCwa\n5T63x+siPd+VpiwAayKP\n=gBO5\n-----END PGP SIGNATURE-----\n"
     },
     {
+      "schema": "https://gitreceipt.org/origin-receipt/v0.2",
+      "recordId": "PR_kwDOKMOiQ88AAAABX4VY5g",
+      "commitSha": "62d05d4bd409dd46624236fe7d9b02e4ffd656ff",
+      "payload": "tree c14a7148161cd9d69cb105486a7e3770f1813fb8\nparent 2de63ea4a3f5836f648c74937d8a370e8a3b2e78\nauthor Miohalation <74997410+MiohalationM@users.noreply.github.com> 1798218154 +0800\ncommitter GitHub <noreply@github.com> 1798218154 +0800\n\nfeat(total-assault): add Global zh-tw/ko-kr templates, fix en-us assets and Global UI offsets (#668)",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrLqGqCRC1aQ7uu5UhlAAAlowQAHfZR6gf72uwbcawcrtkRocH\nOCPgcHok7V3DABvsMxAGVBwNac+O+Mpoj77AYyEdl1lnDznFkNFkMtpSKXm5D/JE\nVbHXklooaGYR80TuhcvbvMso/rhbrR+Cx8f9E1XWD5fhPoJ5tlTAfNl5ZAad1x38\nmME/09WK7YtBSnfgy31QEg2GYzh9sHFUAHE1SEJgI69Aitq9ew7un3OEArE7pUay\nHJvZ0dQtGK7+4Nw6UECEHHnFvSTEaL5rZitPK09Yl+yXdIHP5XARhMhtwihutZAL\neh6Pw2QBr2akE4pw7kcX5FJ/PTbn1gAY6Q3PHrf5sMvJfDP3MQ4gnl4SpZVD5GSP\nBuzgMC5Efb6+BTUFBfW88yC+KvHpFSnQACWmyHv8JI3z2s58x3IjHkrT9p70ocUB\n50T/2rFNMJF3OpPHwH6I1NvVX/rGy85rSAZU8hAI5umhSvswsIMgua2VfI9/+Pnu\ns5VBSYXlUAfPSvGSIqwvT1k+thOIIxQmuTZuvsBSqLy02MFgEHqZptZQkXyUnYw+\ngiXp3S+eLtQacUlpWUpXqqCehA96bGMeLWtO7lLyicSlpJqBBBfzoKlrYsxXsFG2\nCfZEJcz1XFKUZGk9ERAVxGuT00IqMWW8OR75D4fXPebxSNrSTVAr4eAIBD/lc3GB\ngv29Oyem3I2qblLsAAPk\n=4Zlo\n-----END PGP SIGNATURE-----\n"
+    },
+    {
       "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
       "recordId": "PR_kwDOKMOiQ88AAAABX8KnIg",
       "commitSha": "53b98b7546013c86fdc7ee5550f6430f44e1b33f",
       "payload": "tree b924969c2fc6f7216b46b4b65b3f96cb39484fa1\nparent ed9a7ffb2909cf46cf1b721a6ae087f08a43ffd2\nauthor Miohalation <74997410+MiohalationM@users.noreply.github.com> 1797574089 +0800\ncommitter GitHub <noreply@github.com> 1797574089 +0800\n\nfix(service): CORS 默认放行打包版 Tauri 的 tauri://localhost 来源 (#671)",
       "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrJM3JCRC1aQ7uu5UhlAAA8fAQAJhwmQzRcyFokq42/a00YYHG\njigA05y7TxxjDJgkPH+itZp87qBCJv6lBxhgSMBXrNKPOo+RCUhAeasAqg8AxBoj\nG0tifGo8ohf8HSkVIYTc2BAh0EfbY7P6IX4peTVICLxo8uBn1MdJX6sH/s0MTgY4\nehRplR9dn/mp6Oxzu9jKwYHF2gqwpSdI8p033qoBgNSeD9YtWqlIYKNftHWOcnk6\nqTMlWMzVP+TLRJUSfJWKEWsjIbkySvkpT5sMr+O1Glwada9msLS2apET3T71EEcS\ndV35AdWWjkVqRrlkg54SZLMKwuWNGPMUXLC3aihIL1pK9AdZpp2UWhMi3tyBJ0na\n5nMTaG9KVwj3pKv05O6BwWAKE1iysimT2pfbyucBQqhJCneUfVH9G1nFkj3KH88C\nFsf1b3O6RT4zfN1ZruHKCH3uFOGALYg36Gc3rw5ckUSo6nw+CXwOtxl5b8rE+1cO\nbh9x+oisH/Bmw+PqZR+oa20R1i8vnq2e6mhV5l11y0uEKyAOTF6mnirjgNc1lMZO\nTv6xDA0jFSgnPmXXE8Pd4taeLgQOksT8eaeo0C/UnQ1va+Qs5qotUS3O0gkuUcyE\ntTQuYLr0XeaBqX+Pgt9cS4FZMsyOEbO1bIEbvxbpxIE/ukuX+jY6uYJHTDm24UNa\nolr+wOJ/IsS24l2hIEEE\n=orBe\n-----END PGP SIGNATURE-----\n"
+    },
+    {
+      "schema": "https://gitreceipt.org/origin-receipt/v0.2",
+      "recordId": "PR_kwDOKMOiQ88AAAABYTHHLw",
+      "commitSha": "2de63ea4a3f5836f648c74937d8a370e8a3b2e78",
+      "payload": "tree 26b38e59d86bd0556a11755a7b2e0438d306f61a\nparent de96b603c98ccea33fc4fc3ecfe9ee94c9adb76e\nparent 09d64777e92f7e634374d8544777b26ed22bcee1\nauthor キラメイ <1710623513@qq.com> 1798217550 +0800\ncommitter GitHub <noreply@github.com> 1798217550 +0800\n\nMerge pull request #678 from MiohalationM/feat/macos-scrcpy-shm-and-docs\n\nperf(macos): 消除 scrcpy 与 macOS SHM 的 1ms 忙等轮询，并更新 macOS 安装文档",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrLp9OCRC1aQ7uu5UhlAAAwfEQAINPWuK9h5xpBV2VLGQrAWYI\npvE418GtGU2XHR1kT7NJ7dppMWWyghFyqp5ISu3Qw10XPCYLybBirxyoSBd3vNV6\n1Dpul3mlVRsYhvWgkCH4hyGOhMkglkUsQJP0wI1/KcKr6Upb+4Ulc8F70KLJ99o5\nLqvnVXgfNIE21AyFu6Y8TUf98ec3i3RdseeADUr1jwahBNbe628t3sAhiZTlCn1b\nPxgul5Bn3KF61+cDH/CrCr7QjXoCHMrYVTrYIwhlORPGidM6mx0tM7Gr03DawH+o\nKsQEDYg4zbOidT0dKzjIC5Nh5ztDvTDICQnPNfn56uoiXb1lnc2BbZE3ii5RgYOl\nuqMEhR1vcv0Usrtsjd5+Eng4nFEeRB+WsFVCUfHIaerhpt/RQOuKmuen6T35d44k\nm4ajZj2FsKqNgtozJArqf3rHT5UcCN4tTHos0eYrkNgbvHYUCUqazJXKVsafMETo\nRfF/FHOjxR88p8jJ66M/5KT7dFgIQ4+pwMGJQDLD0l5V3ziuKnoh0acHkUHRcP0i\n7Nor9O8u2DCilXuXvurlAL439/u99IXJmUVzkzCQjlLsdrJhpyi6i4oYwfhsGpXG\nA4Sf/8FhXbm/uiOG6fE0ZOWyn1Vl3AyRxcW6zccgWdnAaprg0EWc2E+YWzGh1ClM\nBRF//Sj+JiWnoS7WNkPf\n=mvHV\n-----END PGP SIGNATURE-----\n"
     },
     {
       "schema": "https://gitreceipt.dev/origin-receipt/v0.2",

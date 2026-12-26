@@ -1,0 +1,7 @@
+{
+  "schema": "https://gitreceipt.org/origin-receipt/v0.2",
+  "recordId": "PR_kwDOKMOiQ88AAAABX4VY5g",
+  "commitSha": "62d05d4bd409dd46624236fe7d9b02e4ffd656ff",
+  "payload": "tree c14a7148161cd9d69cb105486a7e3770f1813fb8\nparent 2de63ea4a3f5836f648c74937d8a370e8a3b2e78\nauthor Miohalation <74997410+MiohalationM@users.noreply.github.com> 1798218154 +0800\ncommitter GitHub <noreply@github.com> 1798218154 +0800\n\nfeat(total-assault): add Global zh-tw/ko-kr templates, fix en-us assets and Global UI offsets (#668)",
+  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrLqGqCRC1aQ7uu5UhlAAAlowQAHfZR6gf72uwbcawcrtkRocH\nOCPgcHok7V3DABvsMxAGVBwNac+O+Mpoj77AYyEdl1lnDznFkNFkMtpSKXm5D/JE\nVbHXklooaGYR80TuhcvbvMso/rhbrR+Cx8f9E1XWD5fhPoJ5tlTAfNl5ZAad1x38\nmME/09WK7YtBSnfgy31QEg2GYzh9sHFUAHE1SEJgI69Aitq9ew7un3OEArE7pUay\nHJvZ0dQtGK7+4Nw6UECEHHnFvSTEaL5rZitPK09Yl+yXdIHP5XARhMhtwihutZAL\neh6Pw2QBr2akE4pw7kcX5FJ/PTbn1gAY6Q3PHrf5sMvJfDP3MQ4gnl4SpZVD5GSP\nBuzgMC5Efb6+BTUFBfW88yC+KvHpFSnQACWmyHv8JI3z2s58x3IjHkrT9p70ocUB\n50T/2rFNMJF3OpPHwH6I1NvVX/rGy85rSAZU8hAI5umhSvswsIMgua2VfI9/+Pnu\ns5VBSYXlUAfPSvGSIqwvT1k+thOIIxQmuTZuvsBSqLy02MFgEHqZptZQkXyUnYw+\ngiXp3S+eLtQacUlpWUpXqqCehA96bGMeLWtO7lLyicSlpJqBBBfzoKlrYsxXsFG2\nCfZEJcz1XFKUZGk9ERAVxGuT00IqMWW8OR75D4fXPebxSNrSTVAr4eAIBD/lc3GB\ngv29Oyem3I2qblLsAAPk\n=4Zlo\n-----END PGP SIGNATURE-----\n"
+}

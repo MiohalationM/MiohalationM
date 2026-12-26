@@ -1,0 +1,87 @@
+{
+  "schema": "https://gitreceipt.org/envelope/v0.1",
+  "recordId": "PR_kwDOKMOiQ88AAAABX4VY5g",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOKMOiQ88AAAABX4VY5g",
+        "digest": {
+          "sha256": "679176f4ec92f9b5748d623b605e112f4f43ba3497ef2bacace2ebb43ac67295",
+          "sha384": "b9ad1c41f6ede9520535835347dd3e2cb4be3bbc1c17991892f068a092592022efe18dc471b09e5296478d3a2ec2b4f7",
+          "sha3_256": "4c5bec046847f6ab20a893393eeae6875fbb1fc264789aa3e50583e3287c9fa7"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.org/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-26T08:40:02.112Z",
+      "captureMode": "incremental",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@c53161c604126e43cbc8395f754b33b3962fe95f",
+        "workflowSha": "c53161c604126e43cbc8395f754b33b3962fe95f",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 74997410,
+        "loginAtCapture": "MiohalationM",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 683909699,
+        "nodeId": "R_kgDOKMOiQw",
+        "fullNameAtCapture": "pur1fying/blue_archive_auto_script",
+        "ownerId": 139786997,
+        "ownerType": "User",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2023-08-28T03:31:34Z",
+        "starsAtCapture": 1564,
+        "primaryLanguage": "Python",
+        "licenseSpdx": "GPL-3.0"
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOKMOiQ88AAAABX4VY5g",
+        "number": 668,
+        "title": "feat(total-assault): 补齐国际服繁中/韩文总力战模板，修复英文素材及国际服 UI 偏移",
+        "state": "MERGED",
+        "createdAt": "2026-12-17T23:31:49Z",
+        "mergedAt": "2026-12-25T17:02:35Z",
+        "closedAt": "2026-12-25T17:02:35Z",
+        "baseRefName": "master",
+        "headCommitSha": "e3c5922a7f6f4c3b7ba8e5e59c5a5c2fefbec77d",
+        "mergeCommitSha": "62d05d4bd409dd46624236fe7d9b02e4ffd656ff",
+        "gitObjects": {
+          "mergeCommitTreeSha": "c14a7148161cd9d69cb105486a7e3770f1813fb8",
+          "mergeCommitParentShas": [
+            "2de63ea4a3f5836f648c74937d8a370e8a3b2e78"
+          ]
+        },
+        "mergedBy": {
+          "userId": 54705837,
+          "loginAtCapture": "Kiramei"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "additions": 35,
+        "deletions": 25,
+        "changedFiles": 28,
+        "diffStatus": "hashed",
+        "diffSizeBytes": 11694
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-26T08:40:02.112Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "pur1fying/blue_archive_auto_script"
+  }
+}
