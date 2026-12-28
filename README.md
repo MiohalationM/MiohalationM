@@ -10,7 +10,7 @@
     &nbsp;&nbsp;大家都好可爱嗼，诺彭想和大家一起玩嗼。
   </p>
   <p>
-    <sub>📬 联系 / 开发交流 / 协助适配：<a href="mailto:hi@miohalation.com">hi@miohalation.com</a></sub>
+    <sub>📬 联系：<a href="mailto:hi@miohalation.com">hi@miohalation.com</a></sub>
   </p>
 </div>
 
