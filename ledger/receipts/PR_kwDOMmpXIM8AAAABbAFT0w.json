@@ -1,0 +1,7 @@
+{
+  "schema": "https://gitreceipt.org/origin-receipt/v0.2",
+  "recordId": "PR_kwDOMmpXIM8AAAABbAFT0w",
+  "commitSha": "eb323b1a3cf3ad6e14474842b8fdab4bc6049336",
+  "payload": "tree 5b41b38f8f6470eb2f35aaec923128e7f93c3c88\nparent bf51b9e63c5f74831a61228fe8760adc8e86f731\nauthor Miohalation <74997410+MiohalationM@users.noreply.github.com> 1798507319 +0800\ncommitter GitHub <noreply@github.com> 1798507319 +0800\n\nfix(player): null check for video controller (#3875)",
+  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrMws3CRC1aQ7uu5UhlAAAI2QQACv5TltZEm1ae2AmLllSkJsK\nMnhMraxqJY8khAjzE4PhQwdLI0sHDhGF27pcYDK4YF7g/g/GoAecMqKni8iGATJs\nPZroY0PnP71fJtKytjLK4fx9eILNtKWEnLST3RBjCk8jmIjd7bN3esoKXr37JMF9\nBLPGTxvw864Lrp7g00zcFYIyejIkH5kzqJf9KZ/VX5ympE5lJaiV0qBLapU80JW3\nj7qVBvpuhmMJNEf1onGRboi0q+yyDq824YinIkI7Eg/Bp+jqdfHN1RS0Wkqs8wAz\nyF0PxOrKifTxtgGcYYjz9Y1gMg6ECDBVXFx0S//Cab8/rYib2J+GYiKRhTKfsxmC\nqNX7IbJl4E9iPBytslaYyY4zAJYV18eD8jN902QlHdSD34LRWMms11m79CAjxWPp\nDThpqcWKPmyqIO5p+dG7Gfzpk9duZRoN7px9qRt3L3+D2MHXXAu4oF4k2iIIHzF1\n3vbvHThBoCiCVBXugfaWdTnc6lopEFpi6UCFMdUdZn2K13qbZzKj2LxLS0QNCwuo\n6MGurj2GyiioSJzGaGMAh036LghcxmQO4nQ47Knsf/tZcqVUvb/fw03tpvfvkWIs\nScYKVvHC4QQy7yeKYNz6bKCQVJ2eN7aVPzqaavlVOh3dNdfV1Lia4DrUfoVxcSn4\nKay4/NVwutz1CJTJZsXS\n=mkLT\n-----END PGP SIGNATURE-----\n"
+}
