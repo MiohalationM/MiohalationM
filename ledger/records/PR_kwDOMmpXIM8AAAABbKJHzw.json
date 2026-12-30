@@ -1,0 +1,87 @@
+{
+  "schema": "https://gitreceipt.org/envelope/v0.1",
+  "recordId": "PR_kwDOMmpXIM8AAAABbKJHzw",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOMmpXIM8AAAABbKJHzw",
+        "digest": {
+          "sha256": "8cf876c54b669ea8b7a0b5417c0caad0ebeae5fd26a96d753f4cf3446cb594e2",
+          "sha384": "05a5cd74df9742022df1a701553b0b5cd8828ca1708a6c1587675da4fe197b66730ec6672673201bb4b5f52722d8261f",
+          "sha3_256": "fbbb0ba5f6028599e8a2ef8a17a5137c5e081a2783bd78f6469ceb9d2a432931"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.org/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-30T09:21:27.636Z",
+      "captureMode": "incremental",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@c53161c604126e43cbc8395f754b33b3962fe95f",
+        "workflowSha": "c53161c604126e43cbc8395f754b33b3962fe95f",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 74997410,
+        "loginAtCapture": "MiohalationM",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 845829920,
+        "nodeId": "R_kgDOMmpXIA",
+        "fullNameAtCapture": "bggRGjQaUbCoE/PiliPlus",
+        "ownerId": 114972867,
+        "ownerType": "User",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2024-08-22T02:24:56Z",
+        "starsAtCapture": 22944,
+        "primaryLanguage": "Dart",
+        "licenseSpdx": "GPL-3.0"
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOMmpXIM8AAAABbKJHzw",
+        "number": 3889,
+        "title": "fix(wbi): 修复应用跨天运行时仍复用前一天的 WBI key",
+        "state": "MERGED",
+        "createdAt": "2026-12-29T09:57:41Z",
+        "mergedAt": "2026-12-29T11:11:54Z",
+        "closedAt": "2026-12-29T11:11:54Z",
+        "baseRefName": "main",
+        "headCommitSha": "19e4b07022d2d4195297ef114f4cb38c54e4e531",
+        "mergeCommitSha": "8783e7b90db9c0b2c3863c8913168dfecddd878f",
+        "gitObjects": {
+          "mergeCommitTreeSha": "c6ed16f95da6cfdf600fd771f97842091c68ef7c",
+          "mergeCommitParentShas": [
+            "4c1647462281d4885cefd5231c665b8637dfc86d"
+          ]
+        },
+        "mergedBy": {
+          "userId": 114972867,
+          "loginAtCapture": "bggRGjQaUbCoE"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "additions": 71,
+        "deletions": 6,
+        "changedFiles": 2,
+        "diffStatus": "hashed",
+        "diffSizeBytes": 3269
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-30T09:21:27.636Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "bggRGjQaUbCoE/PiliPlus"
+  }
+}

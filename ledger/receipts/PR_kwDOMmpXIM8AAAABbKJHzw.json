@@ -1,0 +1,7 @@
+{
+  "schema": "https://gitreceipt.org/origin-receipt/v0.2",
+  "recordId": "PR_kwDOMmpXIM8AAAABbKJHzw",
+  "commitSha": "8783e7b90db9c0b2c3863c8913168dfecddd878f",
+  "payload": "tree c6ed16f95da6cfdf600fd771f97842091c68ef7c\nparent 4c1647462281d4885cefd5231c665b8637dfc86d\nauthor Miohalation <74997410+MiohalationM@users.noreply.github.com> 1798542713 +0800\ncommitter GitHub <noreply@github.com> 1798542713 +0800\n\nfix(wbi): prevent using stale WBI key (#3889)",
+  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrM5V5CRC1aQ7uu5UhlAAA1vQQAB9KUZpSJlr4V0F6hgnOIZlk\n8ojqLdkn4CQSdcxyAkvISvv5+WvJg2OQMl+v1AeFZMzEkSDMRQw8uPtK9Uj0v6Xv\noWqZiJZewWl5a9ZYjmrKzdw/1CvR4ylaHnaeplUivs5aXFSFrmvN1IjNLclquNvp\nZwPkLMXw1b4f8idkeCLfxWj3xZf5gAo/yEhzOVoO5eHjv9/AP7PqM9yW1VXU57Xt\nYvOgzEP7W4U4LKv/w4UchZSROxCN31EAULKFiw3Q/BpZm0SLTSb8n6Ofx45pWGNC\nbx8VwoieCpVM28IqJT6iz+y+S/Ed31FZfRxgKXsfMmMzqv1rwmgOHaOZSSBNLv8g\n0Y1xMZBwqYb2zhUMz8ANUFjTodE+MCKhbAOg107Ttm2eEkOrqThYqnR7Nob/1WuZ\nmvVOKL4JXc+dCYa0z/Q4bYoxkBbGxIL4zIrU9diw6LKDlOw1fupo02T1UvGEG/Wd\n/HkFfNyAZmUvEPEAHPOVi9SJQtKTp3O+L2CcIBWKT2YUzSz8s/60zQG+vtV0n0Zz\nQscIkCDRd4w53BloVCCx6Ig+p9CUXM1fA8/Wt1ALWPfhKZuuB1YPc1eMbHKXi3MV\nguS7MJuf/H4I6J/0YbWo4AiMn1JMrblg8gRLzO7Ml+pnIE1bMQz4j9EsLwslO/Kk\nIg84Owxp3eVZLjKUiBw1\n=78hQ\n-----END PGP SIGNATURE-----\n"
+}
