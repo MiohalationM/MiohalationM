@@ -1,0 +1,7 @@
+{
+  "schema": "https://gitreceipt.org/origin-receipt/v0.2",
+  "recordId": "PR_kwDOMmpXIM8AAAABbKJD1w",
+  "commitSha": "3cbf937a7779f4cee3de01e414ad163d09353446",
+  "payload": "tree 5dab91f524ff33e65c3f9fdfe42e4d451f11548d\nparent 214d29025acccbe79986169f4ba13b9012e7ec39\nauthor Miohalation <74997410+MiohalationM@users.noreply.github.com> 1798690777 +0800\ncommitter GitHub <noreply@github.com> 1798690777 +0800\n\nfix: try-catch loading (#3888)",
+  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrNdfZCRC1aQ7uu5UhlAAACHEQAIBoVpoFIkpvfxxrJgeiImtu\nEKaHGprZj7Gty4E/iv+yvY+JcU0VQDsN/hofgZCPcAICB5g/kv8Eq+eJ646qUYJS\nS3IxE7Qrj5byFWPXkS6r5WJtDMVdS+LR8e7GEAB1P0/fK3ei0ujRFSDmTYgPfPdy\noKnenCZmSeM0zjmOoG/uP0im12QtLBbvjzTrPEa8yb3jaN1HFWs6v6JSWvDvXQCI\ntXCloOHhRdNopj8b8bFwA3xDG6d7+kmDt6OeKE+3KND9NNQupSSL3A9XsjV3hARm\nz0lZ20jcR+q4xoeb0823KdFMD9st64hyMBLmfsqQtrThO58r2GpohBi9374zjY66\nu2DLdPjBZCqwBhlhVSbjIGuwg5X/seQN75nBeMb2Gw3cT2Qq1RlJSCsMvPPKVmPL\nwBsa8yHW7ojOvcGW/a2yYlaiGXfGqUW8dnsWz41fpPWXJO48d3PYCfDw2Kf7fFQB\n3jDIoiVk8DGYrPkbYKjvEdLMusj2JeKcCmYwNhZgkwPO0haG2HdZsrq+xJp82n8S\nfR7cEBXB4udEyeTIOE5gWwEbXmgky54moN0WZnqHh9oHzweq3FndbIPa0rk9RpTL\n+wnXDCdIQN3K0WV9ck/Nuf5CXNRZMbVISdZr0YU+e1SUtZOuD+tiKYquCM21qvKm\nqtYU5usMJpF2NyWGXAZk\n=Jjnq\n-----END PGP SIGNATURE-----\n"
+}

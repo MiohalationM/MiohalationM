@@ -1,0 +1,7 @@
+{
+  "schema": "https://gitreceipt.org/origin-receipt/v0.2",
+  "recordId": "PR_kwDOKMOiQ88AAAABabkuNQ",
+  "commitSha": "1d51751757cedea8ab8e65aeb6c5e904422121ab",
+  "payload": "tree 7201f08cbba7a91863a3031d3a23778ce452a405\nparent 714b82c6afb7fb12d9d4e44128baad705c008859\nauthor Miohalation <74997410+MiohalationM@users.noreply.github.com> 1798635504 +0800\ncommitter GitHub <noreply@github.com> 1798635504 +0800\n\nfix(global,joint_firing_drill): align sweep/notice boxes and add missing templates (#694)",
+  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrNP/wCRC1aQ7uu5UhlAAAd54QAFq99A5W23Xr3ewlFOX7L75c\nnFVoe2V+FCIyBH9nVlwTfdGy2rd5lpZdXjrXlzAzmjVAqswoDNLFf/70QNMMMTbz\nxHXL7UE8yke6FYe/b5IG2bP4L1WyUvdlzxLWbO8Rooi8bgK28z2k1D14dJHFvJM9\naE2Yq334ld7HZehxYErfTANASK1FJoTTthkFQ8TZybMYvkhptfWIx31EQujqH72u\n4KH3QDbjmxtH75RIFA4rmBG40SvL1SmZUflZIzzmftRnQ6qmurN3yEwhk3MVKC3Q\niT/xj+n6AdMYSVZap/aqydDnLGc9r7UMBT2tnPLeGp3mnAB6ccauU8fL1TMKXYOo\n6uJJ+yBSHEPReCytR1nTBIVUS5V251NIgd3fYKUggHQ3GcMkBvZTrcU98762neZW\nkwrTLppwTK0D4B0fCV5Q0eUZFJK+hN5RegovUIwL+ZtCdN+DmTcbt8jTNaiH9Ngm\njaFbxDKR8gefbs2lGUj9+bdRNcIadNP9wm4rUnQb/Oit8sEkp+GG2/Wc5/D82sou\n9/L2pl/zDbrV3vVAGCnphhu9uA+H5Cc/flDTrB9max/LsUWD/YjpYJH6JxPaIQc2\nsXUu+HHy5uISz5BYnc2dBnX54rRogVkXjMeXWKgXOv+ZNPrxYxpd+7AgorBi9LCK\n9RSyEVvEgYUbJ5Rf4j7X\n=ngVf\n-----END PGP SIGNATURE-----\n"
+}

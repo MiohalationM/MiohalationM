@@ -1,0 +1,87 @@
+{
+  "schema": "https://gitreceipt.org/envelope/v0.1",
+  "recordId": "PR_kwDOKMOiQ88AAAABabkuNQ",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOKMOiQ88AAAABabkuNQ",
+        "digest": {
+          "sha256": "3e0f577fac0ae78058148b973c3606d048fdbf83becff2fee20a85b9e6b682a7",
+          "sha384": "e6a84a5a5b64c96f484c15655a08d43f143b2303c2f454bce163c4809e2e3ef0f345771b5ee908d6962480a877132b4c",
+          "sha3_256": "bb6cc92b74d152a5249005a6262b341a5ccf1ecd0122717634486d39c3b9b513"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.org/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-31T09:27:48.910Z",
+      "captureMode": "incremental",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@c53161c604126e43cbc8395f754b33b3962fe95f",
+        "workflowSha": "c53161c604126e43cbc8395f754b33b3962fe95f",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 74997410,
+        "loginAtCapture": "MiohalationM",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 683909699,
+        "nodeId": "R_kgDOKMOiQw",
+        "fullNameAtCapture": "pur1fying/blue_archive_auto_script",
+        "ownerId": 139786997,
+        "ownerType": "User",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2023-08-28T03:31:34Z",
+        "starsAtCapture": 1572,
+        "primaryLanguage": "Python",
+        "licenseSpdx": "GPL-3.0"
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOKMOiQ88AAAABabkuNQ",
+        "number": 694,
+        "title": "fix(global,joint_firing_drill): 修复国际服三语综合战术测试扫荡与开战弹窗坐标并补齐缺失模板",
+        "state": "MERGED",
+        "createdAt": "2026-12-26T19:30:28Z",
+        "mergedAt": "2026-12-30T12:58:24Z",
+        "closedAt": "2026-12-30T12:58:24Z",
+        "baseRefName": "master",
+        "headCommitSha": "821c2dad5801cca5ca75179c0c3546717644893b",
+        "mergeCommitSha": "1d51751757cedea8ab8e65aeb6c5e904422121ab",
+        "gitObjects": {
+          "mergeCommitTreeSha": "7201f08cbba7a91863a3031d3a23778ce452a405",
+          "mergeCommitParentShas": [
+            "714b82c6afb7fb12d9d4e44128baad705c008859"
+          ]
+        },
+        "mergedBy": {
+          "userId": 54705837,
+          "loginAtCapture": "Kiramei"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "additions": 5,
+        "deletions": 5,
+        "changedFiles": 5,
+        "diffStatus": "hashed",
+        "diffSizeBytes": 2475
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-31T09:27:48.910Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "pur1fying/blue_archive_auto_script"
+  }
+}

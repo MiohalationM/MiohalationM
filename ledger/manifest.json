@@ -1,6 +1,6 @@
 {
   "schema": "https://gitreceipt.org/manifest/v0.1",
-  "generatedAt": "2026-12-30T09:21:27.636Z",
+  "generatedAt": "2026-12-31T09:27:48.910Z",
   "attestationMode": "p1-attested",
   "contributor": {
     "userId": 74997410,
@@ -10,16 +10,16 @@
     "backfillCompleted": true,
     "backfillCursorYear": null,
     "backfillProgress": {
-      "discovered": 18,
-      "processed": 18
+      "discovered": 20,
+      "processed": 20
     },
-    "lastIncrementalCursor": "2026-12-30T09:21:27.636Z",
-    "lastHeartbeatAt": "2026-12-30T09:21:27.636Z",
-    "lastProbeAt": "2026-12-30T09:21:27.636Z"
+    "lastIncrementalCursor": "2026-12-31T09:27:48.910Z",
+    "lastHeartbeatAt": "2026-12-31T09:27:48.910Z",
+    "lastProbeAt": "2026-12-31T09:27:48.910Z"
   },
   "stats": {
-    "totalExternalMergedPRs": 18,
-    "attestedMergedPRs": 18,
+    "totalExternalMergedPRs": 20,
+    "attestedMergedPRs": 20,
     "retainedUnverifiedCount": 0,
     "uniqueExternalRepos": 6,
     "anchoredRecords": 0,
@@ -36,9 +36,9 @@
     "excludeSelfMerged": true,
     "blacklistedRepoIds": [],
     "showStats": false,
-    "shownCount": 18,
-    "collectedCount": 18,
-    "attestedCount": 18
+    "shownCount": 20,
+    "collectedCount": 20,
+    "attestedCount": 20
   },
   "policyVersion": "2026.12"
 }
