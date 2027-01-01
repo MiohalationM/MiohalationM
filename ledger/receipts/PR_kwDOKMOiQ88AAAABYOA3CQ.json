@@ -1,0 +1,7 @@
+{
+  "schema": "https://gitreceipt.org/origin-receipt/v0.2",
+  "recordId": "PR_kwDOKMOiQ88AAAABYOA3CQ",
+  "commitSha": "d0a1c95d76d8b4a2308339a1caaebb273d4bb56e",
+  "payload": "tree 79e7b3e7a637f13e7af5f2bf901b5d2deb7f73f6\nparent 6ddd4b1a2332a45ce6f9d60b81533ff4b88521dc\nauthor Miohalation <74997410+MiohalationM@users.noreply.github.com> 1798736792 +0800\ncommitter GitHub <noreply@github.com> 1798736792 +0800\n\nfix(service): stop OCR service on context shutdown to prevent orphan processes (#676)\n\n* fix(service): close OCR server during service context shutdown\n\n* fix(service): wait for in-flight init_all_data before completing OCR shutdown",
+  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrNouYCRC1aQ7uu5UhlAAATEEQAA+aLzZvUj3IQ4W34mmfjEQS\n9ejx/JlkcZ1hSm5lHDy+Uyq6Gkn1aIcsghn+9WdPT06+cabqH4GWpViNcdCz5e89\nQ6kqLFVsYr1hkn44HE8uO6ubtgkyab0RdMHPn9ENN/31RUzwOzqAUtiQxuIkhbwe\nIyl69i/YDzF8MAJlCEWfqIFxPSyHrO6qA11IuZkwM7QOJH2lrJl2Tjbd8QFbB5sL\nTyOo/zulyleBhJu24cY+C9rQi1Dqz4SJxpg92e0sma+99bwjWD0j/B1+56Rnm6o2\nIix6cobuQXKCmBQc6UXtHwy2UCTC82XdiQ5tClFtBN1WNQNoNmXugfWmrsZ5URZV\nOFy+9iga+TZUPLcUBfVJ9dACQCArGxc+i75UgeyRxdIyjns8FK3zZNjHUQfbGlqo\nMpufbDxKWLll5pKnrsUFVF8gTruR88YMxgrSvgKbj1ArQonDMNAXjXRsUq3Mj4ek\n82R+rHjT+oNtye+BkTIEMKCCiBo9SNgKuWFIDoZn1xB6eQV5CEmnqepCEEwxzoQX\nv/9sXcHiZp05/90xU7Y+nofvaxURruc9sUR574DfH/hY3jQWTLAyHpSU9EoQ5mR7\ntS4aj8CqZKlkd3KmzJK+b1+HB+un4e/Q8toggE7Cf3AVAWdcr55fOf4YadH859VM\nJxYpFcb3vrO7iPzfUlqW\n=gckX\n-----END PGP SIGNATURE-----\n"
+}
